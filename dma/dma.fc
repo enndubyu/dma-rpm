@@ -1,0 +1,6 @@
+# cover bin and sbin paths
+/usr/bin/dma -- gen_context(system_u:object_r:sendmail_exec_t,s0)
+/usr/sbin/dma -- gen_context(system_u:object_r:sendmail_exec_t,s0)
+/usr/libexec/dma/dma-mbox-create -- gen_context(system_u:object_r:sendmail_exec_t,s0)
+/etc/dma(/.*)? gen_context(system_u:object_r:etc_mail_t,s0)
+/var/spool/dma(/.*)? gen_context(system_u:object_r:mqueue_spool_t,s0)

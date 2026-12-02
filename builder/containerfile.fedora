@@ -1,0 +1,10 @@
+ARG FEDORA_VERSION=rawhide
+FROM registry.fedoraproject.org/fedora:${FEDORA_VERSION}
+RUN dnf -y install dnf5-plugins rpm-build redhat-rpm-config gcc gcc-c++ make \
+       patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux \
+       git-core python3 python3-rpm \
+    && useradd --create-home builder \
+    && dnf clean packages
+COPY build-rpm.sh /usr/local/bin/build-rpm
+RUN chmod 0755 /usr/local/bin/build-rpm
+ENTRYPOINT ["/usr/local/bin/build-rpm"]

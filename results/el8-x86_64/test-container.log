@@ -1,0 +1,356 @@
+Last metadata expiration check: 1:43:42 ago on Sun Dec 20 07:42:19 2026.
+Package python36-3.6.8-39.module+el8.10.0+90473+c30184f9.x86_64 is already installed.
+Package python3-rpm-4.14.3-36.0.1.el8_10.x86_64 is already installed.
+Dependencies resolved.
+================================================================================
+ Package                 Arch   Version                 Repository         Size
+================================================================================
+Installing:
+ dma                     x86_64 0.14-2.el8              @commandline       53 k
+ dma-selinux             noarch 0.14-2.el8              @commandline       17 k
+ hostname                x86_64 3.20-6.el8              ol8_baseos_latest  32 k
+ openssl                 x86_64 1:1.1.1k-19.el8_10      ol8_baseos_latest 711 k
+ socat                   x86_64 1.7.4.1-2.el8_10        ol8_appstream     322 k
+ stunnel                 x86_64 5.71-2.el8_10           ol8_baseos_latest 177 k
+Installing dependencies:
+ rpm-plugin-selinux      x86_64 4.14.3-36.0.1.el8_10    ol8_baseos_latest  79 k
+ selinux-policy          noarch 3.14.3-139.0.2.el8_10.2 ol8_baseos_latest 671 k
+ selinux-policy-targeted noarch 3.14.3-139.0.2.el8_10.2 ol8_baseos_latest  15 M
+
+Transaction Summary
+================================================================================
+Install  9 Packages
+
+Total size: 17 M
+Total download size: 17 M
+Installed size: 54 M
+Downloading Packages:
+(1/7): hostname-3.20-6.el8.x86_64.rpm            55 kB/s |  32 kB     00:00    
+(2/7): rpm-plugin-selinux-4.14.3-36.0.1.el8_10. 110 kB/s |  79 kB     00:00    
+(3/7): openssl-1.1.1k-19.el8_10.x86_64.rpm      625 kB/s | 711 kB     00:01    
+(4/7): selinux-policy-3.14.3-139.0.2.el8_10.2.n 970 kB/s | 671 kB     00:00    
+(5/7): stunnel-5.71-2.el8_10.x86_64.rpm         1.0 MB/s | 177 kB     00:00    
+(6/7): socat-1.7.4.1-2.el8_10.x86_64.rpm        1.2 MB/s | 322 kB     00:00    
+(7/7): selinux-policy-targeted-3.14.3-139.0.2.e 3.9 MB/s |  15 MB     00:03    
+--------------------------------------------------------------------------------
+Total                                           3.7 MB/s |  17 MB     00:04     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : rpm-plugin-selinux-4.14.3-36.0.1.el8_10.x86_64         1/9 
+  Installing       : selinux-policy-3.14.3-139.0.2.el8_10.2.noarch          2/9 
+  Running scriptlet: selinux-policy-3.14.3-139.0.2.el8_10.2.noarch          2/9 
+  Running scriptlet: selinux-policy-targeted-3.14.3-139.0.2.el8_10.2.noar   3/9 
+  Installing       : selinux-policy-targeted-3.14.3-139.0.2.el8_10.2.noar   3/9 
+  Running scriptlet: selinux-policy-targeted-3.14.3-139.0.2.el8_10.2.noar   3/9 
+  Installing       : dma-0.14-2.el8.x86_64                                  4/9 
+  Running scriptlet: dma-0.14-2.el8.x86_64                                  4/9 
+  Installing       : dma-selinux-0.14-2.el8.noarch                          5/9 
+  Running scriptlet: dma-selinux-0.14-2.el8.noarch                          5/9 
+  Installing       : socat-1.7.4.1-2.el8_10.x86_64                          6/9 
+  Installing       : stunnel-5.71-2.el8_10.x86_64                           7/9 
+  Running scriptlet: stunnel-5.71-2.el8_10.x86_64                           7/9 
+  Installing       : openssl-1:1.1.1k-19.el8_10.x86_64                      8/9 
+  Installing       : hostname-3.20-6.el8.x86_64                             9/9 
+  Running scriptlet: hostname-3.20-6.el8.x86_64                             9/9 
+  Verifying        : hostname-3.20-6.el8.x86_64                             1/9 
+  Verifying        : openssl-1:1.1.1k-19.el8_10.x86_64                      2/9 
+  Verifying        : rpm-plugin-selinux-4.14.3-36.0.1.el8_10.x86_64         3/9 
+  Verifying        : selinux-policy-3.14.3-139.0.2.el8_10.2.noarch          4/9 
+  Verifying        : selinux-policy-targeted-3.14.3-139.0.2.el8_10.2.noar   5/9 
+  Verifying        : stunnel-5.71-2.el8_10.x86_64                           6/9 
+  Verifying        : socat-1.7.4.1-2.el8_10.x86_64                          7/9 
+  Verifying        : dma-0.14-2.el8.x86_64                                  8/9 
+  Verifying        : dma-selinux-0.14-2.el8.noarch                          9/9 
+
+Installed:
+  dma-0.14-2.el8.x86_64                                                         
+  dma-selinux-0.14-2.el8.noarch                                                 
+  hostname-3.20-6.el8.x86_64                                                    
+  openssl-1:1.1.1k-19.el8_10.x86_64                                             
+  rpm-plugin-selinux-4.14.3-36.0.1.el8_10.x86_64                                
+  selinux-policy-3.14.3-139.0.2.el8_10.2.noarch                                 
+  selinux-policy-targeted-3.14.3-139.0.2.el8_10.2.noarch                        
+  socat-1.7.4.1-2.el8_10.x86_64                                                 
+  stunnel-5.71-2.el8_10.x86_64                                                  
+
+Complete!
+/etc/dma/dma.conf: OK
+/etc/dma/auth.conf: OK
+/usr/sbin/sendmail.dma - priority 20
+dma
+/usr/sbin/dma	system_u:object_r:sendmail_exec_t:s0
+/usr/libexec/dma/dma-mbox-create	system_u:object_r:sendmail_exec_t:s0
+/etc/dma/auth.conf	system_u:object_r:etc_mail_t:s0
+/var/spool/dma	system_u:object_r:mqueue_spool_t:s0
+2755 root:mail /usr/sbin/dma
+4754 root:mail /usr/libexec/dma/dma-mbox-create
+Mail queue is empty
+S: 220 localhost ESMTP ready
+C: EHLO f1180ced8f66
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 443d1
+C: 	by f1180ced8f66 (DragonFly Mail Agent v0.14 on f1180ced8f66);
+C: 	Sun, 20 Dec 2026 09:26:56 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:26:56 +0000
+C: Message-Id: <6b279f60.443d1.5771effd@f1180ced8f66>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+starttls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+S: 220 localhost ESMTP ready
+C: EHLO f1180ced8f66
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 443db
+C: 	by f1180ced8f66 (DragonFly Mail Agent v0.14 on f1180ced8f66);
+C: 	Sun, 20 Dec 2026 09:26:56 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:26:56 +0000
+C: Message-Id: <6b279f60.443db.23ca6113@f1180ced8f66>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+implicit-tls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+Last metadata expiration check: 1:44:41 ago on Sun Dec 20 07:42:19 2026.
+Error: 
+ Problem 1: package dma-0.14-2.el8.x86_64 from @System conflicts with dma-git provided by dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64 from @commandline
+  - package dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64 from @commandline conflicts with dma provided by dma-0.14-2.el8.x86_64 from @System
+  - conflicting requests
+  - problem with installed package dma-0.14-2.el8.x86_64
+ Problem 2: package dma-selinux-0.14-2.el8.noarch from @System conflicts with dma-git-selinux provided by dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noarch from @commandline
+  - package dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noarch from @commandline conflicts with dma-selinux provided by dma-selinux-0.14-2.el8.noarch from @System
+  - conflicting requests
+  - problem with installed package dma-selinux-0.14-2.el8.noarch
+(try to add '--allowerasing' to command line to replace conflicting packages or '--skip-broken' to skip uninstallable packages or '--nobest' to use not only best candidate packages)
+Last metadata expiration check: 1:44:49 ago on Sun Dec 20 07:42:19 2026.
+Dependencies resolved.
+================================================================================
+ Package          Arch    Version                          Repository      Size
+================================================================================
+Installing:
+ dma-git          x86_64  0.14^git499.gf4e1d913e6f3-2.el8  @commandline    54 k
+ dma-git-selinux  noarch  0.14^git499.gf4e1d913e6f3-2.el8  @commandline    17 k
+Removing dependent packages:
+ dma              x86_64  0.14-2.el8                       @@commandline  102 k
+ dma-selinux      noarch  0.14-2.el8                       @@commandline   79 k
+
+Transaction Summary
+================================================================================
+Install  2 Packages
+Remove   2 Packages
+
+Total size: 71 k
+Downloading Packages:
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Running scriptlet: dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         1/1 
+  Installing       : dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         1/4 
+warning: /etc/dma/auth.conf created as /etc/dma/auth.conf.rpmnew
+
+  Running scriptlet: dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         1/4 
+  Installing       : dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noar   2/4 
+  Running scriptlet: dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noar   2/4 
+libsemanage.semanage_direct_remove_key: Removing last dma module (no other dma module exists at another priority).
+
+  Erasing          : dma-selinux-0.14-2.el8.noarch                          3/4 
+  Running scriptlet: dma-selinux-0.14-2.el8.noarch                          3/4 
+  Running scriptlet: dma-0.14-2.el8.x86_64                                  4/4 
+  Erasing          : dma-0.14-2.el8.x86_64                                  4/4 
+  Running scriptlet: dma-0.14-2.el8.x86_64                                  4/4 
+  Verifying        : dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         1/4 
+  Verifying        : dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noar   2/4 
+  Verifying        : dma-0.14-2.el8.x86_64                                  3/4 
+  Verifying        : dma-selinux-0.14-2.el8.noarch                          4/4 
+
+Installed:
+  dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64                                
+  dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noarch                        
+Removed:
+  dma-0.14-2.el8.x86_64              dma-selinux-0.14-2.el8.noarch             
+
+Complete!
+dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64
+dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noarch
+package dma is not installed
+package dma-selinux is not installed
+/etc/dma/dma.conf: OK
+/etc/dma/auth.conf: OK
+/usr/sbin/sendmail.dma-git - priority 20
+dma_git
+/usr/sbin/dma	system_u:object_r:sendmail_exec_t:s0
+/usr/libexec/dma/dma-mbox-create	system_u:object_r:sendmail_exec_t:s0
+/etc/dma/auth.conf	system_u:object_r:etc_mail_t:s0
+/var/spool/dma	system_u:object_r:mqueue_spool_t:s0
+2755 root:mail /usr/sbin/dma
+4754 root:mail /usr/libexec/dma/dma-mbox-create
+Mail queue is empty
+S: 220 localhost ESMTP ready
+C: EHLO f1180ced8f66
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 443ed
+C: 	by f1180ced8f66 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on f1180ced8f66);
+C: 	Sun, 20 Dec 2026 09:28:20 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:28:20 +0000
+C: Message-Id: <6b279fb4.443ed.5d99e07a@f1180ced8f66>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+starttls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+S: 220 localhost ESMTP ready
+C: EHLO f1180ced8f66
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 443f7
+C: 	by f1180ced8f66 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on f1180ced8f66);
+C: 	Sun, 20 Dec 2026 09:28:20 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:28:20 +0000
+C: Message-Id: <6b279fb4.443f7.9fa240e@f1180ced8f66>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+implicit-tls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+Last metadata expiration check: 1:46:07 ago on Sun Dec 20 07:42:19 2026.
+Dependencies resolved.
+================================================================================
+ Package          Arch    Version                          Repository      Size
+================================================================================
+Installing:
+ dma              x86_64  0.14-2.el8                       @commandline    53 k
+ dma-selinux      noarch  0.14-2.el8                       @commandline    17 k
+Removing dependent packages:
+ dma-git          x86_64  0.14^git499.gf4e1d913e6f3-2.el8  @@commandline  102 k
+ dma-git-selinux  noarch  0.14^git499.gf4e1d913e6f3-2.el8  @@commandline   79 k
+
+Transaction Summary
+================================================================================
+Install  2 Packages
+Remove   2 Packages
+
+Total size: 70 k
+Downloading Packages:
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Running scriptlet: dma-0.14-2.el8.x86_64                                  1/1 
+  Installing       : dma-0.14-2.el8.x86_64                                  1/4 
+warning: /etc/dma/auth.conf created as /etc/dma/auth.conf.rpmnew
+
+  Running scriptlet: dma-0.14-2.el8.x86_64                                  1/4 
+  Installing       : dma-selinux-0.14-2.el8.noarch                          2/4 
+  Running scriptlet: dma-selinux-0.14-2.el8.noarch                          2/4 
+libsemanage.semanage_direct_remove_key: Removing last dma_git module (no other dma_git module exists at another priority).
+
+  Erasing          : dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noar   3/4 
+  Running scriptlet: dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noar   3/4 
+  Running scriptlet: dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         4/4 
+  Erasing          : dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         4/4 
+  Running scriptlet: dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         4/4 
+  Verifying        : dma-0.14-2.el8.x86_64                                  1/4 
+  Verifying        : dma-selinux-0.14-2.el8.noarch                          2/4 
+  Verifying        : dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64         3/4 
+  Verifying        : dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noar   4/4 
+
+Installed:
+  dma-0.14-2.el8.x86_64              dma-selinux-0.14-2.el8.noarch             
+Removed:
+  dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64                                
+  dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noarch                        
+
+Complete!
+dma-0.14-2.el8.x86_64
+dma-selinux-0.14-2.el8.noarch
+package dma-git is not installed
+package dma-git-selinux is not installed
+/etc/dma/dma.conf: OK
+/etc/dma/auth.conf: OK
+/usr/sbin/sendmail.dma - priority 20
+dma
+/usr/sbin/dma	system_u:object_r:sendmail_exec_t:s0
+/usr/libexec/dma/dma-mbox-create	system_u:object_r:sendmail_exec_t:s0
+/etc/dma/auth.conf	system_u:object_r:etc_mail_t:s0
+/var/spool/dma	system_u:object_r:mqueue_spool_t:s0
+2755 root:mail /usr/sbin/dma
+4754 root:mail /usr/libexec/dma/dma-mbox-create
+Mail queue is empty
+SNAPSHOT_VERSION_ORDER_OK
+TARGET_TESTS_OK

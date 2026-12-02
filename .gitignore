@@ -1,0 +1,13 @@
+results/*/dma/RPMS/
+results/*/dma-git/RPMS/
+results/*/dma/SRPMS/
+results/*/dma-git/SRPMS/
+results/*/git/RPMS/
+results/*/stable/RPMS/
+results/*/git/SRPMS/
+results/*/stable/SRPMS/
+srpms/
+*.rpm
+*.srpm
+*.tar.gz
+

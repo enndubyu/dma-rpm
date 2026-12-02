@@ -1,0 +1,10 @@
+[Unit]
+Description=Periodically retry queued DragonFly Mail Agent messages
+
+[Timer]
+OnBootSec=5min
+OnUnitInactiveSec=5min
+Unit=dma-queue.service
+
+[Install]
+WantedBy=timers.target

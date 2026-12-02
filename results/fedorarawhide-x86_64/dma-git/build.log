@@ -1,0 +1,488 @@
+Updating and loading repositories:
+Last metadata expiration check: 1:10:07 ago on 2026-12-20 08:00:25.
+Repositories loaded.
+Package "binutils-2.47.50-33.fc46.x86_64" is already installed.
+Package "gcc-16.2.1-5.fc46.x86_64" is already installed.
+Package "make-1:4.4.1-13.fc45.x86_64" is already installed.
+Package "patch-2.8.1-1.fc46.x86_64" is already installed.
+Package "redhat-rpm-config-345-8.fc46.noarch" is already installed.
+Package "systemd-rpm-macros-263-1.fc46.noarch" is already installed.
+
+Package                       Arch   Version           Repository      Size
+Installing:
+ bison                        x86_64 0:3.8.2-22.fc46   rawhide      3.5 MiB
+ flex                         x86_64 0:2.7.9-1.fc46    rawhide      1.2 MiB
+ openssl-devel                x86_64 1:4.0.4-1.fc46    rawhide      4.7 MiB
+ selinux-policy-devel         noarch 0:45.34-1.fc46    rawhide     23.2 MiB
+Installing dependencies:
+ checkpolicy                  x86_64 0:3.12.1-1.fc46   rawhide      1.6 MiB
+ m4                           x86_64 0:1.4.21-3.fc45   rawhide    881.1 KiB
+ policycoreutils-devel        x86_64 0:3.12.1-1.fc46   rawhide    337.5 KiB
+ policycoreutils-python-utils noarch 0:3.12.1-1.fc46   rawhide     95.5 KiB
+ python3-audit                x86_64 0:4.2.2-2.fc46    rawhide    289.9 KiB
+ python3-distro               noarch 0:1.9.0-13.fc45   rawhide    214.1 KiB
+ python3-libdnf5              x86_64 0:5.4.10.0-1.fc46 rawhide     10.3 MiB
+ python3-libselinux           x86_64 0:3.12.1-1.fc46   rawhide    633.8 KiB
+ python3-libsemanage          x86_64 0:3.12.1-1.fc46   rawhide    397.8 KiB
+ python3-policycoreutils      noarch 0:3.12.1-1.fc46   rawhide      5.7 MiB
+ python3-setools              x86_64 0:4.7.1-1.fc46    rawhide      3.1 MiB
+
+Transaction Summary:
+ Installing:        15 packages
+
+Total size of inbound packages is 12 MiB. Need to download 12 MiB.
+After this operation, 56 MiB extra will be used (install 56 MiB, remove 0 B).
+[ 1/15] flex-0:2.7.9-1.fc46.x86_64      100% | 606.5 KiB/s | 374.8 KiB |  00m01s
+[ 2/15] bison-0:3.8.2-22.fc46.x86_64    100% |   1.2 MiB/s | 998.5 KiB |  00m01s
+[ 3/15] m4-0:1.4.21-3.fc45.x86_64       100% |   1.4 MiB/s | 347.2 KiB |  00m00s
+[ 4/15] selinux-policy-devel-0:45.34-1. 100% |   1.5 MiB/s |   1.4 MiB |  00m01s
+[ 5/15] checkpolicy-0:3.12.1-1.fc46.x86 100% |   1.3 MiB/s | 382.5 KiB |  00m00s
+[ 6/15] policycoreutils-python-utils-0: 100% |  60.8 KiB/s |  52.7 KiB |  00m01s
+[ 7/15] python3-libdnf5-0:5.4.10.0-1.fc 100% |   2.9 MiB/s |   1.9 MiB |  00m01s
+[ 8/15] policycoreutils-devel-0:3.12.1- 100% |  86.7 KiB/s | 147.4 KiB |  00m02s
+[ 9/15] python3-audit-0:4.2.2-2.fc46.x8 100% | 491.2 KiB/s |  73.2 KiB |  00m00s
+[10/15] python3-distro-0:1.9.0-13.fc45. 100% | 217.0 KiB/s |  47.3 KiB |  00m00s
+[11/15] python3-libselinux-0:3.12.1-1.f 100% | 890.5 KiB/s | 211.1 KiB |  00m00s
+[12/15] python3-libsemanage-0:3.12.1-1. 100% | 687.2 KiB/s |  83.8 KiB |  00m00s
+[13/15] openssl-devel-1:4.0.4-1.fc46.x8 100% |   1.3 MiB/s |   3.2 MiB |  00m03s
+[14/15] python3-policycoreutils-0:3.12. 100% |   2.8 MiB/s |   2.2 MiB |  00m01s
+[15/15] python3-setools-0:4.7.1-1.fc46. 100% |   2.4 MiB/s | 780.8 KiB |  00m00s
+--------------------------------------------------------------------------------
+[15/15] Total                           100% |   2.8 MiB/s |  12.0 MiB |  00m04s
+Running transaction
+[ 1/17] Verify package files            100% |  56.0   B/s |  15.0   B |  00m00s
+[ 2/17] Prepare transaction             100% |  53.0   B/s |  15.0   B |  00m00s
+[ 3/17] Installing m4-0:1.4.21-3.fc45.x 100% |  14.7 MiB/s | 887.6 KiB |  00m00s
+[ 4/17] Installing python3-libselinux-0 100% |  32.7 MiB/s | 636.8 KiB |  00m00s
+[ 5/17] Installing checkpolicy-0:3.12.1 100% |  25.0 MiB/s |   1.6 MiB |  00m00s
+[ 6/17] Installing python3-libsemanage- 100% |  22.9 MiB/s | 399.2 KiB |  00m00s
+[ 7/17] Installing python3-setools-0:4. 100% |  28.2 MiB/s |   3.2 MiB |  00m00s
+[ 8/17] Installing python3-distro-0:1.9 100% |   3.6 MiB/s | 218.7 KiB |  00m00s
+[ 9/17] Installing python3-audit-0:4.2. 100% |  16.8 MiB/s | 291.9 KiB |  00m00s
+[10/17] Installing python3-policycoreut 100% |  37.4 MiB/s |   5.7 MiB |  00m00s
+[11/17] Installing policycoreutils-pyth 100% |   2.3 MiB/s |  99.1 KiB |  00m00s
+[12/17] Installing python3-libdnf5-0:5. 100% |  95.6 MiB/s |  10.3 MiB |  00m00s
+[13/17] Installing policycoreutils-deve 100% |   7.2 MiB/s | 340.4 KiB |  00m00s
+[14/17] Installing selinux-policy-devel 100% |  46.9 MiB/s |  23.4 MiB |  00m00s
+[15/17] Installing bison-0:3.8.2-22.fc4 100% |  58.2 MiB/s |   3.5 MiB |  00m00s
+[16/17] Installing flex-0:2.7.9-1.fc46. 100% |  18.9 MiB/s |   1.2 MiB |  00m00s
+[17/17] Installing openssl-devel-1:4.0. 100% |  28.8 MiB/s |   5.7 MiB |  00m00s
+Complete!
+setting SOURCE_DATE_EPOCH=1796601600
+Executing(mkbuilddir): /bin/sh -e /var/tmp/rpm-tmp.jq52OU
+Creating(rpmbuild.env): /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/rpmbuild.env
+  RPM_SOURCE_DIR="/home/builder/rpmbuild.nz0sPC/SOURCES"
+  RPM_BUILD_DIR="/home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build"
+  RPM_OPT_FLAGS="-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wno-complain-wrong-lang -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer"
+  RPM_LD_FLAGS="-Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  "
+  RPM_ARCH="x86_64"
+  RPM_OS="linux"
+  RPM_BUILD_NCPUS="8"
+  RPM_SPECPARTS_DIR="/home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/SPECPARTS"
+  export RPM_SOURCE_DIR RPM_BUILD_DIR RPM_OPT_FLAGS RPM_ARCH RPM_OS RPM_BUILD_NCPUS RPM_SPECPARTS_DIR RPM_LD_FLAGS
+  RPM_DOC_DIR="/usr/share/doc"
+  export RPM_DOC_DIR
+  RPM_PACKAGE_NAME="dma-git"
+  RPM_PACKAGE_VERSION="0.14^git499.gf4e1d913e6f3"
+  RPM_PACKAGE_RELEASE="2.fc46"
+  export RPM_PACKAGE_NAME RPM_PACKAGE_VERSION RPM_PACKAGE_RELEASE
+  LANG=C.UTF-8
+  export LANG
+  unset CDPATH DISPLAY ||:
+  unset DEBUGINFOD_URLS ||:
+  unset RPM_CONFIG_DIR ||:
+  RPM_BUILD_ROOT="/home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT"
+  export RPM_BUILD_ROOT
+  
+  PKG_CONFIG_PATH="${PKG_CONFIG_PATH}:/usr/lib64/pkgconfig:/usr/share/pkgconfig"
+  export PKG_CONFIG_PATH
+  CONFIG_SITE=${CONFIG_SITE:-NONE}
+  export CONFIG_SITE
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.56OWlL
++ umask 022
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ rm -rf dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ /usr/bin/rpmuncompress -x /home/builder/rpmbuild.nz0sPC/SOURCES/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70.tar.gz
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ /usr/bin/rpmuncompress /home/builder/rpmbuild.nz0sPC/SOURCES/0001-Makefile-Avoid-data-race-in-parallel-builds.patch
++ /usr/bin/patch -s --fuzz=0 --no-backup-if-mismatch -f
++ printf 'v0.14+git499.f4e1d913e6f3\n'
++ printf '\naliases_scan.o: aliases_parse.h\naliases_parse.h: aliases_parse.c\n'
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.JVyAyr
++ umask 022
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CFLAGS
++ CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CXXFLAGS
++ FFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FFLAGS
++ FCFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FCFLAGS
++ VALAFLAGS=-g
++ export VALAFLAGS
++ RUSTFLAGS='-Copt-level=3 -Cdebuginfo=2 -Ccodegen-units=1 -Cstrip=none -Cforce-frame-pointers=yes -Clink-arg=-specs=/usr/lib/rpm/redhat/redhat-package-notes --cap-lints=warn'
++ export RUSTFLAGS
++ LDFLAGS='-Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  '
++ export LDFLAGS
++ LT_SYS_LIBRARY_PATH=/usr/lib64:
++ export LT_SYS_LIBRARY_PATH
++ CC=gcc
++ export CC
++ CXX=g++
++ export CXX
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CFLAGS
++ CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CXXFLAGS
++ FFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FFLAGS
++ FCFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FCFLAGS
++ VALAFLAGS=-g
++ export VALAFLAGS
++ RUSTFLAGS='-Copt-level=3 -Cdebuginfo=2 -Ccodegen-units=1 -Cstrip=none -Cforce-frame-pointers=yes -Clink-arg=-specs=/usr/lib/rpm/redhat/redhat-package-notes --cap-lints=warn'
++ export RUSTFLAGS
++ LDFLAGS='-Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  '
++ export LDFLAGS
++ LT_SYS_LIBRARY_PATH=/usr/lib64:
++ export LT_SYS_LIBRARY_PATH
++ CC=gcc
++ export CC
++ CXX=g++
++ export CXX
++ export 'CFLAGS=-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export 'LDFLAGS=-Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  '
++ LDFLAGS='-Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  '
++ printf '%s\n' '#include <string.h>' 'int main(void) { char buf[8]; return (int)strlcpy(buf, "dma", sizeof buf); }'
++ gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -Werror=implicit-function-declaration -x c - -o conftest -Wl,-z,relro -Wl,--as-needed -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes
++ export 'CFLAGS=-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY'
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY'
++ rm -f conftest
++ /usr/bin/make -O -j8 V=1 VERBOSE=1 PREFIX=/usr SBIN=/usr/bin LIBEXEC=/usr/libexec/dma CONFDIR=/etc/dma 'YACC=bison -y'
+lex -t aliases_scan.l > aliases_scan.c
+bison -y -d -o aliases_parse.c aliases_parse.y
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o crypto.o -c crypto.c
+crypto.c: In function ‘hmac_md5’:
+crypto.c:314:17: warning: ‘MD5_Init’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  314 |                 MD5_Init(&tctx);
+      |                 ^~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+crypto.c:315:17: warning: ‘MD5_Update’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  315 |                 MD5_Update(&tctx, key, key_len);
+      |                 ^~~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:316:17: warning: ‘MD5_Final’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  316 |                 MD5_Final(tk, &tctx);
+      |                 ^~~~~~~~~
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+crypto.c:348:9: warning: ‘MD5_Init’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  348 |         MD5_Init(&context);                   /* init context for 1st
+      |         ^~~~~~~~
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+crypto.c:350:9: warning: ‘MD5_Update’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  350 |         MD5_Update(&context, k_ipad, 64);     /* start with inner pad */
+      |         ^~~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:351:9: warning: ‘MD5_Update’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  351 |         MD5_Update(&context, text, text_len); /* then text of datagram */
+      |         ^~~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:352:9: warning: ‘MD5_Final’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  352 |         MD5_Final(digest, &context);          /* finish up 1st pass */
+      |         ^~~~~~~~~
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+crypto.c:356:9: warning: ‘MD5_Init’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  356 |         MD5_Init(&context);                   /* init context for 2nd
+      |         ^~~~~~~~
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+crypto.c:358:9: warning: ‘MD5_Update’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  358 |         MD5_Update(&context, k_opad, 64);     /* start with outer pad */
+      |         ^~~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:359:9: warning: ‘MD5_Update’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  359 |         MD5_Update(&context, digest, 16);     /* then results of 1st
+      |         ^~~~~~~~~~
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:361:9: warning: ‘MD5_Final’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  361 |         MD5_Final(digest, &context);          /* finish up 2nd pass */
+      |         ^~~~~~~~~
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dns.o -c dns.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dma.o -c dma.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o base64.o -c base64.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o mail.o -c mail.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dfcompat.o -c dfcompat.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o conf.o -c conf.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o local.o -c local.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o util.o -c util.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o spool.o -c spool.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_parse.o -c aliases_parse.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes    dma-mbox-create.c   -o dma-mbox-create
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o net.o -c net.c
+net.c: In function ‘read_remote’:
+net.c:183:25: warning: ‘__strncat_chk’ output may be truncated copying between 0 and 1023 bytes from a string of length 2047 [-Wstringop-truncation]
+  183 |                         strncat(neterr, buff, copysize);
+      |                         ^
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer   -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_scan.o -c aliases_scan.c
+gcc -Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes   -o dma aliases_parse.o aliases_scan.o base64.o conf.o crypto.o dma.o dns.o local.o mail.o net.o spool.o util.o dfcompat.o -lssl -lcrypto -lresolv
++ mkdir selinux
++ cp /home/builder/rpmbuild.nz0sPC/SOURCES/dma-git.fc selinux/dma_git.fc
++ cp /home/builder/rpmbuild.nz0sPC/SOURCES/dma-git.te selinux/dma_git.te
++ make -C selinux -f /usr/share/selinux/devel/Makefile dma_git.pp
+make: Entering directory '/home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
+Compiling targeted dma_git module
+Creating targeted dma_git.pp policy package
+rm tmp/dma_git.mod.fc tmp/dma_git.mod
+make: Leaving directory '/home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.ixMKjI
++ umask 022
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ '[' /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT '!=' / ']'
++ rm -rf /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT
+++ dirname /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT
++ mkdir -p /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ mkdir /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CFLAGS
++ CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CXXFLAGS
++ FFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FFLAGS
++ FCFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FCFLAGS
++ VALAFLAGS=-g
++ export VALAFLAGS
++ RUSTFLAGS='-Copt-level=3 -Cdebuginfo=2 -Ccodegen-units=1 -Cstrip=none -Cforce-frame-pointers=yes -Clink-arg=-specs=/usr/lib/rpm/redhat/redhat-package-notes --cap-lints=warn'
++ export RUSTFLAGS
++ LDFLAGS='-Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  '
++ export LDFLAGS
++ LT_SYS_LIBRARY_PATH=/usr/lib64:
++ export LT_SYS_LIBRARY_PATH
++ CC=gcc
++ export CC
++ CXX=g++
++ export CXX
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ install -Dpm0755 dma /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/bin/dma
++ install -Dpm0755 dma-mbox-create /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/libexec/dma/dma-mbox-create
++ install -Dpm0644 dma.8 /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/man/man8/dma.8
++ install -Dpm0644 dma.conf /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/etc/dma/dma.conf
++ install -Dpm0640 auth.conf /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/etc/dma/auth.conf
++ install -dm2775 /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/var/spool/dma
++ ln -s dma /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/bin/sendmail.dma-git
++ ln -s dma /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/bin/mailq.dma-git
++ install -Dpm0644 /home/builder/rpmbuild.nz0sPC/SOURCES/dma-queue.service /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/lib/systemd/system/dma-queue.service
++ install -Dpm0644 /home/builder/rpmbuild.nz0sPC/SOURCES/dma-queue.timer /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/lib/systemd/system/dma-queue.timer
++ sed -i 's|@SBINDIR@|/usr/bin|g' /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/lib/systemd/system/dma-queue.service
++ install -Dpm0644 selinux/dma_git.pp /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/selinux/packages/dma_git.pp
++ /usr/bin/find-debuginfo -j8 --strict-build-id -m -i --build-id-seed '0.14^git499.gf4e1d913e6f3-2.fc46' --unique-debug-suffix '-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64' --unique-debug-src-base 'dma-git-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64' --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 --remove-section .gnu.build.attributes -S debugsourcefiles.list /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
+find-debuginfo: starting
+Extracting debug info from 2 files
+DWARF-compressing 2 files
+sepdebugcrcfix: Updated 2 CRC32s, 0 CRC32s did match.
+Creating .debug symlinks for symlinks to ELF files
+Copying sources found by 'debugedit -l' to /usr/src/debug/dma-git-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64
+find-debuginfo: done
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
++ COMPRESS='gzip -9 -n'
++ COMPRESS_EXT=.gz
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/strip
++ /usr/lib/rpm/check-rpaths
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
++ /usr/lib/rpm/brp-remove-la-files
++ /usr/lib/rpm/redhat/brp-python-rpm-in-distinfo
++ env /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0 -j8
++ /usr/lib/rpm/redhat/brp-python-hardlink
++ /usr/bin/add-det --brp -j8 /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT
+Scanned 27 directories and 32 files,
+    processed 1 inodes,
+    0 modified (0 replaced + 0 rewritten),
+    0 unsupported format, 0 errors
++ /usr/bin/linkdupes --brp /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr
+Scanned 21 directories and 30 files,
+    considered 28 files, read 0 files, linked 0 files, 0 errors
+    sum of sizes of linked files: 0 bytes
+Reading /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/SPECPARTS/rpm-debuginfo.specpart
+Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.wbiwDI
++ umask 022
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CFLAGS
++ CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer  '
++ export CXXFLAGS
++ FFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FFLAGS
++ FCFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -I/usr/lib64/gfortran/modules  '
++ export FCFLAGS
++ VALAFLAGS=-g
++ export VALAFLAGS
++ RUSTFLAGS='-Copt-level=3 -Cdebuginfo=2 -Ccodegen-units=1 -Cstrip=none -Cforce-frame-pointers=yes -Clink-arg=-specs=/usr/lib/rpm/redhat/redhat-package-notes --cap-lints=warn'
++ export RUSTFLAGS
++ LDFLAGS='-Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  '
++ export LDFLAGS
++ LT_SYS_LIBRARY_PATH=/usr/lib64:
++ export LT_SYS_LIBRARY_PATH
++ CC=gcc
++ export CC
++ CXX=g++
++ export CXX
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ readelf -h dma
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Position-Independent Executable file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x9440
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          294280 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         13
+  Size of section headers:           64 (bytes)
+  Number of section headers:         43
+  Section header string table index: 42
++ readelf -h dma-mbox-create
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Position-Independent Executable file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x1470
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          19976 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         13
+  Size of section headers:           64 (bytes)
+  Number of section headers:         43
+  Section header string table index: 42
++ strings dma
++ grep -F /usr/libexec/dma
+/usr/libexec/dma/dma-mbox-create
+cannot execute /usr/libexec/dma/dma-mbox-create: %m
++ strings dma
++ grep -F /etc/dma
+/etc/dma/dma.conf
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Processing files: dma-git-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64
+Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.JX3JAa
++ umask 022
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ DOCDIR=/home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/doc/dma-git
++ export LC_ALL=C.UTF-8
++ LC_ALL=C.UTF-8
++ export DOCDIR
++ /usr/bin/mkdir -p /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/doc/dma-git
++ cp -pr /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/README.markdown /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/doc/dma-git
++ cp -pr /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/INSTALL /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/doc/dma-git
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.6jEkiD
++ umask 022
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ LICENSEDIR=/home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/licenses/dma-git
++ export LC_ALL=C.UTF-8
++ LC_ALL=C.UTF-8
++ export LICENSEDIR
++ /usr/bin/mkdir -p /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/licenses/dma-git
++ cp -pr /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/LICENSE /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/licenses/dma-git
++ cp -pr /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/dfcompat.c /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT/usr/share/licenses/dma-git
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Provides: MTA config(dma-git) = 0.14^git499.gf4e1d913e6f3-2.fc46 dma-git = 0.14^git499.gf4e1d913e6f3-2.fc46 dma-git(x86-64) = 0.14^git499.gf4e1d913e6f3-2.fc46
+Requires(interp): /bin/sh /bin/sh /bin/sh
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires(pre): group(mail)
+Requires(post): /bin/sh alternatives systemd
+Requires(preun): /bin/sh alternatives systemd
+Requires(postun): /bin/sh group(mail) systemd
+Requires: libc.so.6()(64bit) libc.so.6(GLIBC_2.11)(64bit) libc.so.6(GLIBC_2.14)(64bit) libc.so.6(GLIBC_2.2.5)(64bit) libc.so.6(GLIBC_2.3)(64bit) libc.so.6(GLIBC_2.3.4)(64bit) libc.so.6(GLIBC_2.33)(64bit) libc.so.6(GLIBC_2.34)(64bit) libc.so.6(GLIBC_2.38)(64bit) libc.so.6(GLIBC_2.4)(64bit) libc.so.6(GLIBC_2.8)(64bit) libc.so.6(GLIBC_ABI_DT_RELR)(64bit) libcrypto.so.4()(64bit) libcrypto.so.4(OPENSSL_4.0.0)(64bit) libresolv.so.2()(64bit) libresolv.so.2(GLIBC_2.9)(64bit) libssl.so.4()(64bit) libssl.so.4(OPENSSL_4.0.0)(64bit) rtld(GNU_HASH)
+Conflicts: dma
+Processing files: dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.fc46.noarch
+Provides: dma-git-selinux = 0.14^git499.gf4e1d913e6f3-2.fc46
+Requires(interp): /bin/sh /bin/sh
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires(post): /bin/sh /usr/bin/grep policycoreutils
+Requires(postun): /bin/sh /usr/bin/grep policycoreutils
+Conflicts: dma-selinux
+Supplements: (dma-git = 0.14^git499.gf4e1d913e6f3-2.fc46 and selinux-policy-targeted)
+Processing files: dma-git-debugsource-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64
+Provides: dma-git-debugsource = 0.14^git499.gf4e1d913e6f3-2.fc46 dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-2.fc46
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Processing files: dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64
+Provides: debuginfo(build-id) = ab08c36c60927f7248b5d8dde18981472b64bab0 debuginfo(build-id) = b953ed7f60e618fbfde7868d1fbef575eb8fff7d dma-git-debuginfo = 0.14^git499.gf4e1d913e6f3-2.fc46 dma-git-debuginfo(x86-64) = 0.14^git499.gf4e1d913e6f3-2.fc46
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Recommends: dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-2.fc46
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build/BUILDROOT
+Wrote: /home/builder/rpmbuild.nz0sPC/SRPMS/dma-git-0.14^git499.gf4e1d913e6f3-2.fc46.src.rpm
+Wrote: /home/builder/rpmbuild.nz0sPC/RPMS/noarch/dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.fc46.noarch.rpm
+Wrote: /home/builder/rpmbuild.nz0sPC/RPMS/x86_64/dma-git-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64.rpm
+Wrote: /home/builder/rpmbuild.nz0sPC/RPMS/x86_64/dma-git-debugsource-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64.rpm
+Wrote: /home/builder/rpmbuild.nz0sPC/RPMS/x86_64/dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-2.fc46.x86_64.rpm
+Executing(rmbuild): /bin/sh -e /var/tmp/rpm-tmp.SnlVCj
++ umask 022
++ cd /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ test -d /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ rm -rf /home/builder/rpmbuild.nz0sPC/BUILD/dma-git-0.14_git499.gf4e1d913e6f3-build
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Build complete: /output/RPMS and /output/SRPMS

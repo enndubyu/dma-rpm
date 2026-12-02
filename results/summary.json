@@ -1,0 +1,38 @@
+[
+  {
+    "Target": "fedorarawhide-x86_64",
+    "Status": "PASS",
+    "Stage": "complete",
+    "Error": null
+  },
+  {
+    "Target": "fedora45-x86_64",
+    "Status": "PASS",
+    "Stage": "complete",
+    "Error": null
+  },
+  {
+    "Target": "fedora44-x86_64",
+    "Status": "PASS",
+    "Stage": "complete",
+    "Error": null
+  },
+  {
+    "Target": "el10-x86_64",
+    "Status": "PASS",
+    "Stage": "complete",
+    "Error": null
+  },
+  {
+    "Target": "el9-x86_64",
+    "Status": "PASS",
+    "Stage": "complete",
+    "Error": null
+  },
+  {
+    "Target": "el8-x86_64",
+    "Status": "PASS",
+    "Stage": "complete",
+    "Error": null
+  }
+]

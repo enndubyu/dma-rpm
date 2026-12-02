@@ -1,0 +1,16 @@
+STEP 1/5: FROM registry.fedoraproject.org/fedora:rawhide
+STEP 2/5: RUN dnf -y install dnf5-plugins rpm-build redhat-rpm-config gcc gcc-c++ make        patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux        git-core python3 python3-rpm     && useradd --create-home builder     && dnf clean packages
+--> Using cache a32b5ceefea466034783747b12a74c1b8276533c87087e659c6f306df38f155b
+--> a32b5ceefea4
+STEP 3/5: COPY build-rpm.sh /usr/local/bin/build-rpm
+--> Using cache 6c67b94e3d327a63d15cfc3ffdca0687df393e33c0b53ec8ea51e2034f73e191
+--> 6c67b94e3d32
+STEP 4/5: RUN chmod 0755 /usr/local/bin/build-rpm
+--> Using cache 49bd27ad0557ed8541ef0dfb06797dfe482cc6e92591b3898ac0d1758492a406
+--> 49bd27ad0557
+STEP 5/5: ENTRYPOINT ["/usr/local/bin/build-rpm"]
+--> Using cache 98050b10397caabb38896025203255e17ff405f8c321aa2a54f5d4ee24b5314d
+COMMIT localhost/dma-epel-builder:fedorarawhide-amd64
+--> 98050b10397c
+Successfully tagged localhost/dma-epel-builder:fedorarawhide-amd64
+98050b10397caabb38896025203255e17ff405f8c321aa2a54f5d4ee24b5314d

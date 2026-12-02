@@ -1,0 +1,401 @@
+Last metadata expiration check: 1:41:54 ago on Sun Dec 20 07:42:19 2026.
+Package binutils-2.30-128.0.1.el8_10.x86_64 is already installed.
+Package gcc-8.5.0-31.0.1.el8_10.x86_64 is already installed.
+Package make-1:4.2.1-11.el8.x86_64 is already installed.
+Package patch-2.7.6-12.el8_10.x86_64 is already installed.
+Package redhat-rpm-config-131-1.0.1.el8.noarch is already installed.
+Package systemd-239-82.0.13.el8_10.21.x86_64 is already installed.
+Dependencies resolved.
+========================================================================================
+ Package                        Arch    Version                 Repository          Size
+========================================================================================
+Installing:
+ bison                          x86_64  3.0.4-10.el8            ol8_appstream      688 k
+ flex                           x86_64  2.6.1-9.el8             ol8_appstream      319 k
+ openssl-devel                  x86_64  1:1.1.1k-19.el8_10      ol8_baseos_latest  2.3 M
+ selinux-policy-devel           noarch  3.14.3-139.0.2.el8_10.2 ol8_baseos_latest  1.5 M
+Installing dependencies:
+ checkpolicy                    x86_64  2.9-1.el8               ol8_baseos_latest  346 k
+ keyutils-libs-devel            x86_64  1.5.10-9.0.1.el8        ol8_baseos_latest   47 k
+ krb5-devel                     x86_64  1.18.2-34.0.1.el8_10.1  ol8_baseos_latest  566 k
+ libcom_err-devel               x86_64  1.45.6-7.el8_10         ol8_baseos_latest   38 k
+ libkadm5                       x86_64  1.18.2-34.0.1.el8_10.1  ol8_baseos_latest  192 k
+ libselinux-devel               x86_64  2.9-11.el8_10           ol8_baseos_latest  199 k
+ libsepol-devel                 x86_64  2.9-3.el8               ol8_baseos_latest   87 k
+ libverto-devel                 x86_64  0.3.2-2.el8             ol8_baseos_latest   18 k
+ m4                             x86_64  1.4.18-7.el8            ol8_baseos_latest  222 k
+ pcre2-devel                    x86_64  10.32-4.el8_10          ol8_baseos_latest  604 k
+ pcre2-utf16                    x86_64  10.32-4.el8_10          ol8_baseos_latest  228 k
+ pcre2-utf32                    x86_64  10.32-4.el8_10          ol8_baseos_latest  220 k
+ policycoreutils-devel          x86_64  2.9-26.0.1.el8_10       ol8_baseos_latest  293 k
+ policycoreutils-python-utils   noarch  2.9-26.0.1.el8_10       ol8_baseos_latest  253 k
+ python3-audit                  x86_64  3.1.2-1.0.1.el8_10.1    ol8_baseos_latest   87 k
+ python3-libselinux             x86_64  2.9-11.el8_10           ol8_baseos_latest  283 k
+ python3-libsemanage            x86_64  2.9-12.el8_10           ol8_baseos_latest  128 k
+ python3-policycoreutils        noarch  2.9-26.0.1.el8_10       ol8_baseos_latest  2.3 M
+ python3-setools                x86_64  4.3.0-5.el8             ol8_baseos_latest  626 k
+ rpm-plugin-selinux             x86_64  4.14.3-36.0.1.el8_10    ol8_baseos_latest   79 k
+ selinux-policy                 noarch  3.14.3-139.0.2.el8_10.2 ol8_baseos_latest  671 k
+ selinux-policy-minimum         noarch  3.14.3-139.0.2.el8_10.2 ol8_baseos_latest   13 M
+ zlib-devel                     x86_64  1.2.11-25.el8           ol8_baseos_latest   57 k
+
+Transaction Summary
+========================================================================================
+Install  27 Packages
+
+Total download size: 26 M
+Installed size: 71 M
+Downloading Packages:
+(1/27): keyutils-libs-devel-1.5.10-9.0.1.el8.x8  71 kB/s |  47 kB     00:00    
+(2/27): libcom_err-devel-1.45.6-7.el8_10.x86_64 192 kB/s |  38 kB     00:00    
+(3/27): checkpolicy-2.9-1.el8.x86_64.rpm        337 kB/s | 346 kB     00:01    
+(4/27): krb5-devel-1.18.2-34.0.1.el8_10.1.x86_6 516 kB/s | 566 kB     00:01    
+(5/27): libselinux-devel-2.9-11.el8_10.x86_64.r 1.1 MB/s | 199 kB     00:00    
+(6/27): libsepol-devel-2.9-3.el8.x86_64.rpm     611 kB/s |  87 kB     00:00    
+(7/27): libkadm5-1.18.2-34.0.1.el8_10.1.x86_64. 498 kB/s | 192 kB     00:00    
+(8/27): libverto-devel-0.3.2-2.el8.x86_64.rpm   133 kB/s |  18 kB     00:00    
+(9/27): m4-1.4.18-7.el8.x86_64.rpm              1.3 MB/s | 222 kB     00:00    
+(10/27): pcre2-utf16-10.32-4.el8_10.x86_64.rpm  1.0 MB/s | 228 kB     00:00    
+(11/27): pcre2-utf32-10.32-4.el8_10.x86_64.rpm  1.1 MB/s | 220 kB     00:00    
+(12/27): pcre2-devel-10.32-4.el8_10.x86_64.rpm  1.1 MB/s | 604 kB     00:00    
+(13/27): policycoreutils-devel-2.9-26.0.1.el8_1 1.2 MB/s | 293 kB     00:00    
+(14/27): policycoreutils-python-utils-2.9-26.0. 976 kB/s | 253 kB     00:00    
+(15/27): python3-audit-3.1.2-1.0.1.el8_10.1.x86 513 kB/s |  87 kB     00:00    
+(16/27): python3-libselinux-2.9-11.el8_10.x86_6 1.5 MB/s | 283 kB     00:00    
+(17/27): openssl-devel-1.1.1k-19.el8_10.x86_64. 2.1 MB/s | 2.3 MB     00:01    
+(18/27): python3-libsemanage-2.9-12.el8_10.x86_ 732 kB/s | 128 kB     00:00    
+(19/27): rpm-plugin-selinux-4.14.3-36.0.1.el8_1 325 kB/s |  79 kB     00:00    
+(20/27): python3-setools-4.3.0-5.el8.x86_64.rpm 1.2 MB/s | 626 kB     00:00    
+(21/27): selinux-policy-3.14.3-139.0.2.el8_10.2 1.6 MB/s | 671 kB     00:00    
+(22/27): python3-policycoreutils-2.9-26.0.1.el8 2.4 MB/s | 2.3 MB     00:00    
+(23/27): zlib-devel-1.2.11-25.el8.x86_64.rpm    265 kB/s |  57 kB     00:00    
+(24/27): selinux-policy-devel-3.14.3-139.0.2.el 2.1 MB/s | 1.5 MB     00:00    
+(25/27): flex-2.6.1-9.el8.x86_64.rpm            1.0 MB/s | 319 kB     00:00    
+(26/27): bison-3.0.4-10.el8.x86_64.rpm          1.3 MB/s | 688 kB     00:00    
+(27/27): selinux-policy-minimum-3.14.3-139.0.2. 4.0 MB/s |  13 MB     00:03    
+--------------------------------------------------------------------------------
+Total                                           4.0 MB/s |  26 MB     00:06     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                        1/1 
+  Installing       : python3-libselinux-2.9-11.el8_10.x86_64               1/27 
+  Installing       : m4-1.4.18-7.el8.x86_64                                2/27 
+  Running scriptlet: m4-1.4.18-7.el8.x86_64                                2/27 
+  Installing       : checkpolicy-2.9-1.el8.x86_64                          3/27 
+  Installing       : python3-libsemanage-2.9-12.el8_10.x86_64              4/27 
+  Installing       : python3-setools-4.3.0-5.el8.x86_64                    5/27 
+  Installing       : zlib-devel-1.2.11-25.el8.x86_64                       6/27 
+  Installing       : python3-audit-3.1.2-1.0.1.el8_10.1.x86_64             7/27 
+  Installing       : python3-policycoreutils-2.9-26.0.1.el8_10.noarch      8/27 
+  Installing       : policycoreutils-python-utils-2.9-26.0.1.el8_10.noa    9/27 
+  Installing       : rpm-plugin-selinux-4.14.3-36.0.1.el8_10.x86_64       10/27 
+  Installing       : selinux-policy-3.14.3-139.0.2.el8_10.2.noarch        11/27 
+  Running scriptlet: selinux-policy-3.14.3-139.0.2.el8_10.2.noarch        11/27 
+  Running scriptlet: selinux-policy-minimum-3.14.3-139.0.2.el8_10.2.noa   12/27 
+  Installing       : selinux-policy-minimum-3.14.3-139.0.2.el8_10.2.noa   12/27 
+  Running scriptlet: selinux-policy-minimum-3.14.3-139.0.2.el8_10.2.noa   12/27 
+Error obtaining file context handle: No such file or directory
+
+  Installing       : policycoreutils-devel-2.9-26.0.1.el8_10.x86_64       13/27 
+  Installing       : selinux-policy-devel-3.14.3-139.0.2.el8_10.2.noarc   14/27 
+  Running scriptlet: selinux-policy-devel-3.14.3-139.0.2.el8_10.2.noarc   14/27 
+  Installing       : pcre2-utf32-10.32-4.el8_10.x86_64                    15/27 
+  Installing       : pcre2-utf16-10.32-4.el8_10.x86_64                    16/27 
+  Installing       : pcre2-devel-10.32-4.el8_10.x86_64                    17/27 
+  Installing       : libverto-devel-0.3.2-2.el8.x86_64                    18/27 
+  Installing       : libsepol-devel-2.9-3.el8.x86_64                      19/27 
+  Installing       : libselinux-devel-2.9-11.el8_10.x86_64                20/27 
+  Installing       : libkadm5-1.18.2-34.0.1.el8_10.1.x86_64               21/27 
+  Installing       : libcom_err-devel-1.45.6-7.el8_10.x86_64              22/27 
+  Installing       : keyutils-libs-devel-1.5.10-9.0.1.el8.x86_64          23/27 
+  Installing       : krb5-devel-1.18.2-34.0.1.el8_10.1.x86_64             24/27 
+  Installing       : openssl-devel-1:1.1.1k-19.el8_10.x86_64              25/27 
+  Installing       : bison-3.0.4-10.el8.x86_64                            26/27 
+  Running scriptlet: bison-3.0.4-10.el8.x86_64                            26/27 
+  Installing       : flex-2.6.1-9.el8.x86_64                              27/27 
+  Running scriptlet: flex-2.6.1-9.el8.x86_64                              27/27 
+  Verifying        : checkpolicy-2.9-1.el8.x86_64                          1/27 
+  Verifying        : keyutils-libs-devel-1.5.10-9.0.1.el8.x86_64           2/27 
+  Verifying        : krb5-devel-1.18.2-34.0.1.el8_10.1.x86_64              3/27 
+  Verifying        : libcom_err-devel-1.45.6-7.el8_10.x86_64               4/27 
+  Verifying        : libkadm5-1.18.2-34.0.1.el8_10.1.x86_64                5/27 
+  Verifying        : libselinux-devel-2.9-11.el8_10.x86_64                 6/27 
+  Verifying        : libsepol-devel-2.9-3.el8.x86_64                       7/27 
+  Verifying        : libverto-devel-0.3.2-2.el8.x86_64                     8/27 
+  Verifying        : m4-1.4.18-7.el8.x86_64                                9/27 
+  Verifying        : openssl-devel-1:1.1.1k-19.el8_10.x86_64              10/27 
+  Verifying        : pcre2-devel-10.32-4.el8_10.x86_64                    11/27 
+  Verifying        : pcre2-utf16-10.32-4.el8_10.x86_64                    12/27 
+  Verifying        : pcre2-utf32-10.32-4.el8_10.x86_64                    13/27 
+  Verifying        : policycoreutils-devel-2.9-26.0.1.el8_10.x86_64       14/27 
+  Verifying        : policycoreutils-python-utils-2.9-26.0.1.el8_10.noa   15/27 
+  Verifying        : python3-audit-3.1.2-1.0.1.el8_10.1.x86_64            16/27 
+  Verifying        : python3-libselinux-2.9-11.el8_10.x86_64              17/27 
+  Verifying        : python3-libsemanage-2.9-12.el8_10.x86_64             18/27 
+  Verifying        : python3-policycoreutils-2.9-26.0.1.el8_10.noarch     19/27 
+  Verifying        : python3-setools-4.3.0-5.el8.x86_64                   20/27 
+  Verifying        : rpm-plugin-selinux-4.14.3-36.0.1.el8_10.x86_64       21/27 
+  Verifying        : selinux-policy-3.14.3-139.0.2.el8_10.2.noarch        22/27 
+  Verifying        : selinux-policy-devel-3.14.3-139.0.2.el8_10.2.noarc   23/27 
+  Verifying        : selinux-policy-minimum-3.14.3-139.0.2.el8_10.2.noa   24/27 
+  Verifying        : zlib-devel-1.2.11-25.el8.x86_64                      25/27 
+  Verifying        : bison-3.0.4-10.el8.x86_64                            26/27 
+  Verifying        : flex-2.6.1-9.el8.x86_64                              27/27 
+
+Installed:
+  bison-3.0.4-10.el8.x86_64                                                     
+  checkpolicy-2.9-1.el8.x86_64                                                  
+  flex-2.6.1-9.el8.x86_64                                                       
+  keyutils-libs-devel-1.5.10-9.0.1.el8.x86_64                                   
+  krb5-devel-1.18.2-34.0.1.el8_10.1.x86_64                                      
+  libcom_err-devel-1.45.6-7.el8_10.x86_64                                       
+  libkadm5-1.18.2-34.0.1.el8_10.1.x86_64                                        
+  libselinux-devel-2.9-11.el8_10.x86_64                                         
+  libsepol-devel-2.9-3.el8.x86_64                                               
+  libverto-devel-0.3.2-2.el8.x86_64                                             
+  m4-1.4.18-7.el8.x86_64                                                        
+  openssl-devel-1:1.1.1k-19.el8_10.x86_64                                       
+  pcre2-devel-10.32-4.el8_10.x86_64                                             
+  pcre2-utf16-10.32-4.el8_10.x86_64                                             
+  pcre2-utf32-10.32-4.el8_10.x86_64                                             
+  policycoreutils-devel-2.9-26.0.1.el8_10.x86_64                                
+  policycoreutils-python-utils-2.9-26.0.1.el8_10.noarch                         
+  python3-audit-3.1.2-1.0.1.el8_10.1.x86_64                                     
+  python3-libselinux-2.9-11.el8_10.x86_64                                       
+  python3-libsemanage-2.9-12.el8_10.x86_64                                      
+  python3-policycoreutils-2.9-26.0.1.el8_10.noarch                              
+  python3-setools-4.3.0-5.el8.x86_64                                            
+  rpm-plugin-selinux-4.14.3-36.0.1.el8_10.x86_64                                
+  selinux-policy-3.14.3-139.0.2.el8_10.2.noarch                                 
+  selinux-policy-devel-3.14.3-139.0.2.el8_10.2.noarch                           
+  selinux-policy-minimum-3.14.3-139.0.2.el8_10.2.noarch                         
+  zlib-devel-1.2.11-25.el8.x86_64                                               
+
+Complete!
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.RAJnSK
++ umask 022
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ rm -rf dma-0.14
++ /usr/bin/gzip -dc /home/builder/rpmbuild.hN4Tdu/SOURCES/dma-0.14.tar.gz
++ /usr/bin/tar -xof -
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd dma-0.14
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ echo 'Patch #0 (0001-Makefile-Avoid-data-race-in-parallel-builds.patch):'
+Patch #0 (0001-Makefile-Avoid-data-race-in-parallel-builds.patch):
++ /usr/bin/patch --no-backup-if-mismatch -p1 --fuzz=0
+patching file Makefile
++ echo 'Patch #1 (0002-Add-support-for-AUTH-PLAIN.patch):'
+Patch #1 (0002-Add-support-for-AUTH-PLAIN.patch):
++ /usr/bin/patch --no-backup-if-mismatch -p1 --fuzz=0
+patching file crypto.c
+patching file dma.h
+patching file net.c
++ exit 0
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.vfsOg7
++ umask 022
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ cd dma-0.14
++ CFLAGS='-O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ export CFLAGS
++ CXXFLAGS='-O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ export CXXFLAGS
++ FFLAGS='-O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -I/usr/lib64/gfortran/modules'
++ export FFLAGS
++ FCFLAGS='-O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -I/usr/lib64/gfortran/modules'
++ export FCFLAGS
++ LDFLAGS='-Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld'
++ export LDFLAGS
++ export 'CFLAGS=-O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ CFLAGS='-O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ export 'LDFLAGS=-Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld'
++ LDFLAGS='-Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld'
++ printf '%s\n' '#include <string.h>' 'int main(void) { char buf[8]; return (int)strlcpy(buf, "dma", sizeof buf); }'
++ gcc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Werror=implicit-function-declaration -x c - -o conftest -Wl,-z,relro -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld
+<stdin>: In function 'main':
+<stdin>:2:43: error: implicit declaration of function 'strlcpy'; did you mean 'strncpy'? [-Werror=implicit-function-declaration]
+cc1: some warnings being treated as errors
++ rm -f conftest
++ /usr/bin/make -O -j8 PREFIX=/usr SBIN=/usr/sbin LIBEXEC=/usr/libexec/dma CONFDIR=/etc/dma 'YACC=bison -y'
+lex -t aliases_scan.l > aliases_scan.c
+bison -y -d -o aliases_parse.c aliases_parse.y
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o base64.o -c base64.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o conf.o -c conf.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o mail.o -c mail.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dns.o -c dns.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dfcompat.o -c dfcompat.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o crypto.o -c crypto.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o local.o -c local.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dma.o -c dma.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o net.o -c net.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld  dma-mbox-create.c   -o dma-mbox-create
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o spool.o -c spool.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o util.o -c util.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_parse.o -c aliases_parse.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_scan.o -c aliases_scan.c
+cc -Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -o dma aliases_parse.o aliases_scan.o base64.o conf.o crypto.o dma.o dns.o local.o mail.o net.o spool.o util.o dfcompat.o -lssl -lcrypto -lresolv
++ mkdir selinux
++ cp /home/builder/rpmbuild.hN4Tdu/SOURCES/dma.fc selinux/dma.fc
++ cp /home/builder/rpmbuild.hN4Tdu/SOURCES/dma.te selinux/dma.te
++ make -C selinux -f /usr/share/selinux/devel/Makefile dma.pp
+make: Entering directory '/home/builder/rpmbuild.hN4Tdu/BUILD/dma-0.14/selinux'
+Compiling targeted dma module
+Creating targeted dma.pp policy package
+rm tmp/dma.mod.fc tmp/dma.mod
+make: Leaving directory '/home/builder/rpmbuild.hN4Tdu/BUILD/dma-0.14/selinux'
++ exit 0
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.B0f5pD
++ umask 022
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ '[' /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64 '!=' / ']'
++ rm -rf /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64
+++ dirname /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64
++ mkdir -p /home/builder/rpmbuild.hN4Tdu/BUILDROOT
++ mkdir /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64
++ cd dma-0.14
++ install -Dpm0755 dma /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/sbin/dma
++ install -Dpm0755 dma-mbox-create /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/libexec/dma/dma-mbox-create
++ install -Dpm0644 dma.8 /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/man/man8/dma.8
++ install -Dpm0644 dma.conf /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/etc/dma/dma.conf
++ install -Dpm0640 auth.conf /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/etc/dma/auth.conf
++ install -dm2775 /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/var/spool/dma
++ ln -s dma /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/sbin/sendmail.dma
++ ln -s dma /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/sbin/mailq.dma
++ install -Dpm0644 /home/builder/rpmbuild.hN4Tdu/SOURCES/dma-queue.service /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/lib/systemd/system/dma-queue.service
++ install -Dpm0644 /home/builder/rpmbuild.hN4Tdu/SOURCES/dma-queue.timer /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/lib/systemd/system/dma-queue.timer
++ sed -i 's|@SBINDIR@|/usr/sbin|g' /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/lib/systemd/system/dma-queue.service
++ install -Dpm0644 selinux/dma.pp /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/selinux/packages/dma.pp
++ /usr/lib/rpm/find-debuginfo.sh -j8 --strict-build-id -m -i --build-id-seed 0.14-2.el8 --unique-debug-suffix -0.14-2.el8.x86_64 --unique-debug-src-base dma-0.14-2.el8.x86_64 --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 -S debugsourcefiles.list /home/builder/rpmbuild.hN4Tdu/BUILD/dma-0.14
+extracting debug info from /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/sbin/dma
+extracting debug info from /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/libexec/dma/dma-mbox-create
+/usr/lib/rpm/sepdebugcrcfix: Updated 2 CRC32s, 0 CRC32s did match.
+317 blocks
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
+/sbin/ldconfig: Warning: ignoring configuration file that cannot be opened: /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/etc/ld.so.conf: No such file or directory
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/rpm/brp-python-bytecompile '' 1
++ /usr/lib/rpm/brp-python-hardlink
++ PYTHON3=/usr/libexec/platform-python
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
+Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.lTGt08
++ umask 022
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ cd dma-0.14
++ readelf -h dma
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x4830
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          347880 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         11
+  Size of section headers:           64 (bytes)
+  Number of section headers:         40
+  Section header string table index: 39
++ readelf -h dma-mbox-create
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0xd30
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          24832 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         11
+  Size of section headers:           64 (bytes)
+  Number of section headers:         40
+  Section header string table index: 39
++ strings dma
++ grep -F /usr/libexec/dma
+/usr/libexec/dma/dma-mbox-create
+cannot execute /usr/libexec/dma/dma-mbox-create: %m
++ strings dma
++ grep -F /etc/dma
+/etc/dma/dma.conf
++ exit 0
+Processing files: dma-0.14-2.el8.x86_64
+Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.8b69K4
++ umask 022
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ cd dma-0.14
++ DOCDIR=/home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/doc/dma
++ export LC_ALL=C
++ LC_ALL=C
++ export DOCDIR
++ /usr/bin/mkdir -p /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/doc/dma
++ cp -pr README.markdown /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/doc/dma
++ cp -pr INSTALL /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/doc/dma
++ exit 0
+Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.sSJ2PB
++ umask 022
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ cd dma-0.14
++ LICENSEDIR=/home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/licenses/dma
++ export LC_ALL=C
++ LC_ALL=C
++ export LICENSEDIR
++ /usr/bin/mkdir -p /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/licenses/dma
++ cp -pr LICENSE /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/licenses/dma
++ cp -pr dfcompat.c /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64/usr/share/licenses/dma
++ exit 0
+Provides: MTA config(dma) = 0.14-2.el8 dma = 0.14-2.el8 dma(x86-64) = 0.14-2.el8
+Requires(interp): /bin/sh /bin/sh /bin/sh
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires(post): /bin/sh alternatives systemd
+Requires(preun): /bin/sh alternatives systemd
+Requires(postun): /bin/sh systemd
+Requires: libc.so.6()(64bit) libc.so.6(GLIBC_2.11)(64bit) libc.so.6(GLIBC_2.14)(64bit) libc.so.6(GLIBC_2.2.5)(64bit) libc.so.6(GLIBC_2.3)(64bit) libc.so.6(GLIBC_2.3.4)(64bit) libc.so.6(GLIBC_2.4)(64bit) libc.so.6(GLIBC_2.8)(64bit) libcrypto.so.1.1()(64bit) libcrypto.so.1.1(OPENSSL_1_1_0)(64bit) libresolv.so.2()(64bit) libresolv.so.2(GLIBC_2.2.5)(64bit) libresolv.so.2(GLIBC_2.9)(64bit) libssl.so.1.1()(64bit) libssl.so.1.1(OPENSSL_1_1_0)(64bit) rtld(GNU_HASH)
+Conflicts: dma-git
+Processing files: dma-selinux-0.14-2.el8.noarch
+Provides: dma-selinux = 0.14-2.el8
+Requires(interp): /bin/sh /bin/sh
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires(post): /bin/sh /usr/bin/grep policycoreutils
+Requires(postun): /bin/sh /usr/bin/grep policycoreutils
+Conflicts: dma-git-selinux
+Supplements: (dma = 0.14-2.el8 and selinux-policy-targeted)
+Processing files: dma-debugsource-0.14-2.el8.x86_64
+Provides: dma-debugsource = 0.14-2.el8 dma-debugsource(x86-64) = 0.14-2.el8
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Processing files: dma-debuginfo-0.14-2.el8.x86_64
+Provides: debuginfo(build-id) = 3140e6a2c142144ffc6e074fe3c8fe3d11cedf52 debuginfo(build-id) = 7372f26edbec6549b8e6e36702e0902124881921 dma-debuginfo = 0.14-2.el8 dma-debuginfo(x86-64) = 0.14-2.el8
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Recommends: dma-debugsource(x86-64) = 0.14-2.el8
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64
+Wrote: /home/builder/rpmbuild.hN4Tdu/SRPMS/dma-0.14-2.el8.src.rpm
+Wrote: /home/builder/rpmbuild.hN4Tdu/RPMS/x86_64/dma-0.14-2.el8.x86_64.rpm
+Wrote: /home/builder/rpmbuild.hN4Tdu/RPMS/noarch/dma-selinux-0.14-2.el8.noarch.rpm
+Wrote: /home/builder/rpmbuild.hN4Tdu/RPMS/x86_64/dma-debugsource-0.14-2.el8.x86_64.rpm
+Wrote: /home/builder/rpmbuild.hN4Tdu/RPMS/x86_64/dma-debuginfo-0.14-2.el8.x86_64.rpm
+Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.vaTeI2
++ umask 022
++ cd /home/builder/rpmbuild.hN4Tdu/BUILD
++ cd dma-0.14
++ /usr/bin/rm -rf /home/builder/rpmbuild.hN4Tdu/BUILDROOT/dma-0.14-2.el8.x86_64
++ exit 0
+Build complete: /output/RPMS and /output/SRPMS

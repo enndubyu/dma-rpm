@@ -1,0 +1,32 @@
+name: Trigger dma build upon spec update 
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'stable/dma.spec'
+  workflow_dispatch:
+
+jobs:
+  notify-webhook:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call COPR webhook to trigger new build of dma
+        env:
+          WEBHOOK_URL: ${{ secrets.DMA_WEBHOOK_URL }}
+          WEBHOOK_PAYLOAD: |
+            {
+              "event": "dma_rebuild",
+              "repository": ${{ toJSON(github.repository) }},
+              "branch": ${{ toJSON(github.ref_name) }},
+              "commit": ${{ toJSON(github.sha) }},
+              "actor": ${{ toJSON(github.actor) }},
+              "trigger": ${{ toJSON(github.event_name) }}
+            }
+        run: |
+          test -n "$WEBHOOK_URL"
+          curl --fail --silent --show-error --connect-timeout 15 --max-time 90 \
+            --request POST --output /dev/null "$WEBHOOK_URL" \
+            -H "Content-Type: application/json" \
+            --data "$WEBHOOK_PAYLOAD"

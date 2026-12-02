@@ -1,0 +1,9 @@
+[Unit]
+Description=Retry queued DragonFly Mail Agent messages
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=@SBINDIR@/dma -D -q
+# Do not set NoNewPrivileges: local mailbox creation uses a setuid helper.

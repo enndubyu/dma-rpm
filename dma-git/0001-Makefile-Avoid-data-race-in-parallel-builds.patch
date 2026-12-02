@@ -1,0 +1,27 @@
+From 2cc8b92385a168ded8be6fe3f0fe8fa3fa3c0aa6 Mon Sep 17 00:00:00 2001
+From: Nick Winterer <nw@berkeley.edu>
+Date: Tue, 8 Dec 2026 04:20:50 -0800
+Subject: [PATCH] Makefile: Avoid data race in parallel builds
+
+Adds a dependency to prevent multithreaded builds from trying to compile
+the lexer before yacc finishes generating `aliases_parse.h`.
+---
+ Makefile | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/Makefile b/Makefile
+index 8cae5b2..537f175 100644
+--- a/Makefile
++++ b/Makefile
+@@ -87,6 +87,8 @@ install-etc:
+ aliases_parse.c: aliases_parse.y
+ 	${YACC} -d -o aliases_parse.c aliases_parse.y
+ 
++aliases_scan.o: aliases_parse.c
++
+ aliases_scan.c: aliases_scan.l
+ 	${LEX} -t aliases_scan.l > aliases_scan.c
+ 
+-- 
+2.56.0.windows.2
+

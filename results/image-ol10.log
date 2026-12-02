@@ -1,0 +1,22 @@
+STEP 1/7: FROM docker.io/library/oraclelinux:10
+STEP 2/7: ARG EL_VERSION
+--> Using cache f979a17271184108f7a62a456d2d860cecdbb5f75496a20ea344cb0aef23dc8b
+--> f979a1727118
+STEP 3/7: ARG ENABLE_EPEL=0
+--> Using cache 6ab628abf7b007a54ed629a4b9ff5bd741e1b8555acf4ca23af327ff9fb3df76
+--> 6ab628abf7b0
+STEP 4/7: RUN dnf -y install dnf-plugins-core oraclelinux-release-el${EL_VERSION}     && dnf config-manager --set-enabled ol${EL_VERSION}_codeready_builder     && if [ "$ENABLE_EPEL" = 1 ]; then dnf -y install oracle-epel-release-el${EL_VERSION}; fi     && dnf -y install rpm-build redhat-rpm-config gcc gcc-c++ make        patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux git-core python3     && useradd --create-home builder     && dnf clean packages
+--> Using cache c3b67f353e9da8b3b2e2a68920a101ea2fd35083e249f216bcf13267a64a535d
+--> c3b67f353e9d
+STEP 5/7: COPY build-rpm.sh /usr/local/bin/build-rpm
+--> Using cache c0e588e7366bbd50a5a77c19ca86f99e29232887d67fbcc82c32847f04145d50
+--> c0e588e7366b
+STEP 6/7: RUN chmod 0755 /usr/local/bin/build-rpm
+--> Using cache 7f415c298d7d018c228a5323efdbbfb66648f9c43b2109e2adbf213c05fade2f
+--> 7f415c298d7d
+STEP 7/7: ENTRYPOINT ["/usr/local/bin/build-rpm"]
+--> Using cache db0a5989b132d91761696a5be7fc42099bc3de0cb09f53d76f097ae1c1d8c6a7
+COMMIT localhost/dma-epel-builder:ol10-amd64
+--> db0a5989b132
+Successfully tagged localhost/dma-epel-builder:ol10-amd64
+db0a5989b132d91761696a5be7fc42099bc3de0cb09f53d76f097ae1c1d8c6a7

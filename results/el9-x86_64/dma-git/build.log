@@ -1,0 +1,457 @@
+Last metadata expiration check: 1:28:17 ago on Sun Dec 20 07:52:25 2026.
+Package binutils-2.35.2-72.0.1.el9.x86_64 is already installed.
+Package gcc-11.5.0-17.0.1.el9_9.x86_64 is already installed.
+Package make-1:4.3-8.el9.x86_64 is already installed.
+Package patch-2.7.6-16.el9_9.1.x86_64 is already installed.
+Package redhat-rpm-config-211-1.0.1.el9.noarch is already installed.
+Package systemd-rpm-macros-252-79.0.1.el9_9.1.noarch is already installed.
+Dependencies resolved.
+======================================================================================
+ Package                        Arch    Version               Repository          Size
+======================================================================================
+Installing:
+ bison                          x86_64  3.7.4-5.el9           ol9_appstream      1.0 M
+ flex                           x86_64  2.6.4-9.el9           ol9_appstream      341 k
+ openssl-devel                  x86_64  1:3.5.10-1.0.1.el9_9  ol9_appstream      4.3 M
+ selinux-policy-devel           noarch  38.1.86-1.0.1.el9     ol9_appstream      2.6 M
+Installing dependencies:
+ checkpolicy                    x86_64  3.6-1.el9             ol9_appstream      362 k
+ m4                             x86_64  1.4.19-1.el9          ol9_appstream      333 k
+ policycoreutils-devel          x86_64  3.6-9.el9             ol9_appstream      167 k
+ policycoreutils-python-utils   noarch  3.6-9.el9             ol9_appstream      112 k
+ python3-audit                  x86_64  3.1.5-9.0.1.el9       ol9_appstream       88 k
+ python3-distro                 noarch  1.5.0-7.el9           ol9_appstream       50 k
+ python3-libselinux             x86_64  3.6-4.el9             ol9_appstream      197 k
+ python3-libsemanage            x86_64  3.6-5.el9_6           ol9_appstream       83 k
+ python3-policycoreutils        noarch  3.6-9.el9             ol9_appstream      2.3 M
+ python3-setools                x86_64  4.4.4-1.el9           ol9_baseos_latest  802 k
+ python3-setuptools             noarch  53.0.0-15.el9         ol9_baseos_latest  1.3 M
+ rpm-plugin-selinux             x86_64  4.16.1.3-45.0.1.el9_9 ol9_baseos_latest   15 k
+ selinux-policy                 noarch  38.1.86-1.0.1.el9     ol9_baseos_latest   48 k
+ selinux-policy-targeted        noarch  38.1.86-1.0.1.el9     ol9_baseos_latest  7.9 M
+
+Transaction Summary
+======================================================================================
+Install  18 Packages
+
+Total download size: 22 M
+Installed size: 66 M
+Downloading Packages:
+(1/18): rpm-plugin-selinux-4.16.1.3-45.0.1.el9_  31 kB/s |  15 kB     00:00    
+(2/18): selinux-policy-38.1.86-1.0.1.el9.noarch 193 kB/s |  48 kB     00:00    
+(3/18): python3-setools-4.4.4-1.el9.x86_64.rpm  681 kB/s | 802 kB     00:01    
+(4/18): python3-setuptools-53.0.0-15.el9.noarch 1.0 MB/s | 1.3 MB     00:01    
+(5/18): bison-3.7.4-5.el9.x86_64.rpm            1.8 MB/s | 1.0 MB     00:00    
+(6/18): flex-2.6.4-9.el9.x86_64.rpm             1.7 MB/s | 341 kB     00:00    
+(7/18): checkpolicy-3.6-1.el9.x86_64.rpm        413 kB/s | 362 kB     00:00    
+(8/18): m4-1.4.19-1.el9.x86_64.rpm              1.4 MB/s | 333 kB     00:00    
+(9/18): policycoreutils-devel-3.6-9.el9.x86_64. 753 kB/s | 167 kB     00:00    
+(10/18): selinux-policy-targeted-38.1.86-1.0.1. 2.9 MB/s | 7.9 MB     00:02    
+(11/18): policycoreutils-python-utils-3.6-9.el9  99 kB/s | 112 kB     00:01    
+(12/18): python3-audit-3.1.5-9.0.1.el9.x86_64.r 532 kB/s |  88 kB     00:00    
+(13/18): python3-distro-1.5.0-7.el9.noarch.rpm  357 kB/s |  50 kB     00:00    
+(14/18): python3-libselinux-3.6-4.el9.x86_64.rp 991 kB/s | 197 kB     00:00    
+(15/18): python3-libsemanage-3.6-5.el9_6.x86_64 532 kB/s |  83 kB     00:00    
+(16/18): openssl-devel-3.5.10-1.0.1.el9_9.x86_6 2.6 MB/s | 4.3 MB     00:01    
+(17/18): python3-policycoreutils-3.6-9.el9.noar 2.3 MB/s | 2.3 MB     00:01    
+(18/18): selinux-policy-devel-38.1.86-1.0.1.el9 2.5 MB/s | 2.6 MB     00:01    
+--------------------------------------------------------------------------------
+Total                                           4.5 MB/s |  22 MB     00:04     
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.0.1.el9.noarch       1/1 
+  Preparing        :                                                        1/1 
+  Installing       : selinux-policy-38.1.86-1.0.1.el9.noarch               1/18 
+  Running scriptlet: selinux-policy-38.1.86-1.0.1.el9.noarch               1/18 
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.0.1.el9.noarch      2/18 
+  Installing       : selinux-policy-targeted-38.1.86-1.0.1.el9.noarch      2/18 
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.0.1.el9.noarch      2/18 
+  Installing       : m4-1.4.19-1.el9.x86_64                                3/18 
+  Installing       : python3-libselinux-3.6-4.el9.x86_64                   4/18 
+  Installing       : checkpolicy-3.6-1.el9.x86_64                          5/18 
+  Installing       : python3-setuptools-53.0.0-15.el9.noarch               6/18 
+  Installing       : python3-setools-4.4.4-1.el9.x86_64                    7/18 
+  Installing       : python3-distro-1.5.0-7.el9.noarch                     8/18 
+  Installing       : python3-libsemanage-3.6-5.el9_6.x86_64                9/18 
+  Installing       : python3-audit-3.1.5-9.0.1.el9.x86_64                 10/18 
+  Installing       : python3-policycoreutils-3.6-9.el9.noarch             11/18 
+  Installing       : policycoreutils-python-utils-3.6-9.el9.noarch        12/18 
+  Installing       : policycoreutils-devel-3.6-9.el9.x86_64               13/18 
+  Installing       : selinux-policy-devel-38.1.86-1.0.1.el9.noarch        14/18 
+  Running scriptlet: selinux-policy-devel-38.1.86-1.0.1.el9.noarch        14/18 
+  Installing       : bison-3.7.4-5.el9.x86_64                             15/18 
+  Installing       : flex-2.6.4-9.el9.x86_64                              16/18 
+  Installing       : rpm-plugin-selinux-4.16.1.3-45.0.1.el9_9.x86_64      17/18 
+  Installing       : openssl-devel-1:3.5.10-1.0.1.el9_9.x86_64            18/18 
+  Running scriptlet: selinux-policy-targeted-38.1.86-1.0.1.el9.noarch     18/18 
+  Running scriptlet: openssl-devel-1:3.5.10-1.0.1.el9_9.x86_64            18/18 
+  Verifying        : python3-setools-4.4.4-1.el9.x86_64                    1/18 
+  Verifying        : python3-setuptools-53.0.0-15.el9.noarch               2/18 
+  Verifying        : rpm-plugin-selinux-4.16.1.3-45.0.1.el9_9.x86_64       3/18 
+  Verifying        : selinux-policy-38.1.86-1.0.1.el9.noarch               4/18 
+  Verifying        : selinux-policy-targeted-38.1.86-1.0.1.el9.noarch      5/18 
+  Verifying        : bison-3.7.4-5.el9.x86_64                              6/18 
+  Verifying        : checkpolicy-3.6-1.el9.x86_64                          7/18 
+  Verifying        : flex-2.6.4-9.el9.x86_64                               8/18 
+  Verifying        : m4-1.4.19-1.el9.x86_64                                9/18 
+  Verifying        : openssl-devel-1:3.5.10-1.0.1.el9_9.x86_64            10/18 
+  Verifying        : policycoreutils-devel-3.6-9.el9.x86_64               11/18 
+  Verifying        : policycoreutils-python-utils-3.6-9.el9.noarch        12/18 
+  Verifying        : python3-audit-3.1.5-9.0.1.el9.x86_64                 13/18 
+  Verifying        : python3-distro-1.5.0-7.el9.noarch                    14/18 
+  Verifying        : python3-libselinux-3.6-4.el9.x86_64                  15/18 
+  Verifying        : python3-libsemanage-3.6-5.el9_6.x86_64               16/18 
+  Verifying        : python3-policycoreutils-3.6-9.el9.noarch             17/18 
+  Verifying        : selinux-policy-devel-38.1.86-1.0.1.el9.noarch        18/18 
+
+Installed:
+  bison-3.7.4-5.el9.x86_64                                                      
+  checkpolicy-3.6-1.el9.x86_64                                                  
+  flex-2.6.4-9.el9.x86_64                                                       
+  m4-1.4.19-1.el9.x86_64                                                        
+  openssl-devel-1:3.5.10-1.0.1.el9_9.x86_64                                     
+  policycoreutils-devel-3.6-9.el9.x86_64                                        
+  policycoreutils-python-utils-3.6-9.el9.noarch                                 
+  python3-audit-3.1.5-9.0.1.el9.x86_64                                          
+  python3-distro-1.5.0-7.el9.noarch                                             
+  python3-libselinux-3.6-4.el9.x86_64                                           
+  python3-libsemanage-3.6-5.el9_6.x86_64                                        
+  python3-policycoreutils-3.6-9.el9.noarch                                      
+  python3-setools-4.4.4-1.el9.x86_64                                            
+  python3-setuptools-53.0.0-15.el9.noarch                                       
+  rpm-plugin-selinux-4.16.1.3-45.0.1.el9_9.x86_64                               
+  selinux-policy-38.1.86-1.0.1.el9.noarch                                       
+  selinux-policy-devel-38.1.86-1.0.1.el9.noarch                                 
+  selinux-policy-targeted-38.1.86-1.0.1.el9.noarch                              
+
+Complete!
+setting SOURCE_DATE_EPOCH=1796601600
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.Dmf18h
++ umask 022
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ rm -rf dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ /usr/bin/gzip -dc /home/builder/rpmbuild.SSnR8x/SOURCES/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70.tar.gz
++ /usr/bin/tar -xof -
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ /usr/bin/cat /home/builder/rpmbuild.SSnR8x/SOURCES/0001-Makefile-Avoid-data-race-in-parallel-builds.patch
++ /usr/bin/patch -s --fuzz=0 --no-backup-if-mismatch
++ printf 'v0.14+git499.f4e1d913e6f3\n'
++ printf '\naliases_scan.o: aliases_parse.h\naliases_parse.h: aliases_parse.c\n'
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.K7LBXg
++ umask 022
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ export CFLAGS
++ CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ export CXXFLAGS
++ FFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -I/usr/lib64/gfortran/modules'
++ export FFLAGS
++ FCFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -I/usr/lib64/gfortran/modules'
++ export FCFLAGS
++ LDFLAGS='-Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 '
++ export LDFLAGS
++ LT_SYS_LIBRARY_PATH=/usr/lib64:
++ export LT_SYS_LIBRARY_PATH
++ CC=gcc
++ export CC
++ CXX=g++
++ export CXX
++ export 'CFLAGS=-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
++ export 'LDFLAGS=-Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 '
++ LDFLAGS='-Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 '
++ printf '%s\n' '#include <string.h>' 'int main(void) { char buf[8]; return (int)strlcpy(buf, "dma", sizeof buf); }'
++ gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Werror=implicit-function-declaration -x c - -o conftest -Wl,-z,relro -Wl,--as-needed -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1
+<stdin>: In function 'main':
+<stdin>:2:43: error: implicit declaration of function 'strlcpy'; did you mean 'strncpy'? [-Werror=implicit-function-declaration]
+cc1: some warnings being treated as errors
++ rm -f conftest
++ /usr/bin/make -O -j8 V=1 VERBOSE=1 PREFIX=/usr SBIN=/usr/sbin LIBEXEC=/usr/libexec/dma CONFDIR=/etc/dma 'YACC=bison -y'
+lex -t aliases_scan.l > aliases_scan.c
+bison -y -d -o aliases_parse.c aliases_parse.y
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o base64.o -c base64.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dns.o -c dns.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o crypto.o -c crypto.c
+crypto.c: In function 'hmac_md5':
+crypto.c:314:17: warning: 'MD5_Init' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  314 |                 MD5_Init(&tctx);
+      |                 ^~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+crypto.c:315:17: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  315 |                 MD5_Update(&tctx, key, key_len);
+      |                 ^~~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:316:17: warning: 'MD5_Final' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  316 |                 MD5_Final(tk, &tctx);
+      |                 ^~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+crypto.c:348:9: warning: 'MD5_Init' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  348 |         MD5_Init(&context);                   /* init context for 1st
+      |         ^~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+crypto.c:350:9: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  350 |         MD5_Update(&context, k_ipad, 64);     /* start with inner pad */
+      |         ^~~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:351:9: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  351 |         MD5_Update(&context, text, text_len); /* then text of datagram */
+      |         ^~~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:352:9: warning: 'MD5_Final' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  352 |         MD5_Final(digest, &context);          /* finish up 1st pass */
+      |         ^~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+crypto.c:356:9: warning: 'MD5_Init' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  356 |         MD5_Init(&context);                   /* init context for 2nd
+      |         ^~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:49:27: note: declared here
+   49 | OSSL_DEPRECATEDIN_3_0 int MD5_Init(MD5_CTX *c);
+      |                           ^~~~~~~~
+crypto.c:358:9: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  358 |         MD5_Update(&context, k_opad, 64);     /* start with outer pad */
+      |         ^~~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:359:9: warning: 'MD5_Update' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  359 |         MD5_Update(&context, digest, 16);     /* then results of 1st
+      |         ^~~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:50:27: note: declared here
+   50 | OSSL_DEPRECATEDIN_3_0 int MD5_Update(MD5_CTX *c, const void *data, size_t len);
+      |                           ^~~~~~~~~~
+crypto.c:361:9: warning: 'MD5_Final' is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+  361 |         MD5_Final(digest, &context);          /* finish up 2nd pass */
+      |         ^~~~~~~~~
+In file included from crypto.c:40:
+/usr/include/openssl/md5.h:51:27: note: declared here
+   51 | OSSL_DEPRECATEDIN_3_0 int MD5_Final(unsigned char *md, MD5_CTX *c);
+      |                           ^~~~~~~~~
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dfcompat.o -c dfcompat.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o mail.o -c mail.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o conf.o -c conf.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o local.o -c local.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o spool.o -c spool.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o net.o -c net.c
+In file included from /usr/include/string.h:535,
+                 from /usr/include/openssl/ec.h:23,
+                 from /usr/include/openssl/x509.h:35,
+                 from /usr/include/openssl/ssl.h:34,
+                 from net.c:49:
+In function 'strncat',
+    inlined from 'read_remote.part.0' at net.c:183:4:
+/usr/include/bits/string_fortified.h:138:10: warning: '__strncat_chk' output may be truncated copying between 0 and 1023 bytes from a string of length 2047 [-Wstringop-truncation]
+  138 |   return __builtin___strncat_chk (__dest, __src, __len,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  139 |                                   __glibc_objsize (__dest));
+      |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dma.o -c dma.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o util.o -c util.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1   dma-mbox-create.c   -o dma-mbox-create
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_parse.o -c aliases_parse.c
+gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v2 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_scan.o -c aliases_scan.c
+gcc -Wl,-z,relro -Wl,--as-needed  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -o dma aliases_parse.o aliases_scan.o base64.o conf.o crypto.o dma.o dns.o local.o mail.o net.o spool.o util.o dfcompat.o -lssl -lcrypto -lresolv
++ mkdir selinux
++ cp /home/builder/rpmbuild.SSnR8x/SOURCES/dma-git.fc selinux/dma_git.fc
++ cp /home/builder/rpmbuild.SSnR8x/SOURCES/dma-git.te selinux/dma_git.te
++ make -C selinux -f /usr/share/selinux/devel/Makefile dma_git.pp
+make: Entering directory '/home/builder/rpmbuild.SSnR8x/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
+Compiling targeted dma_git module
+Creating targeted dma_git.pp policy package
+rm tmp/dma_git.mod.fc tmp/dma_git.mod
+make: Leaving directory '/home/builder/rpmbuild.SSnR8x/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.N1D83S
++ umask 022
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ '[' '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64' '!=' / ']'
++ rm -rf '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64'
+++ dirname '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64'
++ mkdir -p /home/builder/rpmbuild.SSnR8x/BUILDROOT
++ mkdir '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64'
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ install -Dpm0755 dma '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/sbin/dma'
++ install -Dpm0755 dma-mbox-create '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/libexec/dma/dma-mbox-create'
++ install -Dpm0644 dma.8 '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/man/man8/dma.8'
++ install -Dpm0644 dma.conf '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/etc/dma/dma.conf'
++ install -Dpm0640 auth.conf '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/etc/dma/auth.conf'
++ install -dm2775 '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/var/spool/dma'
++ ln -s dma '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/sbin/sendmail.dma-git'
++ ln -s dma '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/sbin/mailq.dma-git'
++ install -Dpm0644 /home/builder/rpmbuild.SSnR8x/SOURCES/dma-queue.service '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/lib/systemd/system/dma-queue.service'
++ install -Dpm0644 /home/builder/rpmbuild.SSnR8x/SOURCES/dma-queue.timer '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/lib/systemd/system/dma-queue.timer'
++ sed -i 's|@SBINDIR@|/usr/sbin|g' '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/lib/systemd/system/dma-queue.service'
++ install -Dpm0644 selinux/dma_git.pp '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/selinux/packages/dma_git.pp'
++ /usr/bin/find-debuginfo -j8 --strict-build-id -m -i --build-id-seed '0.14^git499.gf4e1d913e6f3-2.el9' --unique-debug-suffix '-0.14^git499.gf4e1d913e6f3-2.el9.x86_64' --unique-debug-src-base 'dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64' --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 --remove-section .gnu.build.attributes -S debugsourcefiles.list /home/builder/rpmbuild.SSnR8x/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
+extracting debug info from /home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/libexec/dma/dma-mbox-create
+extracting debug info from /home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/sbin/dma
+original debug info size: 312kB, size after compression: 292kB
+/usr/bin/sepdebugcrcfix: Updated 2 CRC32s, 0 CRC32s did match.
+404 blocks
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/strip
++ /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0
++ /usr/lib/rpm/brp-python-hardlink
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
+Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.MpVnFu
++ umask 022
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ readelf -h dma
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x5e50
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          304800 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         13
+  Size of section headers:           64 (bytes)
+  Number of section headers:         41
+  Section header string table index: 40
++ readelf -h dma-mbox-create
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x1460
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          25024 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         13
+  Size of section headers:           64 (bytes)
+  Number of section headers:         41
+  Section header string table index: 40
++ strings dma
++ grep -F /usr/libexec/dma
+/usr/libexec/dma/dma-mbox-create
+cannot execute /usr/libexec/dma/dma-mbox-create: %m
++ strings dma
++ grep -F /etc/dma
+/etc/dma/dma.conf
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Processing files: dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64
+Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.VVu1A6
++ umask 022
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ DOCDIR='/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/doc/dma-git'
++ export LC_ALL=C
++ LC_ALL=C
++ export DOCDIR
++ /usr/bin/mkdir -p '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/doc/dma-git'
++ cp -pr README.markdown '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/doc/dma-git'
++ cp -pr INSTALL '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/doc/dma-git'
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.D5HMlF
++ umask 022
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ LICENSEDIR='/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/licenses/dma-git'
++ export LC_ALL=C
++ LC_ALL=C
++ export LICENSEDIR
++ /usr/bin/mkdir -p '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/licenses/dma-git'
++ cp -pr LICENSE '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/licenses/dma-git'
++ cp -pr dfcompat.c '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64/usr/share/licenses/dma-git'
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Provides: MTA config(dma-git) = 0.14^git499.gf4e1d913e6f3-2.el9 dma-git = 0.14^git499.gf4e1d913e6f3-2.el9 dma-git(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el9
+Requires(interp): /bin/sh /bin/sh /bin/sh
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires(post): /bin/sh alternatives systemd
+Requires(preun): /bin/sh alternatives systemd
+Requires(postun): /bin/sh systemd
+Requires: libc.so.6()(64bit) libc.so.6(GLIBC_2.11)(64bit) libc.so.6(GLIBC_2.14)(64bit) libc.so.6(GLIBC_2.2.5)(64bit) libc.so.6(GLIBC_2.3)(64bit) libc.so.6(GLIBC_2.3.4)(64bit) libc.so.6(GLIBC_2.33)(64bit) libc.so.6(GLIBC_2.34)(64bit) libc.so.6(GLIBC_2.4)(64bit) libc.so.6(GLIBC_2.7)(64bit) libc.so.6(GLIBC_2.8)(64bit) libcrypto.so.3()(64bit) libcrypto.so.3(OPENSSL_3.0.0)(64bit) libresolv.so.2()(64bit) libresolv.so.2(GLIBC_2.9)(64bit) libssl.so.3()(64bit) libssl.so.3(OPENSSL_3.0.0)(64bit) rtld(GNU_HASH)
+Conflicts: dma
+Processing files: dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el9.noarch
+Provides: dma-git-selinux = 0.14^git499.gf4e1d913e6f3-2.el9
+Requires(interp): /bin/sh /bin/sh
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires(post): /bin/sh /usr/bin/grep policycoreutils
+Requires(postun): /bin/sh /usr/bin/grep policycoreutils
+Conflicts: dma-selinux
+Supplements: (dma-git = 0.14^git499.gf4e1d913e6f3-2.el9 and selinux-policy-targeted)
+Processing files: dma-git-debugsource-0.14^git499.gf4e1d913e6f3-2.el9.x86_64
+Provides: dma-git-debugsource = 0.14^git499.gf4e1d913e6f3-2.el9 dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el9
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Processing files: dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-2.el9.x86_64
+Provides: debuginfo(build-id) = 6231f2faf44b28c606d783610b9746afa50bcd7f debuginfo(build-id) = 898be2492b8bad0ace7f6b02c069a4e98caf851f dma-git-debuginfo = 0.14^git499.gf4e1d913e6f3-2.el9 dma-git-debuginfo(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el9
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Recommends: dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el9
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64
+Wrote: /home/builder/rpmbuild.SSnR8x/SRPMS/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.src.rpm
+Wrote: /home/builder/rpmbuild.SSnR8x/RPMS/noarch/dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el9.noarch.rpm
+Wrote: /home/builder/rpmbuild.SSnR8x/RPMS/x86_64/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64.rpm
+Wrote: /home/builder/rpmbuild.SSnR8x/RPMS/x86_64/dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-2.el9.x86_64.rpm
+Wrote: /home/builder/rpmbuild.SSnR8x/RPMS/x86_64/dma-git-debugsource-0.14^git499.gf4e1d913e6f3-2.el9.x86_64.rpm
+Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.GY7eFE
++ umask 022
++ cd /home/builder/rpmbuild.SSnR8x/BUILD
++ cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
++ /usr/bin/rm -rf '/home/builder/rpmbuild.SSnR8x/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el9.x86_64'
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Build complete: /output/RPMS and /output/SRPMS

@@ -1,0 +1,439 @@
+Updating and loading repositories:
+Last metadata expiration check: 1:07:04 ago on 2026-12-20 08:08:43.
+Repositories loaded.
+Package "python3-3.14.11-1.fc44.x86_64" is already installed.
+Package "python3-rpm-6.0.2-1.fc44.x86_64" is already installed.
+
+Package             Arch   Version           Repository        Size
+Installing:
+ dma                x86_64 0:0.14-2.fc44     @commandline 101.7 KiB
+ dma-selinux        noarch 0:0.14-2.fc44     @commandline  80.3 KiB
+ hostname           x86_64 0:3.25-4.fc44     fedora        41.3 KiB
+ openssl            x86_64 1:3.5.9-1.fc44    updates        1.9 MiB
+ socat              x86_64 0:1.8.1.3-1.fc44  updates        1.4 MiB
+ stunnel            x86_64 0:5.80-1.fc44     updates      389.9 KiB
+Installing dependencies:
+ cryptsetup-libs    x86_64 0:2.8.9-1.fc44    updates        3.1 MiB
+ dbus-broker        x86_64 0:37-8.fc44       fedora       394.9 KiB
+ dbus-common        noarch 1:1.16.6-1.fc44   updates       11.2 KiB
+ device-mapper      x86_64 0:1.02.212-2.fc44 fedora       346.8 KiB
+ device-mapper-libs x86_64 0:1.02.212-2.fc44 fedora       430.1 KiB
+ kbd                x86_64 0:2.9.0-4.fc44    updates        1.4 MiB
+ kbd-legacy         noarch 0:2.9.0-4.fc44    updates      559.6 KiB
+ kbd-misc           noarch 0:2.9.0-4.fc44    updates        2.4 MiB
+ kmod               x86_64 0:34.2-4.fc44     fedora       251.0 KiB
+ libseccomp         x86_64 0:2.6.1-2.fc44    updates      222.2 KiB
+ systemd            x86_64 0:259.10-1.fc44   updates       12.9 MiB
+ systemd-rpm-macros noarch 0:259.10-1.fc44   updates        8.5 KiB
+ systemd-shared     x86_64 0:259.10-1.fc44   updates        5.5 MiB
+ xkeyboard-config   noarch 0:2.47-1.fc44     fedora         6.4 MiB
+Installing weak dependencies:
+ dbus               x86_64 1:1.16.6-1.fc44   updates        0.0   B
+ kmod-libs          x86_64 0:34.2-4.fc44     fedora       139.0 KiB
+ libbpf             x86_64 2:1.6.3-2.fc44    updates      442.7 KiB
+ libxkbcommon       x86_64 0:1.13.1-2.fc44   fedora       432.2 KiB
+ qrencode-libs      x86_64 0:4.1.1-12.fc44   fedora       164.7 KiB
+ systemd-networkd   x86_64 0:259.10-1.fc44   updates        2.3 MiB
+ systemd-pam        x86_64 0:259.10-1.fc44   updates        1.2 MiB
+ systemd-resolved   x86_64 0:259.10-1.fc44   updates      655.3 KiB
+ systemd-udev       x86_64 0:259.10-1.fc44   updates       13.1 MiB
+
+Transaction Summary:
+ Installing:        29 packages
+
+Total size of inbound packages is 18 MiB. Need to download 18 MiB.
+After this operation, 56 MiB extra will be used (install 56 MiB, remove 0 B).
+[ 1/27] hostname-0:3.25-4.fc44.x86_64   100% |  68.1 KiB/s |  27.7 KiB |  00m00s
+[ 2/27] socat-0:1.8.1.3-1.fc44.x86_64   100% | 659.1 KiB/s | 394.8 KiB |  00m01s
+[ 3/27] openssl-1:3.5.9-1.fc44.x86_64   100% |   1.1 MiB/s |   1.2 MiB |  00m01s
+[ 4/27] stunnel-0:5.80-1.fc44.x86_64    100% | 259.0 KiB/s | 178.5 KiB |  00m01s
+[ 5/27] systemd-shared-0:259.10-1.fc44. 100% |   2.9 MiB/s |   2.0 MiB |  00m01s
+[ 6/27] systemd-0:259.10-1.fc44.x86_64  100% |   2.8 MiB/s |   4.3 MiB |  00m02s
+[ 7/27] device-mapper-libs-0:1.02.212-2 100% | 565.6 KiB/s | 186.6 KiB |  00m00s
+[ 8/27] libseccomp-0:2.6.1-2.fc44.x86_6 100% | 684.4 KiB/s |  76.0 KiB |  00m00s
+[ 9/27] systemd-rpm-macros-0:259.10-1.f 100% | 173.9 KiB/s |  16.0 KiB |  00m00s
+[10/27] cryptsetup-libs-0:2.8.9-1.fc44. 100% | 500.7 KiB/s | 647.9 KiB |  00m01s
+[11/27] libxkbcommon-0:1.13.1-2.fc44.x8 100% |   1.3 MiB/s | 185.8 KiB |  00m00s
+[12/27] kmod-libs-0:34.2-4.fc44.x86_64  100% | 664.1 KiB/s |  70.4 KiB |  00m00s
+[13/27] device-mapper-0:1.02.212-2.fc44 100% | 265.7 KiB/s | 141.1 KiB |  00m01s
+[14/27] qrencode-libs-0:4.1.1-12.fc44.x 100% | 667.6 KiB/s |  64.1 KiB |  00m00s
+[15/27] libbpf-2:1.6.3-2.fc44.x86_64    100% |   1.0 MiB/s | 199.3 KiB |  00m00s
+[16/27] dbus-1:1.16.6-1.fc44.x86_64     100% |  96.8 KiB/s |   7.6 KiB |  00m00s
+[17/27] dbus-broker-0:37-8.fc44.x86_64  100% |   1.4 MiB/s | 178.8 KiB |  00m00s
+[18/27] systemd-resolved-0:259.10-1.fc4 100% |   1.0 MiB/s | 286.5 KiB |  00m00s
+[19/27] systemd-networkd-0:259.10-1.fc4 100% |   1.9 MiB/s | 798.4 KiB |  00m00s
+[20/27] xkeyboard-config-0:2.47-1.fc44. 100% |   1.1 MiB/s |   1.0 MiB |  00m01s
+[21/27] dbus-common-1:1.16.6-1.fc44.noa 100% | 125.1 KiB/s |  14.3 KiB |  00m00s
+[22/27] systemd-pam-0:259.10-1.fc44.x86 100% |   1.7 MiB/s | 440.4 KiB |  00m00s
+[23/27] kmod-0:34.2-4.fc44.x86_64       100% | 931.9 KiB/s | 136.1 KiB |  00m00s
+[24/27] kbd-0:2.9.0-4.fc44.x86_64       100% |   1.6 MiB/s | 389.0 KiB |  00m00s
+[25/27] kbd-legacy-0:2.9.0-4.fc44.noarc 100% |   1.8 MiB/s | 581.3 KiB |  00m00s
+[26/27] kbd-misc-0:2.9.0-4.fc44.noarch  100% |   2.8 MiB/s |   1.7 MiB |  00m01s
+[27/27] systemd-udev-0:259.10-1.fc44.x8 100% | 557.2 KiB/s |   2.7 MiB |  00m05s
+--------------------------------------------------------------------------------
+[27/27] Total                           100% |   1.9 MiB/s |  17.7 MiB |  00m09s
+Running transaction
+[ 1/31] Verify package files            100% | 108.0   B/s |  29.0   B |  00m00s
+[ 2/31] Prepare transaction             100% | 247.0   B/s |  29.0   B |  00m00s
+[ 3/31] Installing systemd-shared-0:259 100% |  74.7 MiB/s |   5.5 MiB |  00m00s
+[ 4/31] Installing kbd-misc-0:2.9.0-4.f 100% |  15.3 MiB/s |   2.5 MiB |  00m00s
+[ 5/31] Installing kbd-legacy-0:2.9.0-4 100% |   7.7 MiB/s | 610.1 KiB |  00m00s
+[ 6/31] Installing kbd-0:2.9.0-4.fc44.x 100% |  15.8 MiB/s |   1.5 MiB |  00m00s
+[ 7/31] Installing kmod-0:34.2-4.fc44.x 100% |   3.3 MiB/s | 256.9 KiB |  00m00s
+>>> Running sysusers scriptlet: dbus-common-1:1.16.6-1.fc44.noarch
+>>> Finished sysusers scriptlet: dbus-common-1:1.16.6-1.fc44.noarch
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'dbus' with GID 81.
+>>> Creating user 'dbus' (System Message Bus) with UID 81 and GID 81.
+>>> 
+[ 8/31] Installing dbus-common-1:1.16.6 100% | 288.3 KiB/s |  13.6 KiB |  00m00s
+>>> Running sysusers scriptlet: dbus-broker-0:37-8.fc44.x86_64
+>>> Finished sysusers scriptlet: dbus-broker-0:37-8.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> 
+[ 9/31] Installing dbus-broker-0:37-8.f 100% |   7.5 MiB/s | 397.5 KiB |  00m00s
+[10/31] Installing libbpf-2:1.6.3-2.fc4 100% |  48.1 MiB/s | 443.5 KiB |  00m00s
+[11/31] Installing kmod-libs-0:34.2-4.f 100% |  17.1 MiB/s | 140.1 KiB |  00m00s
+[12/31] Installing xkeyboard-config-0:2 100% |  61.6 MiB/s |   6.5 MiB |  00m00s
+[13/31] Installing libseccomp-0:2.6.1-2 100% |   2.7 MiB/s | 224.0 KiB |  00m00s
+>>> Running sysusers scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Finished sysusers scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'empower' with GID 999.
+>>> 
+>>> Running sysusers scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Finished sysusers scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'systemd-journal' with GID 190.
+>>> 
+>>> Running sysusers scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Finished sysusers scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'systemd-oom' with GID 998.
+>>> Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 998 and GID 998.
+>>> 
+[14/31] Installing systemd-0:259.10-1.f 100% |  16.2 MiB/s |  13.1 MiB |  00m01s
+>>> Running %post scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Finished %post scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> 
+[15/31] Installing device-mapper-0:1.02 100% |   4.1 MiB/s | 350.3 KiB |  00m00s
+[16/31] Installing device-mapper-libs-0 100% |  18.3 MiB/s | 431.3 KiB |  00m00s
+[17/31] Installing cryptsetup-libs-0:2. 100% |  69.3 MiB/s |   3.1 MiB |  00m00s
+[18/31] Installing dma-0:0.14-2.fc44.x8 100% | 739.3 KiB/s | 105.0 KiB |  00m00s
+[19/31] Installing dma-selinux-0:0.14-2 100% |   6.7 KiB/s |  80.6 KiB |  00m12s
+>>> Running sysusers scriptlet: systemd-udev-0:259.10-1.fc44.x86_64
+>>> Finished sysusers scriptlet: systemd-udev-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'systemd-coredump' with GID 997.
+>>> Creating user 'systemd-coredump' (systemd Core Dumper) with UID 997 and GID 997.
+>>> 
+>>> Running sysusers scriptlet: systemd-udev-0:259.10-1.fc44.x86_64
+>>> Finished sysusers scriptlet: systemd-udev-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'systemd-timesync' with GID 996.
+>>> Creating user 'systemd-timesync' (systemd Time Synchronization) with UID 996 and GID 996.
+>>> 
+[20/31] Installing systemd-udev-0:259.1 100% |  14.2 MiB/s |  13.2 MiB |  00m01s
+>>> Running %post scriptlet: systemd-udev-0:259.10-1.fc44.x86_64
+>>> Finished %post scriptlet: systemd-udev-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to preset unit: Unit systemd-tmpfiles-clear.service does not exist
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/remote-cryptsetup.target' → '/usr/lib/systemd/system/remote-cryptsetup.target'.
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/remote-veritysetup.target' → '/usr/lib/systemd/system/remote-veritysetup.target'.
+>>> Created symlink '/etc/systemd/system/systemd-homed.service.wants/systemd-homed-activate.service' → '/usr/lib/systemd/system/systemd-homed-activate.service'.
+>>> Created symlink '/etc/systemd/system/dbus-org.freedesktop.home1.service' → '/usr/lib/systemd/system/systemd-homed.service'.
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/systemd-homed.service' → '/usr/lib/systemd/system/systemd-homed.service'.
+>>> Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-network-generator.service' → '/usr/lib/systemd/system/systemd-network-generator.service'.
+>>> Created symlink '/etc/systemd/system/dbus-org.freedesktop.oom1.service' → '/usr/lib/systemd/system/systemd-oomd.service'.
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/systemd-oomd.service' → '/usr/lib/systemd/system/systemd-oomd.service'.
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/systemd-oomd.socket' → '/usr/lib/systemd/system/systemd-oomd.socket'.
+>>> Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-pstore.service' → '/usr/lib/systemd/system/systemd-pstore.service'.
+>>> 
+[21/31] Installing stunnel-0:5.80-1.fc4 100% |   4.0 MiB/s | 394.0 KiB |  00m00s
+>>> Running sysusers scriptlet: systemd-networkd-0:259.10-1.fc44.x86_64
+>>> Finished sysusers scriptlet: systemd-networkd-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'systemd-network' with GID 192.
+>>> Creating user 'systemd-network' (systemd Network Management) with UID 192 and GID 192.
+>>> 
+[22/31] Installing systemd-networkd-0:2 100% |  23.9 MiB/s |   2.3 MiB |  00m00s
+>>> Running sysusers scriptlet: systemd-resolved-0:259.10-1.fc44.x86_64
+>>> Finished sysusers scriptlet: systemd-resolved-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> Creating group 'systemd-resolve' with GID 193.
+>>> Creating user 'systemd-resolve' (systemd Resolver) with UID 193 and GID 193.
+>>> 
+[23/31] Installing systemd-resolved-0:2 100% |  11.5 MiB/s | 659.7 KiB |  00m00s
+>>> Running %post scriptlet: systemd-resolved-0:259.10-1.fc44.x86_64
+>>> Finished %post scriptlet: systemd-resolved-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Created symlink '/etc/systemd/system/dbus-org.freedesktop.resolve1.service' → '/usr/lib/systemd/system/systemd-resolved.service'.
+>>> Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-resolved.service' → '/usr/lib/systemd/system/systemd-resolved.service'.
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/systemd-resolved-varlink.socket' → '/usr/lib/systemd/system/systemd-resolved-varlink.socket'.
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/systemd-resolved-monitor.socket' → '/usr/lib/systemd/system/systemd-resolved-monitor.socket'.
+>>> 
+[24/31] Installing systemd-pam-0:259.10 100% |  94.0 MiB/s |   1.2 MiB |  00m00s
+[25/31] Installing libxkbcommon-0:1.13. 100% |  53.0 MiB/s | 433.9 KiB |  00m00s
+[26/31] Installing dbus-1:1.16.6-1.fc44 100% | 121.1 KiB/s | 124.0   B |  00m00s
+[27/31] Installing qrencode-libs-0:4.1. 100% |  32.5 MiB/s | 166.5 KiB |  00m00s
+[28/31] Installing systemd-rpm-macros-0 100% |   2.9 MiB/s |   8.9 KiB |  00m00s
+[29/31] Installing socat-0:1.8.1.3-1.fc 100% |  44.7 MiB/s |   1.4 MiB |  00m00s
+[30/31] Installing openssl-1:3.5.9-1.fc 100% |  59.6 MiB/s |   1.9 MiB |  00m00s
+[31/31] Installing hostname-0:3.25-4.fc 100% |  50.8 KiB/s |  44.2 KiB |  00m01s
+>>> Running %triggerin scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Finished %triggerin scriptlet: systemd-0:259.10-1.fc44.x86_64
+>>> Scriptlet output:
+>>> Failed to connect to audit log, ignoring: Invalid argument
+>>> 
+Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
+Complete!
+/etc/dma/dma.conf: OK
+/etc/dma/auth.conf: OK
+/usr/bin/sendmail.dma - priority 20
+dma
+/usr/bin/dma	system_u:object_r:sendmail_exec_t:s0
+/usr/libexec/dma/dma-mbox-create	system_u:object_r:sendmail_exec_t:s0
+/etc/dma/auth.conf	system_u:object_r:etc_mail_t:s0
+/var/spool/dma	system_u:object_r:mqueue_spool_t:s0
+2755 root:mail /usr/bin/dma
+4754 root:mail /usr/libexec/dma/dma-mbox-create
+Mail queue is empty
+S: 220 localhost ESMTP ready
+C: EHLO a6b7fce38aba
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 47f06
+C: 	by a6b7fce38aba (DragonFly Mail Agent v0.14 on a6b7fce38aba);
+C: 	Sun, 20 Dec 2026 09:16:19 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:16:19 +0000
+C: Message-Id: <6b279ce3.47f06.390c781d@a6b7fce38aba>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+starttls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+S: 220 localhost ESMTP ready
+C: EHLO a6b7fce38aba
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 47f10
+C: 	by a6b7fce38aba (DragonFly Mail Agent v0.14 on a6b7fce38aba);
+C: 	Sun, 20 Dec 2026 09:16:20 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:16:20 +0000
+C: Message-Id: <6b279ce4.47f10.2fbc9c8f@a6b7fce38aba>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+implicit-tls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+Updating and loading repositories:
+Last metadata expiration check: 1:07:41 ago on 2026-12-20 08:08:43.
+Repositories loaded.
+Failed to resolve the transaction:
+Problem 1: installed package dma-0.14-2.fc44.x86_64 conflicts with dma-git provided by dma-git-0.14^git499.gf4e1d913e6f3-2.fc44.x86_64 from @commandline
+  - conflicting requests
+  - problem with installed package
+Problem 2: installed package dma-selinux-0.14-2.fc44.noarch conflicts with dma-git-selinux provided by dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.fc44.noarch from @commandline
+  - conflicting requests
+  - problem with installed package
+You can try to add to command line:
+  --skip-broken to skip uninstallable packages
+Updating and loading repositories:
+Last metadata expiration check: 1:07:42 ago on 2026-12-20 08:08:43.
+Repositories loaded.
+Package          Arch   Version                            Repository        Size
+Removing dependent packages:
+ dma             x86_64 0:0.14-2.fc44                      @commandline 101.7 KiB
+ dma-selinux     noarch 0:0.14-2.fc44                      @commandline  80.3 KiB
+Installing:
+ dma-git         x86_64 0:0.14^git499.gf4e1d913e6f3-2.fc44 @commandline 101.9 KiB
+ dma-git-selinux noarch 0:0.14^git499.gf4e1d913e6f3-2.fc44 @commandline  80.3 KiB
+
+Transaction Summary:
+ Installing:         2 packages
+ Removing:           2 packages
+
+Total size of inbound packages is 73 KiB. Need to download 0 B.
+After this operation, 254 B extra will be used (install 182 KiB, remove 182 KiB).
+Running transaction
+[1/6] Verify package files              100% | 117.0   B/s |   2.0   B |  00m00s
+[2/6] Prepare transaction               100% |  45.0   B/s |   4.0   B |  00m00s
+[3/6] Installing dma-git-0:0.14^git499. 100% |   1.1 MiB/s | 105.3 KiB |  00m00s
+>>> [RPM] /etc/dma/auth.conf created as /etc/dma/auth.conf.rpmnew
+[4/6] Installing dma-git-selinux-0:0.14 100% |   3.6 KiB/s |  80.6 KiB |  00m23s
+>>> Running %post scriptlet: dma-git-selinux-0:0.14^git499.gf4e1d913e6f3-2.fc44.noarch
+>>> Finished %post scriptlet: dma-git-selinux-0:0.14^git499.gf4e1d913e6f3-2.fc44.noarch
+>>> Scriptlet output:
+>>> libsemanage.semanage_direct_remove_key: Removing last dma module (no other dma module exists at another priority).
+>>> 
+[5/6] Removing dma-selinux-0:0.14-2.fc4 100% |  10.0   B/s |   1.0   B |  00m00s
+[6/6] Removing dma-0:0.14-2.fc44.x86_64 100% | 129.0   B/s |  23.0   B |  00m00s
+Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
+Complete!
+dma-git-0.14^git499.gf4e1d913e6f3-2.fc44.x86_64
+dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.fc44.noarch
+package dma is not installed
+package dma-selinux is not installed
+/etc/dma/dma.conf: OK
+/etc/dma/auth.conf: OK
+/usr/bin/sendmail.dma-git - priority 20
+dma_git
+/usr/bin/dma	system_u:object_r:sendmail_exec_t:s0
+/usr/libexec/dma/dma-mbox-create	system_u:object_r:sendmail_exec_t:s0
+/etc/dma/auth.conf	system_u:object_r:etc_mail_t:s0
+/var/spool/dma	system_u:object_r:mqueue_spool_t:s0
+2755 root:mail /usr/bin/dma
+4754 root:mail /usr/libexec/dma/dma-mbox-create
+Mail queue is empty
+S: 220 localhost ESMTP ready
+C: EHLO a6b7fce38aba
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 47ef6
+C: 	by a6b7fce38aba (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on a6b7fce38aba);
+C: 	Sun, 20 Dec 2026 09:16:53 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:16:53 +0000
+C: Message-Id: <6b279d05.47ef6.5b71f0e8@a6b7fce38aba>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+starttls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+S: 220 localhost ESMTP ready
+C: EHLO a6b7fce38aba
+S: 250-localhost
+S: 250-AUTH PLAIN
+S: 250 OK
+C: AUTH PLAIN AHRlc3QtdXNlcgB0ZXN0LXBhc3N3b3Jk
+S: 235 2.7.0 Authentication successful
+C: MAIL FROM:<sender@example.invalid>
+S: 250 OK
+C: RCPT TO:<recipient@example.invalid>
+S: 250 OK
+C: DATA
+S: 354 End data with <CR><LF>.<CR><LF>
+C: Received: from root (uid 0)
+C: 	(envelope-from sender@example.invalid)
+C: 	id 47f0d
+C: 	by a6b7fce38aba (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on a6b7fce38aba);
+C: 	Sun, 20 Dec 2026 09:16:53 +0000
+C: From: sender@example.invalid
+C: To: recipient@example.invalid
+C: Subject: local AUTH PLAIN regression
+C: Date: Sun, 20 Dec 2026 09:16:53 +0000
+C: Message-Id: <6b279d05.47f0d.48beb541@a6b7fce38aba>
+C: 
+C: Test only.
+C: .
+S: 250 Message accepted for delivery
+C: QUIT
+S: 221 Bye
+implicit-tls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
+Updating and loading repositories:
+Last metadata expiration check: 1:08:15 ago on 2026-12-20 08:08:43.
+Repositories loaded.
+Package          Arch   Version                            Repository        Size
+Removing dependent packages:
+ dma-git         x86_64 0:0.14^git499.gf4e1d913e6f3-2.fc44 @commandline 101.9 KiB
+ dma-git-selinux noarch 0:0.14^git499.gf4e1d913e6f3-2.fc44 @commandline  80.3 KiB
+Installing:
+ dma             x86_64 0:0.14-2.fc44                      @commandline 101.7 KiB
+ dma-selinux     noarch 0:0.14-2.fc44                      @commandline  80.3 KiB
+
+Transaction Summary:
+ Installing:         2 packages
+ Removing:           2 packages
+
+Total size of inbound packages is 72 KiB. Need to download 0 B.
+After this operation, 254 B will be freed (install 182 KiB, remove 182 KiB).
+Running transaction
+[1/6] Verify package files              100% | 125.0   B/s |   2.0   B |  00m00s
+[2/6] Prepare transaction               100% |  61.0   B/s |   4.0   B |  00m00s
+[3/6] Installing dma-0:0.14-2.fc44.x86_ 100% |   1.3 MiB/s | 105.0 KiB |  00m00s
+>>> [RPM] /etc/dma/auth.conf created as /etc/dma/auth.conf.rpmnew
+[4/6] Installing dma-selinux-0:0.14-2.f 100% |   4.5 KiB/s |  80.6 KiB |  00m18s
+>>> Running %post scriptlet: dma-selinux-0:0.14-2.fc44.noarch
+>>> Finished %post scriptlet: dma-selinux-0:0.14-2.fc44.noarch
+>>> Scriptlet output:
+>>> libsemanage.semanage_direct_remove_key: Removing last dma_git module (no other dma_git module exists at another priority).
+>>> 
+[5/6] Removing dma-git-selinux-0:0.14^g 100% |  19.0   B/s |   1.0   B |  00m00s
+[6/6] Removing dma-git-0:0.14^git499.gf 100% | 255.0   B/s |  23.0   B |  00m00s
+Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
+Complete!
+dma-0.14-2.fc44.x86_64
+dma-selinux-0.14-2.fc44.noarch
+package dma-git is not installed
+package dma-git-selinux is not installed
+/etc/dma/dma.conf: OK
+/etc/dma/auth.conf: OK
+/usr/bin/sendmail.dma - priority 20
+dma
+/usr/bin/dma	system_u:object_r:sendmail_exec_t:s0
+/usr/libexec/dma/dma-mbox-create	system_u:object_r:sendmail_exec_t:s0
+/etc/dma/auth.conf	system_u:object_r:etc_mail_t:s0
+/var/spool/dma	system_u:object_r:mqueue_spool_t:s0
+2755 root:mail /usr/bin/dma
+4754 root:mail /usr/libexec/dma/dma-mbox-create
+Mail queue is empty
+SNAPSHOT_VERSION_ORDER_OK
+TARGET_TESTS_OK

@@ -1,0 +1,14 @@
+ARG EL_VERSION=10
+FROM docker.io/library/oraclelinux:${EL_VERSION}
+ARG EL_VERSION
+ARG ENABLE_EPEL=0
+RUN dnf -y install dnf-plugins-core oraclelinux-release-el${EL_VERSION} \
+    && dnf config-manager --set-enabled ol${EL_VERSION}_codeready_builder \
+    && if [ "$ENABLE_EPEL" = 1 ]; then dnf -y install oracle-epel-release-el${EL_VERSION}; fi \
+    && dnf -y install rpm-build redhat-rpm-config gcc gcc-c++ make \
+       patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux git-core python3 \
+    && useradd --create-home builder \
+    && dnf clean packages
+COPY build-rpm.sh /usr/local/bin/build-rpm
+RUN chmod 0755 /usr/local/bin/build-rpm
+ENTRYPOINT ["/usr/local/bin/build-rpm"]

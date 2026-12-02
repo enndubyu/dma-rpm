@@ -1,0 +1,7 @@
+policy_module(dma, 1.0.0)
+
+gen_require(`
+    type sendmail_exec_t;
+    type etc_mail_t;
+    type mqueue_spool_t;
+')

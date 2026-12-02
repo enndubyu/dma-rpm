@@ -1,0 +1,13 @@
+dma 0.14-2.el8 BSD-3-Clause AND BSD-2-Clause AND ISC
+license notice present; target glibc requirements verified
+dma-git 0.14^git499.gf4e1d913e6f3-2.el8 BSD-3-Clause AND BSD-2-Clause AND ISC
+license notice present; target glibc requirements verified
+dma 0.14-2.el9 BSD-3-Clause AND BSD-2-Clause AND ISC
+license notice present; target glibc requirements verified
+dma-git 0.14^git499.gf4e1d913e6f3-2.el9 BSD-3-Clause AND BSD-2-Clause AND ISC
+license notice present; target glibc requirements verified
+dma 0.14-2.el10 BSD-3-Clause AND BSD-2-Clause AND ISC
+license notice present; target glibc requirements verified
+dma-git 0.14^git499.gf4e1d913e6f3-2.el10 BSD-3-Clause AND BSD-2-Clause AND ISC
+license notice present; target glibc requirements verified
+PACKAGE_CONTENTS_OK

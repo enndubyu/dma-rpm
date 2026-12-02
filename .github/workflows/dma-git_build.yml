@@ -1,0 +1,71 @@
+name: Update and build dma-git
+
+on:
+  schedule:
+    - cron: '41 * * * *'
+  push:
+    branches:
+      - master
+    paths:
+      - 'dma-git/dma-git.spec'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  update-snapshot:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: dma-git-update-master
+      cancel-in-progress: false
+    outputs:
+      commit: ${{ steps.update.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: master
+      - name: Update and push the snapshot spec
+        id: update
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash dma-git/update-snapshot.sh
+          if git diff --quiet -- dma-git/dma-git.spec; then
+            exit 0
+          fi
+
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git add -- dma-git/dma-git.spec
+          git commit -m 'Update dma-git to upstream master'
+          git push origin HEAD:refs/heads/master
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  notify-webhook:
+    needs: update-snapshot
+    # A push using GITHUB_TOKEN does not launch the workflow's push trigger.
+    if: ${{ !cancelled() && (github.event_name != 'schedule' || (needs.update-snapshot.result == 'success' && needs.update-snapshot.outputs.commit != '')) }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call COPR webhook to trigger a dma-git build
+        env:
+          WEBHOOK_URL: ${{ secrets.DMA_GIT_WEBHOOK_URL }}
+          WEBHOOK_PAYLOAD: |
+            {
+              "event": "dma-git_rebuild",
+              "repository": ${{ toJSON(github.repository) }},
+              "branch": ${{ toJSON(github.event_name == 'schedule' && 'master' || github.ref_name) }},
+              "commit": ${{ toJSON(needs.update-snapshot.outputs.commit || github.sha) }},
+              "actor": ${{ toJSON(github.actor) }},
+              "trigger": ${{ toJSON(github.event_name) }}
+            }
+        run: |
+          test -n "$WEBHOOK_URL"
+          curl --fail --silent --show-error --connect-timeout 15 --max-time 90 \
+            --request POST --output /dev/null "$WEBHOOK_URL" \
+            -H "Content-Type: application/json" \
+            --data "$WEBHOOK_PAYLOAD"
