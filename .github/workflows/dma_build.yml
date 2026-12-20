@@ -1,11 +1,11 @@
-name: Trigger dma build upon spec update 
+name: Build dma
 
 on:
   push:
     branches:
       - master
     paths:
-      - 'stable/dma.spec'
+      - 'dma/dma.spec'
   workflow_dispatch:
 
 jobs:
