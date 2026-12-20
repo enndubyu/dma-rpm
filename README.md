@@ -2,11 +2,11 @@
 
 This is a packaging repo that builds Fedora and EPEL-compatible RPM packages for the [dma MTA](https://github.com/corecode/dma). If you are trying to install dma on your Enterprise Linux or Fedora server, the resulting RPMs are conveniently available in yum repos on COPR: <https://copr.fedorainfracloud.org/coprs/nwinterer/dma/>
 
-RPMs are provided for both amd64 and aarch64 and all EL releases since EL8 (inclusive). Additional architectures and older EL/Fedora releases can easily be added upon request, so feel free to create an issue if your system isn't supported.
+RPMs are provided for both amd64 and aarch64 and all EL/Fedora releases since EL8/FC44 (inclusive). Additional architectures and older EL/Fedora releases can easily be added upon request, so feel free to create an issue if your system isn't supported.
 
 ## Installation Instructions
 
-1. enable the [EPEL repository](https://docs.fedoraproject.org/en-US/epel/getting-started/), if you haven't already
+1. enable the [EPEL repository](https://docs.fedoraproject.org/en-US/epel/getting-started/), if you are using an Enterprise Linux distro
 1. add repo: `sudo dnf copr enable nwinterer/dma`
 1. install *dma*[^1] package: `sudo dnf install dma`
     - **dma:** stable release (with AUTH PLAIN support backported from upstream)
