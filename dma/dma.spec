@@ -1,5 +1,4 @@
 %bcond_without selinux
-%bcond_without auth_plain
 
 Name:           dma
 Version:        0.14
@@ -62,10 +61,7 @@ policy.
 
 %prep
 %autosetup -N -n dma-%{version}
-%patch -P 0 -p1
-%if %{with auth_plain}
-%patch -P 1 -p1
-%endif
+%autopatch -p1
 
 %build
 %{?set_build_flags}

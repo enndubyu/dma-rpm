@@ -65,11 +65,10 @@ policy.
 %endif
 
 %prep
-%autosetup -n dma-%{commit}
+%autosetup -N -n dma-%{commit}
+%autopatch -p1
 # GitHub archives have no .git metadata. Record the actual snapshot identity.
 printf 'v%{base_version}+git%{commit_count}.%{shortcommit}\n' > VERSION
-# Fix the generated parser-header dependency for parallel builds.
-printf '\naliases_scan.o: aliases_parse.h\naliases_parse.h: aliases_parse.c\n' >> Makefile
 
 %build
 %{?set_build_flags}
