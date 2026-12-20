@@ -19,27 +19,6 @@ specs=("$top"/SPECS/*.spec)
 spec=${specs[0]}
 dnf -y builddep "$spec"
 
-# EL8's RPM does not support -br. Neither dma spec has dynamic requirements.
-# Only enter that resolution loop when a spec actually declares them.
-resolved=1
-if grep -Eq '^[[:space:]]*%generate_buildrequires([[:space:]]|$)' "$spec"; then
-if ! rpmbuild --help | grep -q -- '-br'; then
-    echo 'This target RPM does not support dynamic build requirements.' >&2
-    exit 1
-fi
-resolved=0
-for attempt in {1..20}; do
-    rm -f "$top"/SRPMS/*.buildreqs.nosrc.rpm
-    status=0
-    runuser -u builder -- rpmbuild "${rpm_args[@]}" -br "$spec" || status=$?
-    if [[ $status == 0 ]]; then resolved=1; break; fi
-    [[ $status == 11 ]] || exit "$status"
-    requirements=("$top"/SRPMS/*.buildreqs.nosrc.rpm)
-    [[ ${#requirements[@]} -gt 0 ]] || { echo 'Missing build requirements RPM'; exit 1; }
-    dnf -y builddep "${requirements[@]}"
-done
-fi
-[[ $resolved == 1 ]] || { echo 'Dynamic dependencies did not converge'; exit 1; }
 runuser -u builder -- rpmbuild "${rpm_args[@]}" -ba "$spec"
 cp -r "$top/RPMS" "$top/SRPMS" "$output/"
 rpm -qa | sort > "$output/installed-packages.txt"
