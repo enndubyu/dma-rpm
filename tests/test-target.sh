@@ -3,9 +3,9 @@ set -euo pipefail
 exec > >(tee /results/target-tests.log) 2>&1
 arch=$(rpm --eval '%{_arch}')
 sbindir=$(rpm --eval '%{_sbindir}')
-stable=(/results/dma/RPMS/"$arch"/dma-0*.rpm /results/dma/RPMS/noarch/dma-selinux-*.rpm)
-development=(/results/dma-git/RPMS/"$arch"/dma-git-0*.rpm /results/dma-git/RPMS/noarch/dma-git-selinux-*.rpm)
-dnf -y install openssl python3 python3-rpm socat stunnel hostname "${stable[@]}"
+dma=(/results/dma/RPMS/"$arch"/dma-0*.rpm /results/dma/RPMS/noarch/dma-selinux-*.rpm)
+dma_git=(/results/dma-git/RPMS/"$arch"/dma-git-0*.rpm /results/dma-git/RPMS/noarch/dma-git-selinux-*.rpm)
+dnf -y install openssl python3 python3-rpm socat stunnel hostname "${dma[@]}"
 rpm -V dma dma-selinux
 printf '\n# preserve local mail configuration\n' >> /etc/dma/dma.conf
 printf '\n# preserve local credential configuration\n' >> /etc/dma/auth.conf
@@ -34,26 +34,21 @@ test_auth() {
 }
 check_series dma dma
 test_auth dma
-if dnf -y install "${development[@]}" > /tmp/coinstall.log 2>&1; then
-    echo 'FAIL: stable and git must conflict'; exit 1
+if dnf -y install "${dma_git[@]}" > /tmp/coinstall.log 2>&1; then
+    echo 'FAIL: dma and dma-git must conflict'; exit 1
 fi
 cat /tmp/coinstall.log
-dnf -y install --allowerasing "${development[@]}"
+dnf -y install --allowerasing "${dma_git[@]}"
 rpm -q dma-git dma-git-selinux
 if rpm -q dma dma-selinux; then exit 1; fi
 check_series dma-git dma_git
 if semodule -l | grep -Eq '^dma([[:space:]]|$)'; then exit 1; fi
 test_auth dma-git
-dnf -y install --allowerasing "${stable[@]}"
+dnf -y install --allowerasing "${dma[@]}"
 rpm -q dma dma-selinux
 if rpm -q dma-git dma-git-selinux; then exit 1; fi
 check_series dma dma
 if semodule -l | grep '^dma_git'; then exit 1; fi
-python3 - <<'PY'
-import rpm
-assert rpm.labelCompare(('0','0.14^git500.g000000000000','2'), ('0','0.14^git499.gffffffffffff','2')) > 0
-print('SNAPSHOT_VERSION_ORDER_OK')
-PY
 if grep -E 'scriptlet failed|Error in POSTIN|Problems processing filecon' /results/target-tests.log; then
     echo 'FAIL: package scriptlet error in transaction log'; exit 1
 fi

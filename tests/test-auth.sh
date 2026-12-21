@@ -5,8 +5,7 @@ shopt -s nullglob
 checks=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 root=$(mktemp -d)
 chmod 0755 "$root"
-cert=$root/cert.pem
-key=$root/key.pem
+ca=$checks/fake-smtp/rootCA.crt
 anchor=/etc/pki/ca-trust/source/anchors/dma-loopback-${root##*/}.crt
 smtp_pid=
 tls_pid=
@@ -60,11 +59,8 @@ wait_for_listener() {
     return 1
 }
 
-openssl req -x509 -newkey rsa:2048 -nodes -keyout "$key" -out "$cert" \
-    -days 1 -subj /CN=localhost -addext subjectAltName=DNS:localhost >/dev/null 2>&1
-chmod 0644 "$cert"
 # The setgid dma executable uses the system trust store.
-cp "$cert" "$anchor"
+cp "$ca" "$anchor"
 update-ca-trust
 
 # Each target test runs in a fresh container with its own network namespace.
@@ -86,19 +82,11 @@ for mode in starttls implicit-tls; do
     smtp_pid=$!
     wait_for_listener "$smtp_pid" "$backend"
 
-    cat > "$fixture/stunnel.conf" <<EOF
-foreground = yes
-pid =
-[dma-test]
-accept = 127.0.0.1:$port
-connect = 127.0.0.1:$backend
-cert = $cert
-key = $key
-EOF
-    if [[ $mode == starttls ]]; then
-        echo 'protocol = smtp' >> "$fixture/stunnel.conf"
-    fi
-    setsid stunnel "$fixture/stunnel.conf" > "$fixture/stunnel.log" 2>&1 &
+    cp "$checks/fake-smtp/"{stunnel.conf,stunnel.pem} "$fixture/"
+    (
+        cd "$fixture"
+        exec setsid stunnel ./stunnel.conf
+    ) > "$fixture/stunnel.log" 2>&1 &
     tls_pid=$!
     wait_for_listener "$tls_pid" "$port"
 
@@ -118,7 +106,7 @@ EOF
     fi
     printf 'test-user|localhost:test-password\n' > /etc/dma/auth.conf
 
-    SSL_CERT_FILE="$cert" timeout 45s dma -D -f sender@example.invalid recipient@example.invalid <<'EOF'
+    SSL_CERT_FILE="$ca" timeout 45s dma -D -f sender@example.invalid recipient@example.invalid <<'EOF'
 From: sender@example.invalid
 To: recipient@example.invalid
 Subject: local AUTH PLAIN regression

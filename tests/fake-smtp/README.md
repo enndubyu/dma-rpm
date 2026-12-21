@@ -27,28 +27,22 @@
 ./fake-smtp.sh [OPTION]...
 ```
 
-### Options:
-- `--port PORT` sets the listen port
-- `--username USERNAME` sets the accepted SMTP auth username
-- `--password PASSWORD` sets the accepted SMTP auth password
+### Options
+
+- `--port PORT` sets the listen port (default: 25)
+- `--username USERNAME` sets the accepted SMTP auth username (default: `testuser`)
+- `--password PASSWORD` sets the accepted SMTP auth password (default: `testpass`)
 - `--auth METHODS` sets advertised auth methods as a space- or comma-separated list of `PLAIN`, `LOGIN`, and/or `CRAM-MD5`
 - `--hostname HOSTNAME` sets the hostname used in SMTP greetings and EHLO responses
 - `-h`, `--help` prints usage
 
-### Examples:
+### Examples
 
 ```bash
 ./fake-smtp.sh --port 1025
 ./fake-smtp.sh --username alice --password secret
 ./fake-smtp.sh --auth PLAIN
 ./fake-smtp.sh --auth PLAIN,LOGIN --hostname smtp.test.local
-```
-
-### Defaults:
-```
-Port: 2525
-Username: testuser
-Password: testpass
 ```
 
 ## Transcript Files
@@ -59,6 +53,7 @@ Each connection gets its own log file in `.fake-smtp/transcripts/`, with client 
 2026-04-02T12:00:00Z S: 220 host.example ESMTP ready
 2026-04-02T12:00:01Z C: EHLO localhost
 ```
+
 To make it easier to compare output across multiple runs or assert against specific output in integration tests, timestamps can be omitted by running the script wiht the the `--raw` option.
 
 ## TLS Testing With stunnel
@@ -92,7 +87,7 @@ openssl req -x509 -new -nodes \
   -subj "/CN=fake-smtp Root CA"
 ```
 
-2. Create a server key and certificate signing request:
+1. Create a server key and certificate signing request:
 
 ```bash
 openssl genrsa -out stunnel.key 2048
@@ -102,7 +97,7 @@ openssl req -new \
   -subj "/CN=localhost"
 ```
 
-3. Create an extensions file with the subject alternative names your client will use:
+1. Create an extensions file with the subject alternative names your client will use:
 
 ```bash
 cat > stunnel.ext <<'EOF'
@@ -120,7 +115,7 @@ EOF
 echo "DNS.2 = $(hostname -f)" >> stunnel.ext
 ```
 
-4. Sign the server certificate with the root CA:
+1. Sign the server certificate with the root CA:
 
 ```bash
 openssl x509 -req \
@@ -134,13 +129,13 @@ openssl x509 -req \
   -extfile stunnel.ext
 ```
 
-5. Build the PEM file used by the included `stunnel.conf`:
+1. Build the PEM file used by the included `stunnel.conf`:
 
 ```bash
 cat stunnel.key stunnel.crt rootCA.crt > stunnel.pem
 ```
 
-6. Start the fake SMTP server and `stunnel`:
+1. Start the fake SMTP server and `stunnel`:
 
 ```bash
 ./fake-smtp.sh --port 2525

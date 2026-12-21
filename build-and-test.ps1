@@ -76,10 +76,10 @@ try {
         '-v', "${project}:/packaging:ro,z", '-v', "${sourceDir}:/sources:rw,z",
         $sourceImage, '/packaging/build-srpms.sh', '/sources'
     )
-    $stable = @(Get-ChildItem -LiteralPath $sourceDir -Filter 'dma-0*.src.rpm')
-    $development = @(Get-ChildItem -LiteralPath $sourceDir -Filter 'dma-git-*.src.rpm')
-    if ($stable.Count -ne 1 -or $development.Count -ne 1) {
-        throw 'Expected exactly one stable and one git SRPM in this run.'
+    $dma = @(Get-ChildItem -LiteralPath $sourceDir -Filter 'dma-0*.src.rpm')
+    $dmaGit = @(Get-ChildItem -LiteralPath $sourceDir -Filter 'dma-git-*.src.rpm')
+    if ($dma.Count -ne 1 -or $dmaGit.Count -ne 1) {
+        throw 'Expected exactly one dma and one dma-git SRPM in this run.'
     }
     foreach ($targetName in $targets) {
         $fedora = $targetName -notlike 'el*'
@@ -99,7 +99,7 @@ try {
             foreach ($packageName in @('dma', 'dma-git')) {
                 $entry.Stage = "build-$packageName"
                 Save-Summary
-                $package = if ($packageName -eq 'dma') { $stable[0] } else { $development[0] }
+                $package = if ($packageName -eq 'dma') { $dma[0] } else { $dmaGit[0] }
                 $outputDir = Join-Path $targetDir $packageName
                 New-Item -ItemType Directory -Force -Path $outputDir | Out-Null
                 Invoke-Podman -Log (Join-Path $outputDir 'container.log') -Arguments @(

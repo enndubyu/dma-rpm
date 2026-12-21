@@ -1,5 +1,5 @@
 #!/bin/bash
-# Create only the stable, architecture-independent SRPM from checked-in sources.
+# Create the architecture-independent dma SRPM from checked-in sources.
 set -euo pipefail
 packaging=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 mkdir -p -- "${1:-$PWD/srpms}"
