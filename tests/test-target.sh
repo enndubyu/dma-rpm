@@ -42,7 +42,7 @@ dnf -y install --allowerasing "${dma_git[@]}"
 rpm -q dma-git dma-git-selinux
 if rpm -q dma dma-selinux; then exit 1; fi
 check_series dma-git dma_git
-if semodule -l | grep -Eq '^dma([[:space:]]|$)'; then exit 1; fi
+if grep -Eq '^dma([[:space:]]|$)' < <(semodule -l); then exit 1; fi
 test_auth dma-git
 dnf -y install --allowerasing "${dma[@]}"
 rpm -q dma dma-selinux
