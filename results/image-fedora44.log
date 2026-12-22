@@ -1,16 +1,16 @@
 STEP 1/5: FROM registry.fedoraproject.org/fedora:44
-STEP 2/5: RUN dnf -y install dnf5-plugins rpm-build redhat-rpm-config gcc gcc-c++ make        patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux        git-core python3 python3-rpm     && useradd --create-home builder     && dnf clean packages
---> Using cache 5f5fe94ef823f532711848ca02397b1df0fc4b5e3a515dffcd9546434afb1870
---> 5f5fe94ef823
+STEP 2/5: RUN dnf -y install dnf5-plugins rpm-build rpmdevtools redhat-rpm-config gcc gcc-c++ make        patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux        python3 python3-rpm     && useradd --create-home builder     && dnf clean packages
+--> Using cache 84659f0e613f7c0a376160fe10f093fa3766594299b979a919f6c67dabb8e6fa
+--> 84659f0e613f
 STEP 3/5: COPY build-rpm.sh /usr/local/bin/build-rpm
---> Using cache a1f1193999a469f839f8dd7b6c6ee5f6ee2f824c8d887e3820558e286551cce4
---> a1f1193999a4
+--> Using cache 6f69fb2d03df74288797603f76636db3b9f66bdf3355dc66e3978f26db4123db
+--> 6f69fb2d03df
 STEP 4/5: RUN chmod 0755 /usr/local/bin/build-rpm
---> Using cache 877f435faf3e782d881dd726c1f3a75dead56ea97a4e54e3c9922ccc0bd0ddc8
---> 877f435faf3e
+--> Using cache a98f59037de67537d72820552feca76c008df4bb965ab33dde2aa1a92059207e
+--> a98f59037de6
 STEP 5/5: ENTRYPOINT ["/usr/local/bin/build-rpm"]
---> Using cache 67695fa8e75a6ef4fb2cb49812511f0a18e6506061dae1f94bfcc8e978fbbad5
+--> Using cache f54bdc38cb855c820a250dd26c6ceb203247e4258ea058681aa5cd701eed56d8
 COMMIT localhost/dma-epel-builder:fedora44-amd64
---> 67695fa8e75a
+--> f54bdc38cb85
 Successfully tagged localhost/dma-epel-builder:fedora44-amd64
-67695fa8e75a6ef4fb2cb49812511f0a18e6506061dae1f94bfcc8e978fbbad5
+f54bdc38cb855c820a250dd26c6ceb203247e4258ea058681aa5cd701eed56d8

@@ -28,9 +28,9 @@ host:
     path: /usr/bin/conmon
     version: 'conmon version 2.2.1, commit: '
   cpuUtilization:
-    idlePercent: 96.43
-    systemPercent: 1.01
-    userPercent: 2.56
+    idlePercent: 99.16
+    systemPercent: 0.3
+    userPercent: 0.54
   cpus: 8
   databaseBackend: sqlite
   distribution:
@@ -47,8 +47,8 @@ host:
   linkmode: dynamic
   logDriver: journald
   memAvailable: 0
-  memFree: 1389023232
-  memTotal: 8329527296
+  memFree: 2071068672
+  memTotal: 8329523200
   networkBackend: netavark
   networkBackendInfo:
     backend: netavark
@@ -96,7 +96,7 @@ host:
   serviceIsRemote: true
   swapFree: 4294885376
   swapTotal: 4294967296
-  uptime: 4h 15m 8.00s (Approximately 0.17 days)
+  uptime: 9h 45m 50.00s (Approximately 0.38 days)
   variant: ""
 plugins:
   authorization: null
@@ -128,7 +128,7 @@ store:
     overlay.mountopt: nodev,metacopy=on
   graphRoot: /var/lib/containers/storage
   graphRootAllocated: 1081101176832
-  graphRootUsed: 17849593856
+  graphRootUsed: 23786057728
   graphStatus:
     Backing Filesystem: extfs
     Native Overlay Diff: "false"
@@ -138,7 +138,7 @@ store:
     Using metacopy: "true"
   imageCopyTmpDir: /var/tmp
   imageStore:
-    number: 103
+    number: 145
   runRoot: /run/containers/storage
   transientStore: false
   volumePath: /var/lib/containers/storage/volumes

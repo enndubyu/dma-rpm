@@ -1,5 +1,5 @@
 S: 220 localhost ESMTP ready
-C: EHLO 916f88052d46
+C: EHLO cb267bcc4f04
 S: 250-localhost
 S: 250-AUTH PLAIN
 S: 250 OK
@@ -13,14 +13,14 @@ C: DATA
 S: 354 End data with <CR><LF>.<CR><LF>
 C: Received: from root (uid 0)
 C: 	(envelope-from sender@example.invalid)
-C: 	id 446d4
-C: 	by 916f88052d46 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on 916f88052d46);
-C: 	Sun, 20 Dec 2026 09:12:02 +0000
+C: 	id 60602
+C: 	by cb267bcc4f04 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on cb267bcc4f04);
+C: 	Tue, 22 Dec 2026 23:18:15 +0000
 C: From: sender@example.invalid
 C: To: recipient@example.invalid
 C: Subject: local AUTH PLAIN regression
-C: Date: Sun, 20 Dec 2026 09:12:02 +0000
-C: Message-Id: <6b279be2.446d4.2bc0ba89@916f88052d46>
+C: Date: Tue, 22 Dec 2026 23:18:15 +0000
+C: Message-Id: <6b2b0537.60602.6f6ba902@cb267bcc4f04>
 C: 
 C: Test only.
 C: .
@@ -29,7 +29,7 @@ C: QUIT
 S: 221 Bye
 starttls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
 S: 220 localhost ESMTP ready
-C: EHLO 916f88052d46
+C: EHLO cb267bcc4f04
 S: 250-localhost
 S: 250-AUTH PLAIN
 S: 250 OK
@@ -43,14 +43,14 @@ C: DATA
 S: 354 End data with <CR><LF>.<CR><LF>
 C: Received: from root (uid 0)
 C: 	(envelope-from sender@example.invalid)
-C: 	id 446ec
-C: 	by 916f88052d46 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on 916f88052d46);
-C: 	Sun, 20 Dec 2026 09:12:02 +0000
+C: 	id 6061b
+C: 	by cb267bcc4f04 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on cb267bcc4f04);
+C: 	Tue, 22 Dec 2026 23:18:16 +0000
 C: From: sender@example.invalid
 C: To: recipient@example.invalid
 C: Subject: local AUTH PLAIN regression
-C: Date: Sun, 20 Dec 2026 09:12:02 +0000
-C: Message-Id: <6b279be2.446ec.5271fa4c@916f88052d46>
+C: Date: Tue, 22 Dec 2026 23:18:16 +0000
+C: Message-Id: <6b2b0538.6061b.38d64880@cb267bcc4f04>
 C: 
 C: Test only.
 C: .

@@ -1,6 +1,6 @@
 # DragonFly Mail Agent RPMs for EPEL and Fedora
 
-This is a packaging repo that builds Fedora and EPEL-compatible RPM packages for the [dma MTA](https://github.com/corecode/dma). If you are trying to install dma on your Enterprise Linux or Fedora server, the resulting RPMs are conveniently available in yum repos on COPR: <https://copr.fedorainfracloud.org/coprs/nwinterer/dma/>
+This is a packaging repo that builds Fedora and EPEL-compatible RPM packages for the [dma MTA](https://github.com/corecode/dma). If you are trying to install dma on your Enterprise Linux or Fedora system, the resulting RPMs are conveniently available in yum repos on COPR: <https://copr.fedorainfracloud.org/coprs/nwinterer/dma/>
 
 RPMs are provided for both amd64 and aarch64 and all EL/Fedora releases since EL8/FC44 (inclusive). Additional architectures and older EL/Fedora releases can easily be added upon request, so feel free to create an issue if your system isn't supported.
 
@@ -20,3 +20,12 @@ RPMs are provided for both amd64 and aarch64 and all EL/Fedora releases since EL
 1. send some email using the *sendmail* interface or an MUA (such as *mutt* or *s-nail*)
 
 [^1]: SELinux support is included in `dma-selinux` and `dma-git-selinux` packages (installed automatically when `selinux-policy-targeted` is installed).
+
+--------
+
+## Build Status
+
+|Build|Status|
+|-------|------|
+|dma|[![Copr build status](https://copr.fedorainfracloud.org/coprs/nwinterer/dma/package/dma/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/nwinterer/dma/package/dma/)|
+|dma-git|[![Copr build status](https://copr.fedorainfracloud.org/coprs/nwinterer/dma/package/dma-git/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/nwinterer/dma/package/dma-git/)|

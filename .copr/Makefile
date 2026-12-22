@@ -1,4 +1,4 @@
 .PHONY: srpm
 srpm:
-	dnf -y install git rpm-build python3
+	dnf -y install rpm-build rpmdevtools
 	bash ./build-srpm.sh "$(outdir)"

@@ -6,7 +6,7 @@
 
 Name:           dma-git
 Version:        %{base_version}^git%{commit_count}.g%{shortcommit}
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        DragonFly Mail Agent
 License:        BSD-3-Clause AND BSD-2-Clause AND ISC
 URL:            https://github.com/corecode/dma
@@ -32,8 +32,8 @@ BuildRequires:  systemd-rpm-macros
 BuildRequires:  binutils
 Requires:       setup
 Requires:       ca-certificates
-Requires(post): alternatives
-Requires(preun): alternatives
+Requires(posttrans): alternatives
+Requires(postun): alternatives
 %{?systemd_requires}
 Provides:       MTA
 Conflicts:      dma
@@ -60,7 +60,7 @@ Requires(postun): policycoreutils
 Requires(postun): /usr/bin/grep
 
 %description selinux
-SELinux module that maps dma-gits's assets to the appropriate contexts in the targeted
+SELinux module that maps dma-git's assets to the appropriate contexts in the targeted
 policy.
 %endif
 
@@ -95,18 +95,20 @@ make -C selinux -f %{_datadir}/selinux/devel/Makefile dma_git.pp
 # Install manually: upstream install uses chown, which fails in unprivileged
 # RPM builds. RPM applies the ownership and special modes from %%files.
 install -Dpm0755 dma %{buildroot}%{_sbindir}/dma
+ln -s dma %{buildroot}%{_sbindir}/sendmail.dma
+ln -s dma %{buildroot}%{_sbindir}/mailq.dma
 install -Dpm0755 dma-mbox-create %{buildroot}%{_libexecdir}/dma/dma-mbox-create
 install -Dpm0644 dma.8 %{buildroot}%{_mandir}/man8/dma.8
+ln -s dma.8 %{buildroot}%{_mandir}/man8/sendmail.dma.8
+ln -s dma.8 %{buildroot}%{_mandir}/man8/mailq.dma.8
 install -Dpm0644 dma.conf %{buildroot}%{_sysconfdir}/dma/dma.conf
 install -Dpm0640 auth.conf %{buildroot}%{_sysconfdir}/dma/auth.conf
 install -dm2775 %{buildroot}%{_localstatedir}/spool/dma
-ln -s dma %{buildroot}%{_sbindir}/sendmail.dma-git
-ln -s dma %{buildroot}%{_sbindir}/mailq.dma-git
 install -Dpm0644 %{SOURCE1} %{buildroot}%{_unitdir}/dma-queue.service
 install -Dpm0644 %{SOURCE2} %{buildroot}%{_unitdir}/dma-queue.timer
 sed -i 's|@SBINDIR@|%{_sbindir}|g' %{buildroot}%{_unitdir}/dma-queue.service
 %if %{with selinux}
-install -Dpm0644 selinux/dma_git.pp %{buildroot}%{_datadir}/selinux/packages/dma_git.pp
+install -Dpm0644 selinux/dma_git.pp %{buildroot}%{_datadir}/selinux/packages/targeted/dma_git.pp
 %endif
 
 %check
@@ -118,19 +120,35 @@ strings dma | grep -F '%{_libexecdir}/dma'
 strings dma | grep -F '%{_sysconfdir}/dma'
 
 %post
-%{_sbindir}/alternatives --install %{_sbindir}/sendmail mta %{_sbindir}/sendmail.dma-git 20 \
-    --slave /usr/lib/sendmail mta-sendmail %{_sbindir}/sendmail.dma-git \
-    --slave %{_bindir}/mailq mta-mailq %{_sbindir}/mailq.dma-git
-%systemd_post dma-queue.timer
+%systemd_post dma-queue.timer dma-queue.service
 
 %preun
 %systemd_preun dma-queue.timer dma-queue.service
-if [ "$1" -eq 0 ]; then
-    %{_sbindir}/alternatives --remove mta %{_sbindir}/sendmail.dma-git
-fi
 
 %postun
+# The replacement package may still own the shared alternative.
+if [ "$1" -eq 0 ] && [ ! -e %{_sbindir}/sendmail.dma ]; then
+    %{_sbindir}/alternatives --remove mta %{_sbindir}/sendmail.dma
+fi
 %systemd_postun_with_restart dma-queue.timer
+
+%posttrans
+# Register after all installation and removal scriptlets have run.
+%{_sbindir}/alternatives --install %{_sbindir}/sendmail mta %{_sbindir}/sendmail.dma 20 \
+    --slave /usr/lib/sendmail mta-sendmail %{_sbindir}/sendmail.dma \
+    --slave %{_bindir}/mailq mta-mailq %{_sbindir}/mailq.dma || exit $?
+# Migrate the alternative from earlier dma-git releases, preserving selection.
+state=$(LC_ALL=C %{_sbindir}/alternatives --display mta)
+case "$state" in
+    *"mta - status is manual."*"link currently points to %{_sbindir}/sendmail.dma-git"*)
+        %{_sbindir}/alternatives --set mta %{_sbindir}/sendmail.dma || exit $?
+        ;;
+esac
+case "$state" in
+    *"%{_sbindir}/sendmail.dma-git - priority "*)
+        %{_sbindir}/alternatives --remove mta %{_sbindir}/sendmail.dma-git
+        ;;
+esac
 
 %if %{with selinux}
 %post selinux
@@ -138,7 +156,7 @@ fi
 if %{_sbindir}/semodule -l | /usr/bin/grep -Eq '^dma([[:space:]]|$)'; then
     %{_sbindir}/semodule -n -r dma || exit $?
 fi
-%{_sbindir}/semodule -n -i %{_datadir}/selinux/packages/dma_git.pp || exit $?
+%{_sbindir}/semodule -n -i %{_datadir}/selinux/packages/targeted/dma_git.pp || exit $?
 %{_sbindir}/selinuxenabled && %{_sbindir}/load_policy || :
 %{_sbindir}/restorecon -RF %{_sbindir}/dma %{_libexecdir}/dma %{_sysconfdir}/dma %{_localstatedir}/spool/dma || :
 
@@ -153,11 +171,11 @@ fi
 %endif
 
 %files
-%license LICENSE dfcompat.c
-%doc README.markdown INSTALL
+%license LICENSE
+%doc README.markdown
 %attr(2755,root,mail) %{_sbindir}/dma
-%{_sbindir}/sendmail.dma-git
-%{_sbindir}/mailq.dma-git
+%{_sbindir}/sendmail.dma
+%{_sbindir}/mailq.dma
 %dir %{_libexecdir}/dma
 %attr(4754,root,mail) %{_libexecdir}/dma/dma-mbox-create
 %dir %attr(0755,root,root) %{_sysconfdir}/dma
@@ -167,13 +185,21 @@ fi
 %{_unitdir}/dma-queue.service
 %{_unitdir}/dma-queue.timer
 %{_mandir}/man8/dma.8*
+%{_mandir}/man8/sendmail.dma.8*
+%{_mandir}/man8/mailq.dma.8*
 
 %if %{with selinux}
 %files selinux
-%{_datadir}/selinux/packages/dma_git.pp
+%{_datadir}/selinux/packages/targeted/dma_git.pp
 %endif
 
 %changelog
+* Tue Dec 22 2026 Nick Winterer <nw@berkeley.edu> - 0.14^git499.gf4e1d913e6f3-3
+- Addressed issues flagged by fedora-review and rpmlint.
+  + Add man pages for sendmail.dma and mailq.dma
+  + Install SELinux module to targeted directory
+- Preserve mta alternatives selection when switching between dma and dma-git packages.
+
 * Mon Dec 07 2026 Nick Winterer <nw@berkeley.edu> - 0.14^git499.gf4e1d913e6f3-2
 - Added fedora support to spec
 

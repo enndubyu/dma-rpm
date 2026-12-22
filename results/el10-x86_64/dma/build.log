@@ -1,4 +1,4 @@
-Last metadata expiration check: 2:01:10 ago on Sun Dec 20 07:16:15 2026.
+Last metadata expiration check: 2:55:10 ago on Tue Dec 22 20:26:56 2026.
 Package binutils-2.41-66.0.1.el10_3.x86_64 is already installed.
 Package gcc-14.4.1-5.0.1.el10_3.x86_64 is already installed.
 Package make-1:4.4.1-9.el10.x86_64 is already installed.
@@ -36,25 +36,25 @@ Install  17 Packages
 Total download size: 20 M
 Installed size: 63 M
 Downloading Packages:
-(1/17): rpm-plugin-selinux-4.19.1.1-31.el10_3.x  77 kB/s |  46 kB     00:00    
-(2/17): selinux-policy-42.1.27-2.0.1.el10_3.2.n 110 kB/s |  74 kB     00:00    
-(3/17): python3-setools-4.7.1-1.1.el10_3.x86_64 911 kB/s | 1.0 MB     00:01    
-(4/17): checkpolicy-3.11-2.el10.x86_64.rpm      1.5 MB/s | 378 kB     00:00    
-(5/17): bison-3.8.2-9.el10.x86_64.rpm           1.4 MB/s | 1.1 MB     00:00    
-(6/17): flex-2.6.4-19.el10.x86_64.rpm           1.4 MB/s | 325 kB     00:00    
-(7/17): m4-1.4.19-11.el10.x86_64.rpm            1.2 MB/s | 338 kB     00:00    
-(8/17): policycoreutils-devel-3.11-1.el10.x86_6 226 kB/s | 156 kB     00:00    
-(9/17): policycoreutils-python-utils-3.11-1.el1 395 kB/s |  69 kB     00:00    
-(10/17): python3-audit-4.2.1-3.0.1.el10.x86_64. 434 kB/s |  88 kB     00:00    
-(11/17): openssl-devel-3.5.10-1.0.1.el10_3.x86_ 2.9 MB/s | 3.7 MB     00:01    
-(12/17): python3-distro-1.9.0-5.el10.noarch.rpm 447 kB/s |  66 kB     00:00    
-(13/17): python3-libselinux-3.11-2.el10.x86_64. 1.2 MB/s | 213 kB     00:00    
-(14/17): python3-libsemanage-3.11-1.el10.x86_64 518 kB/s |  86 kB     00:00    
-(15/17): selinux-policy-targeted-42.1.27-2.0.1. 2.8 MB/s | 7.1 MB     00:02    
-(16/17): python3-policycoreutils-3.11-1.el10.no 2.7 MB/s | 2.4 MB     00:00    
-(17/17): selinux-policy-devel-42.1.27-2.0.1.el1 2.8 MB/s | 2.6 MB     00:00    
+(1/17): rpm-plugin-selinux-4.19.1.1-31.el10_3.x  71 kB/s |  46 kB     00:00    
+(2/17): selinux-policy-42.1.27-2.0.1.el10_3.2.n 106 kB/s |  74 kB     00:00    
+(3/17): python3-setools-4.7.1-1.1.el10_3.x86_64 817 kB/s | 1.0 MB     00:01    
+(4/17): bison-3.8.2-9.el10.x86_64.rpm           1.4 MB/s | 1.1 MB     00:00    
+(5/17): checkpolicy-3.11-2.el10.x86_64.rpm      1.0 MB/s | 378 kB     00:00    
+(6/17): flex-2.6.4-19.el10.x86_64.rpm           1.8 MB/s | 325 kB     00:00    
+(7/17): m4-1.4.19-11.el10.x86_64.rpm            1.5 MB/s | 338 kB     00:00    
+(8/17): policycoreutils-devel-3.11-1.el10.x86_6 839 kB/s | 156 kB     00:00    
+(9/17): policycoreutils-python-utils-3.11-1.el1 480 kB/s |  69 kB     00:00    
+(10/17): python3-audit-4.2.1-3.0.1.el10.x86_64. 360 kB/s |  88 kB     00:00    
+(11/17): python3-distro-1.9.0-5.el10.noarch.rpm 478 kB/s |  66 kB     00:00    
+(12/17): python3-libselinux-3.11-2.el10.x86_64. 948 kB/s | 213 kB     00:00    
+(13/17): python3-libsemanage-3.11-1.el10.x86_64 430 kB/s |  86 kB     00:00    
+(14/17): openssl-devel-3.5.10-1.0.1.el10_3.x86_ 2.3 MB/s | 3.7 MB     00:01    
+(15/17): selinux-policy-targeted-42.1.27-2.0.1. 2.2 MB/s | 7.1 MB     00:03    
+(16/17): python3-policycoreutils-3.11-1.el10.no 1.8 MB/s | 2.4 MB     00:01    
+(17/17): selinux-policy-devel-42.1.27-2.0.1.el1 2.2 MB/s | 2.6 MB     00:01    
 --------------------------------------------------------------------------------
-Total                                           4.9 MB/s |  20 MB     00:04     
+Total                                           4.4 MB/s |  20 MB     00:04     
 Running transaction check
 Transaction check succeeded.
 Running transaction test
@@ -106,35 +106,29 @@ Installed:
   selinux-policy-targeted-42.1.27-2.0.1.el10_3.2.noarch                         
 
 Complete!
-setting SOURCE_DATE_EPOCH=1796601600
-Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.wpJwDg
+setting SOURCE_DATE_EPOCH=1797897600
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.MEq1y9
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
 + rm -rf dma-0.14
-+ /usr/lib/rpm/rpmuncompress -x /home/builder/rpmbuild.fAobcP/SOURCES/dma-0.14.tar.gz
++ /usr/lib/rpm/rpmuncompress -x /home/builder/rpmbuild.XpcHrV/SOURCES/dma-0.14.tar.gz
 + STATUS=0
 + '[' 0 -ne 0 ']'
 + cd dma-0.14
-+ rm -rf /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14-SPECPARTS
-+ /usr/bin/mkdir -p /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14-SPECPARTS
++ rm -rf /home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14-SPECPARTS
++ /usr/bin/mkdir -p /home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14-SPECPARTS
 + /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
-+ echo 'Patch #0 (0001-Makefile-Avoid-data-race-in-parallel-builds.patch):'
-Patch #0 (0001-Makefile-Avoid-data-race-in-parallel-builds.patch):
-+ /usr/bin/patch --no-backup-if-mismatch -f -p1 --fuzz=0
-patching file Makefile
-+ echo 'Patch #1 (0002-Add-support-for-AUTH-PLAIN.patch):'
-Patch #1 (0002-Add-support-for-AUTH-PLAIN.patch):
-+ /usr/bin/patch --no-backup-if-mismatch -f -p1 --fuzz=0
-patching file crypto.c
-patching file dma.h
-patching file net.c
++ /usr/lib/rpm/rpmuncompress /home/builder/rpmbuild.XpcHrV/SOURCES/0001-Makefile-Avoid-data-race-in-parallel-builds.patch
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
++ /usr/lib/rpm/rpmuncompress /home/builder/rpmbuild.XpcHrV/SOURCES/0002-Add-support-for-AUTH-PLAIN.patch
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
 + RPM_EC=0
 ++ jobs -p
 + exit 0
-Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.2DjC9i
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.pnIL1e
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
 + CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v3 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2   '
 + export CFLAGS
 + CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v3 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2   '
@@ -272,25 +266,25 @@ gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe
 gcc -O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v3 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2    -DHAVE_STRLCPY -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_scan.o -c aliases_scan.c
 gcc -Wl,-z,relro -Wl,--as-needed  -Wl,-z,pack-relative-relocs -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -specs=/usr/lib/rpm/redhat/redhat-hardened-ld-errors -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -Wl,--build-id=sha1 -specs=/usr/lib/rpm/redhat/redhat-package-notes  -o dma aliases_parse.o aliases_scan.o base64.o conf.o crypto.o dma.o dns.o local.o mail.o net.o spool.o util.o dfcompat.o -lssl -lcrypto -lresolv
 + mkdir selinux
-+ cp /home/builder/rpmbuild.fAobcP/SOURCES/dma.fc selinux/dma.fc
-+ cp /home/builder/rpmbuild.fAobcP/SOURCES/dma.te selinux/dma.te
++ cp /home/builder/rpmbuild.XpcHrV/SOURCES/dma.fc selinux/dma.fc
++ cp /home/builder/rpmbuild.XpcHrV/SOURCES/dma.te selinux/dma.te
 + make -C selinux -f /usr/share/selinux/devel/Makefile dma.pp
-make: Entering directory '/home/builder/rpmbuild.fAobcP/BUILD/dma-0.14/selinux'
+make: Entering directory '/home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14/selinux'
 Compiling targeted dma module
 Creating targeted dma.pp policy package
 rm tmp/dma.mod.fc tmp/dma.mod
-make: Leaving directory '/home/builder/rpmbuild.fAobcP/BUILD/dma-0.14/selinux'
+make: Leaving directory '/home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14/selinux'
 + RPM_EC=0
 ++ jobs -p
 + exit 0
-Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.1YZltX
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.Le6jig
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
-+ '[' /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64 '!=' / ']'
-+ rm -rf /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64
-++ dirname /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64
-+ mkdir -p /home/builder/rpmbuild.fAobcP/BUILDROOT
-+ mkdir /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
++ '[' /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64 '!=' / ']'
++ rm -rf /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64
+++ dirname /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64
++ mkdir -p /home/builder/rpmbuild.XpcHrV/BUILDROOT
++ mkdir /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64
 + CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v3 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2   '
 + export CFLAGS
 + CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v3 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2   '
@@ -310,25 +304,27 @@ Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.1YZltX
 + CXX=g++
 + export CXX
 + cd dma-0.14
-+ install -Dpm0755 dma /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/sbin/dma
-+ install -Dpm0755 dma-mbox-create /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/libexec/dma/dma-mbox-create
-+ install -Dpm0644 dma.8 /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/man/man8/dma.8
-+ install -Dpm0644 dma.conf /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/etc/dma/dma.conf
-+ install -Dpm0640 auth.conf /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/etc/dma/auth.conf
-+ install -dm2775 /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/var/spool/dma
-+ ln -s dma /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/sbin/sendmail.dma
-+ ln -s dma /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/sbin/mailq.dma
-+ install -Dpm0644 /home/builder/rpmbuild.fAobcP/SOURCES/dma-queue.service /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/lib/systemd/system/dma-queue.service
-+ install -Dpm0644 /home/builder/rpmbuild.fAobcP/SOURCES/dma-queue.timer /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/lib/systemd/system/dma-queue.timer
-+ sed -i 's|@SBINDIR@|/usr/sbin|g' /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/lib/systemd/system/dma-queue.service
-+ install -Dpm0644 selinux/dma.pp /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/selinux/packages/dma.pp
-+ /usr/bin/find-debuginfo -j8 --strict-build-id -m -i --build-id-seed 0.14-2.el10 --unique-debug-suffix -0.14-2.el10.x86_64 --unique-debug-src-base dma-0.14-2.el10.x86_64 --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 -S debugsourcefiles.list /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14
++ install -Dpm0755 dma /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/sbin/dma
++ ln -s dma /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/sbin/sendmail.dma
++ ln -s dma /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/sbin/mailq.dma
++ install -Dpm0755 dma-mbox-create /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/libexec/dma/dma-mbox-create
++ install -Dpm0644 dma.8 /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/man/man8/dma.8
++ ln -s dma.8 /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/man/man8/sendmail.dma.8
++ ln -s dma.8 /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/man/man8/mailq.dma.8
++ install -Dpm0644 dma.conf /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/etc/dma/dma.conf
++ install -Dpm0640 auth.conf /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/etc/dma/auth.conf
++ install -dm2775 /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/var/spool/dma
++ install -Dpm0644 /home/builder/rpmbuild.XpcHrV/SOURCES/dma-queue.service /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/lib/systemd/system/dma-queue.service
++ install -Dpm0644 /home/builder/rpmbuild.XpcHrV/SOURCES/dma-queue.timer /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/lib/systemd/system/dma-queue.timer
++ sed -i 's|@SBINDIR@|/usr/sbin|g' /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/lib/systemd/system/dma-queue.service
++ install -Dpm0644 selinux/dma.pp /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/selinux/packages/targeted/dma.pp
++ /usr/bin/find-debuginfo -j8 --strict-build-id -m -i --build-id-seed 0.14-3.el10 --unique-debug-suffix -0.14-3.el10.x86_64 --unique-debug-src-base dma-0.14-3.el10.x86_64 --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 -S debugsourcefiles.list /home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14
 find-debuginfo: starting
 Extracting debug info from 2 files
 DWARF-compressing 2 files
 sepdebugcrcfix: Updated 2 CRC32s, 0 CRC32s did match.
 Creating .debug symlinks for symlinks to ELF files
-Copying sources found by 'debugedit -l' to /usr/src/debug/dma-0.14-2.el10.x86_64
+Copying sources found by 'debugedit -l' to /usr/src/debug/dma-0.14-3.el10.x86_64
 find-debuginfo: done
 + /usr/lib/rpm/check-buildroot
 + /usr/lib/rpm/redhat/brp-ldconfig
@@ -341,9 +337,9 @@ find-debuginfo: done
 + /usr/lib/rpm/redhat/brp-python-rpm-in-distinfo
 + env /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0 -j8
 + /usr/lib/rpm/redhat/brp-python-hardlink
-Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.J8jrAe
+Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.pSlEXT
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
 + CFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v3 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2   '
 + export CFLAGS
 + CXXFLAGS='-O2 -flto=auto -ffat-lto-objects -fexceptions -g -grecord-gcc-switches -pipe -Wall -Werror=format-security -Wp,-U_FORTIFY_SOURCE,-D_FORTIFY_SOURCE=3 -Wp,-D_GLIBCXX_ASSERTIONS -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -fstack-protector-strong -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1  -m64 -march=x86-64-v3 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -mtls-dialect=gnu2   '
@@ -415,77 +411,76 @@ cannot execute /usr/libexec/dma/dma-mbox-create: %m
 + RPM_EC=0
 ++ jobs -p
 + exit 0
-Processing files: dma-0.14-2.el10.x86_64
-Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.Npn4uS
+Processing files: dma-0.14-3.el10.x86_64
+Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.mSDasO
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
 + cd dma-0.14
-+ DOCDIR=/home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/doc/dma
++ DOCDIR=/home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/doc/dma
 + export LC_ALL=
 + LC_ALL=
 + export DOCDIR
-+ /usr/bin/mkdir -p /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/doc/dma
-+ cp -pr /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14/README.markdown /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/doc/dma
-+ cp -pr /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14/INSTALL /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/doc/dma
++ /usr/bin/mkdir -p /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/doc/dma
++ cp -pr /home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14/README.markdown /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/doc/dma
 + RPM_EC=0
 ++ jobs -p
 + exit 0
-Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.TmzJta
+Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.06poJY
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
 + cd dma-0.14
-+ LICENSEDIR=/home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/licenses/dma
++ LICENSEDIR=/home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/licenses/dma
 + export LC_ALL=
 + LC_ALL=
 + export LICENSEDIR
-+ /usr/bin/mkdir -p /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/licenses/dma
-+ cp -pr /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14/LICENSE /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/licenses/dma
-+ cp -pr /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14/dfcompat.c /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64/usr/share/licenses/dma
++ /usr/bin/mkdir -p /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/licenses/dma
++ cp -pr /home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14/LICENSE /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64/usr/share/licenses/dma
 + RPM_EC=0
 ++ jobs -p
 + exit 0
-Provides: MTA config(dma) = 0.14-2.el10 dma = 0.14-2.el10 dma(x86-64) = 0.14-2.el10
-Requires(interp): /bin/sh /bin/sh /bin/sh
+Provides: MTA config(dma) = 0.14-3.el10 dma = 0.14-3.el10 dma(x86-64) = 0.14-3.el10
+Requires(interp): /bin/sh /bin/sh /bin/sh /bin/sh
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
-Requires(post): /bin/sh alternatives systemd
-Requires(preun): /bin/sh alternatives systemd
-Requires(postun): /bin/sh systemd
+Requires(post): /bin/sh systemd
+Requires(preun): /bin/sh systemd
+Requires(postun): /bin/sh alternatives systemd
+Requires(posttrans): /bin/sh alternatives
 Requires: libc.so.6()(64bit) libc.so.6(GLIBC_2.11)(64bit) libc.so.6(GLIBC_2.14)(64bit) libc.so.6(GLIBC_2.2.5)(64bit) libc.so.6(GLIBC_2.3)(64bit) libc.so.6(GLIBC_2.3.4)(64bit) libc.so.6(GLIBC_2.33)(64bit) libc.so.6(GLIBC_2.34)(64bit) libc.so.6(GLIBC_2.38)(64bit) libc.so.6(GLIBC_2.4)(64bit) libc.so.6(GLIBC_2.8)(64bit) libc.so.6(GLIBC_ABI_DT_RELR)(64bit) libcrypto.so.3()(64bit) libcrypto.so.3(OPENSSL_3.0.0)(64bit) libresolv.so.2()(64bit) libresolv.so.2(GLIBC_2.9)(64bit) libssl.so.3()(64bit) libssl.so.3(OPENSSL_3.0.0)(64bit) rtld(GNU_HASH)
 Conflicts: dma-git
 Recommends: group(mail)
-Processing files: dma-selinux-0.14-2.el10.noarch
-Provides: dma-selinux = 0.14-2.el10
+Processing files: dma-selinux-0.14-3.el10.noarch
+Provides: dma-selinux = 0.14-3.el10
 Requires(interp): /bin/sh /bin/sh
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
 Requires(post): /bin/sh /usr/bin/grep policycoreutils
 Requires(postun): /bin/sh /usr/bin/grep policycoreutils
 Conflicts: dma-git-selinux
-Supplements: (dma = 0.14-2.el10 and selinux-policy-targeted)
-Processing files: dma-debugsource-0.14-2.el10.x86_64
-Provides: dma-debugsource = 0.14-2.el10 dma-debugsource(x86-64) = 0.14-2.el10
+Supplements: (dma = 0.14-3.el10 and selinux-policy-targeted)
+Processing files: dma-debugsource-0.14-3.el10.x86_64
+Provides: dma-debugsource = 0.14-3.el10 dma-debugsource(x86-64) = 0.14-3.el10
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
-Processing files: dma-debuginfo-0.14-2.el10.x86_64
-Provides: debuginfo(build-id) = 82a6487ce9b491f2057d07df28abe881952bfbdc debuginfo(build-id) = fa6ef6021a87f4ff30486b92f04d2dcbfccfd215 dma-debuginfo = 0.14-2.el10 dma-debuginfo(x86-64) = 0.14-2.el10
+Processing files: dma-debuginfo-0.14-3.el10.x86_64
+Provides: debuginfo(build-id) = 98e8207cdb2ff076303e65d64bc9d19ec961d079 debuginfo(build-id) = f9a44a5d9e27ef4cc78bcc4d6a23292ea661ce9f dma-debuginfo = 0.14-3.el10 dma-debuginfo(x86-64) = 0.14-3.el10
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
-Recommends: dma-debugsource(x86-64) = 0.14-2.el10
-Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64
-Wrote: /home/builder/rpmbuild.fAobcP/SRPMS/dma-0.14-2.el10.src.rpm
-Wrote: /home/builder/rpmbuild.fAobcP/RPMS/noarch/dma-selinux-0.14-2.el10.noarch.rpm
-Wrote: /home/builder/rpmbuild.fAobcP/RPMS/x86_64/dma-0.14-2.el10.x86_64.rpm
-Wrote: /home/builder/rpmbuild.fAobcP/RPMS/x86_64/dma-debuginfo-0.14-2.el10.x86_64.rpm
-Wrote: /home/builder/rpmbuild.fAobcP/RPMS/x86_64/dma-debugsource-0.14-2.el10.x86_64.rpm
-Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.P027Ul
+Recommends: dma-debugsource(x86-64) = 0.14-3.el10
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64
+Wrote: /home/builder/rpmbuild.XpcHrV/SRPMS/dma-0.14-3.el10.src.rpm
+Wrote: /home/builder/rpmbuild.XpcHrV/RPMS/noarch/dma-selinux-0.14-3.el10.noarch.rpm
+Wrote: /home/builder/rpmbuild.XpcHrV/RPMS/x86_64/dma-0.14-3.el10.x86_64.rpm
+Wrote: /home/builder/rpmbuild.XpcHrV/RPMS/x86_64/dma-debugsource-0.14-3.el10.x86_64.rpm
+Wrote: /home/builder/rpmbuild.XpcHrV/RPMS/x86_64/dma-debuginfo-0.14-3.el10.x86_64.rpm
+Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.el5de0
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
 + cd dma-0.14
-+ /usr/bin/rm -rf /home/builder/rpmbuild.fAobcP/BUILDROOT/dma-0.14-2.el10.x86_64
++ /usr/bin/rm -rf /home/builder/rpmbuild.XpcHrV/BUILDROOT/dma-0.14-3.el10.x86_64
 + RPM_EC=0
 ++ jobs -p
 + exit 0
-Executing(rmbuild): /bin/sh -e /var/tmp/rpm-tmp.Ehz4rv
+Executing(rmbuild): /bin/sh -e /var/tmp/rpm-tmp.cuNtQN
 + umask 022
-+ cd /home/builder/rpmbuild.fAobcP/BUILD
-+ rm -rf /home/builder/rpmbuild.fAobcP/BUILD/dma-0.14-SPECPARTS
++ cd /home/builder/rpmbuild.XpcHrV/BUILD
++ rm -rf /home/builder/rpmbuild.XpcHrV/BUILD/dma-0.14-SPECPARTS
 + rm -rf dma-0.14 dma-0.14.gemspec
 + RPM_EC=0
 ++ jobs -p

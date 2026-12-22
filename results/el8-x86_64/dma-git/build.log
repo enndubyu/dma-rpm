@@ -1,4 +1,4 @@
-Last metadata expiration check: 1:42:57 ago on Sun Dec 20 07:42:19 2026.
+Last metadata expiration check: 2:36:40 ago on Tue Dec 22 20:50:55 2026.
 Package binutils-2.30-128.0.1.el8_10.x86_64 is already installed.
 Package gcc-8.5.0-31.0.1.el8_10.x86_64 is already installed.
 Package make-1:4.2.1-11.el8.x86_64 is already installed.
@@ -46,35 +46,35 @@ Install  27 Packages
 Total download size: 26 M
 Installed size: 71 M
 Downloading Packages:
-(1/27): keyutils-libs-devel-1.5.10-9.0.1.el8.x8  80 kB/s |  47 kB     00:00    
-(2/27): libcom_err-devel-1.45.6-7.el8_10.x86_64 204 kB/s |  38 kB     00:00    
-(3/27): checkpolicy-2.9-1.el8.x86_64.rpm        353 kB/s | 346 kB     00:00    
-(4/27): krb5-devel-1.18.2-34.0.1.el8_10.1.x86_6 529 kB/s | 566 kB     00:01    
-(5/27): libselinux-devel-2.9-11.el8_10.x86_64.r 1.0 MB/s | 199 kB     00:00    
-(6/27): libkadm5-1.18.2-34.0.1.el8_10.1.x86_64. 481 kB/s | 192 kB     00:00    
-(7/27): libsepol-devel-2.9-3.el8.x86_64.rpm     625 kB/s |  87 kB     00:00    
-(8/27): libverto-devel-0.3.2-2.el8.x86_64.rpm   125 kB/s |  18 kB     00:00    
-(9/27): m4-1.4.18-7.el8.x86_64.rpm              858 kB/s | 222 kB     00:00    
-(10/27): pcre2-utf16-10.32-4.el8_10.x86_64.rpm  1.0 MB/s | 228 kB     00:00    
-(11/27): pcre2-devel-10.32-4.el8_10.x86_64.rpm  1.6 MB/s | 604 kB     00:00    
-(12/27): pcre2-utf32-10.32-4.el8_10.x86_64.rpm  757 kB/s | 220 kB     00:00    
-(13/27): policycoreutils-devel-2.9-26.0.1.el8_1 995 kB/s | 293 kB     00:00    
-(14/27): python3-audit-3.1.2-1.0.1.el8_10.1.x86 592 kB/s |  87 kB     00:00    
-(15/27): policycoreutils-python-utils-2.9-26.0. 1.3 MB/s | 253 kB     00:00    
-(16/27): openssl-devel-1.1.1k-19.el8_10.x86_64. 2.5 MB/s | 2.3 MB     00:00    
-(17/27): python3-libsemanage-2.9-12.el8_10.x86_ 364 kB/s | 128 kB     00:00    
-(18/27): python3-libselinux-2.9-11.el8_10.x86_6 748 kB/s | 283 kB     00:00    
-(19/27): rpm-plugin-selinux-4.14.3-36.0.1.el8_1 442 kB/s |  79 kB     00:00    
-(20/27): python3-policycoreutils-2.9-26.0.1.el8 4.1 MB/s | 2.3 MB     00:00    
-(21/27): python3-setools-4.3.0-5.el8.x86_64.rpm 1.8 MB/s | 626 kB     00:00    
-(22/27): selinux-policy-3.14.3-139.0.2.el8_10.2 1.0 MB/s | 671 kB     00:00    
-(23/27): selinux-policy-devel-3.14.3-139.0.2.el 2.3 MB/s | 1.5 MB     00:00    
-(24/27): zlib-devel-1.2.11-25.el8.x86_64.rpm    399 kB/s |  57 kB     00:00    
-(25/27): bison-3.0.4-10.el8.x86_64.rpm          1.4 MB/s | 688 kB     00:00    
-(26/27): flex-2.6.1-9.el8.x86_64.rpm            741 kB/s | 319 kB     00:00    
-(27/27): selinux-policy-minimum-3.14.3-139.0.2. 3.6 MB/s |  13 MB     00:03    
+(1/27): keyutils-libs-devel-1.5.10-9.0.1.el8.x8  82 kB/s |  47 kB     00:00    
+(2/27): libcom_err-devel-1.45.6-7.el8_10.x86_64 236 kB/s |  38 kB     00:00    
+(3/27): checkpolicy-2.9-1.el8.x86_64.rpm        402 kB/s | 346 kB     00:00    
+(4/27): krb5-devel-1.18.2-34.0.1.el8_10.1.x86_6 547 kB/s | 566 kB     00:01    
+(5/27): libselinux-devel-2.9-11.el8_10.x86_64.r 967 kB/s | 199 kB     00:00    
+(6/27): libkadm5-1.18.2-34.0.1.el8_10.1.x86_64. 558 kB/s | 192 kB     00:00    
+(7/27): libsepol-devel-2.9-3.el8.x86_64.rpm     694 kB/s |  87 kB     00:00    
+(8/27): libverto-devel-0.3.2-2.el8.x86_64.rpm   165 kB/s |  18 kB     00:00    
+(9/27): m4-1.4.18-7.el8.x86_64.rpm              1.2 MB/s | 222 kB     00:00    
+(10/27): pcre2-utf16-10.32-4.el8_10.x86_64.rpm  577 kB/s | 228 kB     00:00    
+(11/27): pcre2-devel-10.32-4.el8_10.x86_64.rpm  1.1 MB/s | 604 kB     00:00    
+(12/27): pcre2-utf32-10.32-4.el8_10.x86_64.rpm  1.1 MB/s | 220 kB     00:00    
+(13/27): policycoreutils-devel-2.9-26.0.1.el8_1 1.2 MB/s | 293 kB     00:00    
+(14/27): policycoreutils-python-utils-2.9-26.0. 912 kB/s | 253 kB     00:00    
+(15/27): python3-audit-3.1.2-1.0.1.el8_10.1.x86 431 kB/s |  87 kB     00:00    
+(16/27): openssl-devel-1.1.1k-19.el8_10.x86_64. 2.0 MB/s | 2.3 MB     00:01    
+(17/27): python3-libsemanage-2.9-12.el8_10.x86_ 759 kB/s | 128 kB     00:00    
+(18/27): python3-libselinux-2.9-11.el8_10.x86_6 1.4 MB/s | 283 kB     00:00    
+(19/27): rpm-plugin-selinux-4.14.3-36.0.1.el8_1 427 kB/s |  79 kB     00:00    
+(20/27): python3-setools-4.3.0-5.el8.x86_64.rpm 1.2 MB/s | 626 kB     00:00    
+(21/27): selinux-policy-3.14.3-139.0.2.el8_10.2 1.2 MB/s | 671 kB     00:00    
+(22/27): python3-policycoreutils-2.9-26.0.1.el8 1.7 MB/s | 2.3 MB     00:01    
+(23/27): selinux-policy-devel-3.14.3-139.0.2.el 1.6 MB/s | 1.5 MB     00:00    
+(24/27): zlib-devel-1.2.11-25.el8.x86_64.rpm    405 kB/s |  57 kB     00:00    
+(25/27): flex-2.6.1-9.el8.x86_64.rpm            1.0 MB/s | 319 kB     00:00    
+(26/27): bison-3.0.4-10.el8.x86_64.rpm          717 kB/s | 688 kB     00:00    
+(27/27): selinux-policy-minimum-3.14.3-139.0.2. 3.1 MB/s |  13 MB     00:04    
 --------------------------------------------------------------------------------
-Total                                           3.9 MB/s |  26 MB     00:06     
+Total                                           3.4 MB/s |  26 MB     00:07     
 Running transaction check
 Transaction check succeeded.
 Running transaction test
@@ -175,25 +175,24 @@ Installed:
   zlib-devel-1.2.11-25.el8.x86_64                                               
 
 Complete!
-Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.cBdFxZ
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.vHY4Tp
 + umask 022
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
 + rm -rf dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
-+ /usr/bin/gzip -dc /home/builder/rpmbuild.7hCGQ3/SOURCES/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70.tar.gz
++ /usr/bin/gzip -dc /home/builder/rpmbuild.4B2JSu/SOURCES/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70.tar.gz
 + /usr/bin/tar -xof -
 + STATUS=0
 + '[' 0 -ne 0 ']'
 + cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
 + /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
-+ /usr/bin/cat /home/builder/rpmbuild.7hCGQ3/SOURCES/0001-Makefile-Avoid-data-race-in-parallel-builds.patch
-+ /usr/bin/patch -s --fuzz=0 --no-backup-if-mismatch
++ /usr/bin/cat /home/builder/rpmbuild.4B2JSu/SOURCES/0001-Makefile-Avoid-data-race-in-parallel-builds.patch
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch
 + printf 'v0.14+git499.f4e1d913e6f3\n'
-+ printf '\naliases_scan.o: aliases_parse.h\naliases_parse.h: aliases_parse.c\n'
 + exit 0
-Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.408oMV
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.g8rrAW
 + umask 022
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
 + cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
 + CFLAGS='-O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection'
 + export CFLAGS
@@ -218,69 +217,71 @@ cc1: some warnings being treated as errors
 + /usr/bin/make -O -j8 PREFIX=/usr SBIN=/usr/sbin LIBEXEC=/usr/libexec/dma CONFDIR=/etc/dma 'YACC=bison -y'
 lex -t aliases_scan.l > aliases_scan.c
 bison -y -d -o aliases_parse.c aliases_parse.y
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o base64.o -c base64.c
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o conf.o -c conf.c
 cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dns.o -c dns.c
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o crypto.o -c crypto.c
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o local.o -c local.c
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dfcompat.o -c dfcompat.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o base64.o -c base64.c
 cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dma.o -c dma.c
 cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o mail.o -c mail.c
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o spool.o -c spool.c
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld  dma-mbox-create.c   -o dma-mbox-create
-cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o util.o -c util.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o conf.o -c conf.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o dfcompat.o -c dfcompat.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o local.o -c local.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o crypto.o -c crypto.c
 cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o net.o -c net.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o util.o -c util.c
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld  dma-mbox-create.c   -o dma-mbox-create
+cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o spool.o -c spool.c
 cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_parse.o -c aliases_parse.c
 cc -O2 -g -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -Wall -Wno-format-truncation -DDMA_VERSION='"v0.14+git499.f4e1d913e6f3"' -DLIBEXEC_PATH='"/usr/libexec/dma"' -DCONF_PATH='"/etc/dma"'  -include dfcompat.h -o aliases_scan.o -c aliases_scan.c
 cc -Wl,-z,relro  -Wl,-z,now -specs=/usr/lib/rpm/redhat/redhat-hardened-ld -o dma aliases_parse.o aliases_scan.o base64.o conf.o crypto.o dma.o dns.o local.o mail.o net.o spool.o util.o dfcompat.o -lssl -lcrypto -lresolv
 + mkdir selinux
-+ cp /home/builder/rpmbuild.7hCGQ3/SOURCES/dma-git.fc selinux/dma_git.fc
-+ cp /home/builder/rpmbuild.7hCGQ3/SOURCES/dma-git.te selinux/dma_git.te
++ cp /home/builder/rpmbuild.4B2JSu/SOURCES/dma-git.fc selinux/dma_git.fc
++ cp /home/builder/rpmbuild.4B2JSu/SOURCES/dma-git.te selinux/dma_git.te
 + make -C selinux -f /usr/share/selinux/devel/Makefile dma_git.pp
-make: Entering directory '/home/builder/rpmbuild.7hCGQ3/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
+make: Entering directory '/home/builder/rpmbuild.4B2JSu/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
 Compiling targeted dma_git module
 Creating targeted dma_git.pp policy package
 rm tmp/dma_git.mod tmp/dma_git.mod.fc
-make: Leaving directory '/home/builder/rpmbuild.7hCGQ3/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
+make: Leaving directory '/home/builder/rpmbuild.4B2JSu/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70/selinux'
 + exit 0
-Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.v0ULlS
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.ISw19U
 + umask 022
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
-+ '[' '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64' '!=' / ']'
-+ rm -rf '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64'
-++ dirname '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64'
-+ mkdir -p /home/builder/rpmbuild.7hCGQ3/BUILDROOT
-+ mkdir '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64'
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
++ '[' '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64' '!=' / ']'
++ rm -rf '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64'
+++ dirname '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64'
++ mkdir -p /home/builder/rpmbuild.4B2JSu/BUILDROOT
++ mkdir '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64'
 + cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
-+ install -Dpm0755 dma '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/sbin/dma'
-+ install -Dpm0755 dma-mbox-create '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/libexec/dma/dma-mbox-create'
-+ install -Dpm0644 dma.8 '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/man/man8/dma.8'
-+ install -Dpm0644 dma.conf '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/etc/dma/dma.conf'
-+ install -Dpm0640 auth.conf '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/etc/dma/auth.conf'
-+ install -dm2775 '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/var/spool/dma'
-+ ln -s dma '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/sbin/sendmail.dma-git'
-+ ln -s dma '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/sbin/mailq.dma-git'
-+ install -Dpm0644 /home/builder/rpmbuild.7hCGQ3/SOURCES/dma-queue.service '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/lib/systemd/system/dma-queue.service'
-+ install -Dpm0644 /home/builder/rpmbuild.7hCGQ3/SOURCES/dma-queue.timer '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/lib/systemd/system/dma-queue.timer'
-+ sed -i 's|@SBINDIR@|/usr/sbin|g' '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/lib/systemd/system/dma-queue.service'
-+ install -Dpm0644 selinux/dma_git.pp '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/selinux/packages/dma_git.pp'
-+ /usr/lib/rpm/find-debuginfo.sh -j8 --strict-build-id -m -i --build-id-seed '0.14^git499.gf4e1d913e6f3-2.el8' --unique-debug-suffix '-0.14^git499.gf4e1d913e6f3-2.el8.x86_64' --unique-debug-src-base 'dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64' --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 -S debugsourcefiles.list /home/builder/rpmbuild.7hCGQ3/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
-extracting debug info from /home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/libexec/dma/dma-mbox-create
-extracting debug info from /home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/sbin/dma
++ install -Dpm0755 dma '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/sbin/dma'
++ ln -s dma '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/sbin/sendmail.dma'
++ ln -s dma '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/sbin/mailq.dma'
++ install -Dpm0755 dma-mbox-create '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/libexec/dma/dma-mbox-create'
++ install -Dpm0644 dma.8 '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/man/man8/dma.8'
++ ln -s dma.8 '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/man/man8/sendmail.dma.8'
++ ln -s dma.8 '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/man/man8/mailq.dma.8'
++ install -Dpm0644 dma.conf '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/etc/dma/dma.conf'
++ install -Dpm0640 auth.conf '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/etc/dma/auth.conf'
++ install -dm2775 '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/var/spool/dma'
++ install -Dpm0644 /home/builder/rpmbuild.4B2JSu/SOURCES/dma-queue.service '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/lib/systemd/system/dma-queue.service'
++ install -Dpm0644 /home/builder/rpmbuild.4B2JSu/SOURCES/dma-queue.timer '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/lib/systemd/system/dma-queue.timer'
++ sed -i 's|@SBINDIR@|/usr/sbin|g' '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/lib/systemd/system/dma-queue.service'
++ install -Dpm0644 selinux/dma_git.pp '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/selinux/packages/targeted/dma_git.pp'
++ /usr/lib/rpm/find-debuginfo.sh -j8 --strict-build-id -m -i --build-id-seed '0.14^git499.gf4e1d913e6f3-3.el8' --unique-debug-suffix '-0.14^git499.gf4e1d913e6f3-3.el8.x86_64' --unique-debug-src-base 'dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64' --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 -S debugsourcefiles.list /home/builder/rpmbuild.4B2JSu/BUILD/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
+extracting debug info from /home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/sbin/dma
+extracting debug info from /home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/libexec/dma/dma-mbox-create
 /usr/lib/rpm/sepdebugcrcfix: Updated 2 CRC32s, 0 CRC32s did match.
 320 blocks
 + /usr/lib/rpm/check-buildroot
 + /usr/lib/rpm/redhat/brp-ldconfig
-/sbin/ldconfig: Warning: ignoring configuration file that cannot be opened: /home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/etc/ld.so.conf: No such file or directory
+/sbin/ldconfig: Warning: ignoring configuration file that cannot be opened: /home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/etc/ld.so.conf: No such file or directory
 + /usr/lib/rpm/brp-compress
 + /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
 + /usr/lib/rpm/brp-python-bytecompile '' 1
 + /usr/lib/rpm/brp-python-hardlink
 + PYTHON3=/usr/libexec/platform-python
 + /usr/lib/rpm/redhat/brp-mangle-shebangs
-Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.dvUErl
+Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.YQmQ8z
 + umask 022
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
 + cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
 + readelf -h dma
 ELF Header:
@@ -295,7 +296,7 @@ ELF Header:
   Version:                           0x1
   Entry point address:               0x4830
   Start of program headers:          64 (bytes into file)
-  Start of section headers:          348616 (bytes into file)
+  Start of section headers:          348560 (bytes into file)
   Flags:                             0x0
   Size of this header:               64 (bytes)
   Size of program headers:           56 (bytes)
@@ -316,7 +317,7 @@ ELF Header:
   Version:                           0x1
   Entry point address:               0xd30
   Start of program headers:          64 (bytes into file)
-  Start of section headers:          24872 (bytes into file)
+  Start of section headers:          24808 (bytes into file)
   Flags:                             0x0
   Size of this header:               64 (bytes)
   Size of program headers:           56 (bytes)
@@ -332,64 +333,63 @@ cannot execute /usr/libexec/dma/dma-mbox-create: %m
 + grep -F /etc/dma
 /etc/dma/dma.conf
 + exit 0
-Processing files: dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64
-Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.XY1djF
+Processing files: dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64
+Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.QM7fmS
 + umask 022
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
 + cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
-+ DOCDIR='/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/doc/dma-git'
++ DOCDIR='/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/doc/dma-git'
 + export LC_ALL=C
 + LC_ALL=C
 + export DOCDIR
-+ /usr/bin/mkdir -p '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/doc/dma-git'
-+ cp -pr README.markdown '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/doc/dma-git'
-+ cp -pr INSTALL '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/doc/dma-git'
++ /usr/bin/mkdir -p '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/doc/dma-git'
++ cp -pr README.markdown '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/doc/dma-git'
 + exit 0
-Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.H4S9XF
+Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.eZY6SI
 + umask 022
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
 + cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
-+ LICENSEDIR='/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/licenses/dma-git'
++ LICENSEDIR='/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/licenses/dma-git'
 + export LC_ALL=C
 + LC_ALL=C
 + export LICENSEDIR
-+ /usr/bin/mkdir -p '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/licenses/dma-git'
-+ cp -pr LICENSE '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/licenses/dma-git'
-+ cp -pr dfcompat.c '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64/usr/share/licenses/dma-git'
++ /usr/bin/mkdir -p '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/licenses/dma-git'
++ cp -pr LICENSE '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64/usr/share/licenses/dma-git'
 + exit 0
-Provides: MTA config(dma-git) = 0.14^git499.gf4e1d913e6f3-2.el8 dma-git = 0.14^git499.gf4e1d913e6f3-2.el8 dma-git(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el8
-Requires(interp): /bin/sh /bin/sh /bin/sh
+Provides: MTA config(dma-git) = 0.14^git499.gf4e1d913e6f3-3.el8 dma-git = 0.14^git499.gf4e1d913e6f3-3.el8 dma-git(x86-64) = 0.14^git499.gf4e1d913e6f3-3.el8
+Requires(interp): /bin/sh /bin/sh /bin/sh /bin/sh
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
-Requires(post): /bin/sh alternatives systemd
-Requires(preun): /bin/sh alternatives systemd
-Requires(postun): /bin/sh systemd
+Requires(post): /bin/sh systemd
+Requires(preun): /bin/sh systemd
+Requires(postun): /bin/sh alternatives systemd
+Requires(posttrans): /bin/sh alternatives
 Requires: libc.so.6()(64bit) libc.so.6(GLIBC_2.11)(64bit) libc.so.6(GLIBC_2.14)(64bit) libc.so.6(GLIBC_2.2.5)(64bit) libc.so.6(GLIBC_2.3)(64bit) libc.so.6(GLIBC_2.3.4)(64bit) libc.so.6(GLIBC_2.4)(64bit) libc.so.6(GLIBC_2.8)(64bit) libcrypto.so.1.1()(64bit) libcrypto.so.1.1(OPENSSL_1_1_0)(64bit) libresolv.so.2()(64bit) libresolv.so.2(GLIBC_2.2.5)(64bit) libresolv.so.2(GLIBC_2.9)(64bit) libssl.so.1.1()(64bit) libssl.so.1.1(OPENSSL_1_1_0)(64bit) rtld(GNU_HASH)
 Conflicts: dma
-Processing files: dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noarch
-Provides: dma-git-selinux = 0.14^git499.gf4e1d913e6f3-2.el8
+Processing files: dma-git-selinux-0.14^git499.gf4e1d913e6f3-3.el8.noarch
+Provides: dma-git-selinux = 0.14^git499.gf4e1d913e6f3-3.el8
 Requires(interp): /bin/sh /bin/sh
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
 Requires(post): /bin/sh /usr/bin/grep policycoreutils
 Requires(postun): /bin/sh /usr/bin/grep policycoreutils
 Conflicts: dma-selinux
-Supplements: (dma-git = 0.14^git499.gf4e1d913e6f3-2.el8 and selinux-policy-targeted)
-Processing files: dma-git-debugsource-0.14^git499.gf4e1d913e6f3-2.el8.x86_64
-Provides: dma-git-debugsource = 0.14^git499.gf4e1d913e6f3-2.el8 dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el8
+Supplements: (dma-git = 0.14^git499.gf4e1d913e6f3-3.el8 and selinux-policy-targeted)
+Processing files: dma-git-debugsource-0.14^git499.gf4e1d913e6f3-3.el8.x86_64
+Provides: dma-git-debugsource = 0.14^git499.gf4e1d913e6f3-3.el8 dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-3.el8
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
-Processing files: dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-2.el8.x86_64
-Provides: debuginfo(build-id) = 1d15474b2f1816c9edcddb5e3ea0f0ac8d2ef2ae debuginfo(build-id) = ffda7b8ad80018db644c9b548c2cf54ad1b9a88d dma-git-debuginfo = 0.14^git499.gf4e1d913e6f3-2.el8 dma-git-debuginfo(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el8
+Processing files: dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-3.el8.x86_64
+Provides: debuginfo(build-id) = 2068d950bba158174433b1790488bf6b3d9a7b32 debuginfo(build-id) = 83ce6071b932219f9ad85509cc7273a4d35394b6 dma-git-debuginfo = 0.14^git499.gf4e1d913e6f3-3.el8 dma-git-debuginfo(x86-64) = 0.14^git499.gf4e1d913e6f3-3.el8
 Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
-Recommends: dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-2.el8
-Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64
-Wrote: /home/builder/rpmbuild.7hCGQ3/SRPMS/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.src.rpm
-Wrote: /home/builder/rpmbuild.7hCGQ3/RPMS/x86_64/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64.rpm
-Wrote: /home/builder/rpmbuild.7hCGQ3/RPMS/noarch/dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.el8.noarch.rpm
-Wrote: /home/builder/rpmbuild.7hCGQ3/RPMS/x86_64/dma-git-debugsource-0.14^git499.gf4e1d913e6f3-2.el8.x86_64.rpm
-Wrote: /home/builder/rpmbuild.7hCGQ3/RPMS/x86_64/dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-2.el8.x86_64.rpm
-Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.bIVsPI
+Recommends: dma-git-debugsource(x86-64) = 0.14^git499.gf4e1d913e6f3-3.el8
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64
+Wrote: /home/builder/rpmbuild.4B2JSu/SRPMS/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.src.rpm
+Wrote: /home/builder/rpmbuild.4B2JSu/RPMS/x86_64/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64.rpm
+Wrote: /home/builder/rpmbuild.4B2JSu/RPMS/noarch/dma-git-selinux-0.14^git499.gf4e1d913e6f3-3.el8.noarch.rpm
+Wrote: /home/builder/rpmbuild.4B2JSu/RPMS/x86_64/dma-git-debugsource-0.14^git499.gf4e1d913e6f3-3.el8.x86_64.rpm
+Wrote: /home/builder/rpmbuild.4B2JSu/RPMS/x86_64/dma-git-debuginfo-0.14^git499.gf4e1d913e6f3-3.el8.x86_64.rpm
+Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.UFv953
 + umask 022
-+ cd /home/builder/rpmbuild.7hCGQ3/BUILD
++ cd /home/builder/rpmbuild.4B2JSu/BUILD
 + cd dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70
-+ /usr/bin/rm -rf '/home/builder/rpmbuild.7hCGQ3/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-2.el8.x86_64'
++ /usr/bin/rm -rf '/home/builder/rpmbuild.4B2JSu/BUILDROOT/dma-git-0.14^git499.gf4e1d913e6f3-3.el8.x86_64'
 + exit 0
 Build complete: /output/RPMS and /output/SRPMS

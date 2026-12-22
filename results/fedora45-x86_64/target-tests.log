@@ -1,13 +1,13 @@
 Updating and loading repositories:
-Last metadata expiration check: 1:09:03 ago on 2026-12-20 08:04:28.
+Last metadata expiration check: 3:02:02 ago on 2026-12-22 20:17:10.
 Repositories loaded.
 Package "python3-3.15.3-1.fc45.x86_64" is already installed.
 Package "python3-rpm-6.1.0-1.fc45.x86_64" is already installed.
 
 Package      Arch   Version          Repository        Size
 Installing:
- dma         x86_64 0:0.14-2.fc45    @commandline 101.8 KiB
- dma-selinux noarch 0:0.14-2.fc45    @commandline  80.2 KiB
+ dma         x86_64 0:0.14-3.fc45    @commandline  97.0 KiB
+ dma-selinux noarch 0:0.14-3.fc45    @commandline  80.2 KiB
  hostname    x86_64 0:3.25-5.fc45    fedora        41.3 KiB
  openssl     x86_64 1:4.0.4-1.fc45   updates        1.9 MiB
  socat       x86_64 0:1.8.1.3-1.fc45 updates        1.4 MiB
@@ -18,21 +18,21 @@ Transaction Summary:
 
 Total size of inbound packages is 2 MiB. Need to download 2 MiB.
 After this operation, 4 MiB extra will be used (install 4 MiB, remove 0 B).
-[1/4] hostname-0:3.25-5.fc45.x86_64     100% | 257.6 KiB/s |  27.6 KiB |  00m00s
-[2/4] stunnel-0:5.80-1.fc45.x86_64      100% | 718.6 KiB/s | 176.1 KiB |  00m00s
-[3/4] socat-0:1.8.1.3-1.fc45.x86_64     100% | 638.5 KiB/s | 395.9 KiB |  00m01s
-[4/4] openssl-1:4.0.4-1.fc45.x86_64     100% |   1.3 MiB/s |   1.3 MiB |  00m01s
+[1/4] hostname-0:3.25-5.fc45.x86_64     100% | 243.9 KiB/s |  27.6 KiB |  00m00s
+[2/4] stunnel-0:5.80-1.fc45.x86_64      100% | 353.5 KiB/s | 176.1 KiB |  00m00s
+[3/4] openssl-1:4.0.4-1.fc45.x86_64     100% |   1.8 MiB/s |   1.3 MiB |  00m01s
+[4/4] socat-0:1.8.1.3-1.fc45.x86_64     100% | 660.9 KiB/s | 395.9 KiB |  00m01s
 --------------------------------------------------------------------------------
 [4/4] Total                             100% |   1.0 MiB/s |   1.9 MiB |  00m02s
 Running transaction
-[1/8] Verify package files              100% |  54.0   B/s |   6.0   B |  00m00s
-[2/8] Prepare transaction               100% |  30.0   B/s |   6.0   B |  00m00s
-[3/8] Installing dma-0:0.14-2.fc45.x86_ 100% | 399.4 KiB/s | 105.0 KiB |  00m00s
-[4/8] Installing dma-selinux-0:0.14-2.f 100% |   5.7 KiB/s |  80.4 KiB |  00m14s
-[5/8] Installing socat-0:1.8.1.3-1.fc45 100% |  28.7 MiB/s |   1.4 MiB |  00m00s
-[6/8] Installing openssl-1:4.0.4-1.fc45 100% |  38.0 MiB/s |   2.0 MiB |  00m00s
-[7/8] Installing hostname-0:3.25-5.fc45 100% | 850.2 KiB/s |  44.2 KiB |  00m00s
-[8/8] Installing stunnel-0:5.80-1.fc45. 100% |   2.7 MiB/s | 386.1 KiB |  00m00s
+[1/8] Verify package files              100% | 222.0   B/s |   6.0   B |  00m00s
+[2/8] Prepare transaction               100% | 117.0   B/s |   6.0   B |  00m00s
+[3/8] Installing dma-0:0.14-3.fc45.x86_ 100% |   1.4 MiB/s | 100.3 KiB |  00m00s
+[4/8] Installing dma-selinux-0:0.14-3.f 100% |  10.1 KiB/s |  80.4 KiB |  00m08s
+[5/8] Installing socat-0:1.8.1.3-1.fc45 100% |  44.8 MiB/s |   1.4 MiB |  00m00s
+[6/8] Installing openssl-1:4.0.4-1.fc45 100% |  63.0 MiB/s |   2.0 MiB |  00m00s
+[7/8] Installing hostname-0:3.25-5.fc45 100% |   1.0 MiB/s |  44.2 KiB |  00m00s
+[8/8] Installing stunnel-0:5.80-1.fc45. 100% |   3.4 MiB/s | 386.1 KiB |  00m00s
 Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
 Complete!
 /etc/dma/dma.conf: OK
@@ -47,7 +47,7 @@ dma
 4754 root:mail /usr/libexec/dma/dma-mbox-create
 Mail queue is empty
 S: 220 localhost ESMTP ready
-C: EHLO d186efe2caeb
+C: EHLO ba62bace8788
 S: 250-localhost
 S: 250-AUTH PLAIN
 S: 250 OK
@@ -61,14 +61,14 @@ C: DATA
 S: 354 End data with <CR><LF>.<CR><LF>
 C: Received: from root (uid 0)
 C: 	(envelope-from sender@example.invalid)
-C: 	id 446e9
-C: 	by d186efe2caeb (DragonFly Mail Agent v0.14 on d186efe2caeb);
-C: 	Sun, 20 Dec 2026 09:13:52 +0000
+C: 	id 60618
+C: 	by ba62bace8788 (DragonFly Mail Agent v0.14 on ba62bace8788);
+C: 	Tue, 22 Dec 2026 23:19:25 +0000
 C: From: sender@example.invalid
 C: To: recipient@example.invalid
 C: Subject: local AUTH PLAIN regression
-C: Date: Sun, 20 Dec 2026 09:13:52 +0000
-C: Message-Id: <6b279c50.446e9.58869cb6@d186efe2caeb>
+C: Date: Tue, 22 Dec 2026 23:19:25 +0000
+C: Message-Id: <6b2b057d.60618.19455129@ba62bace8788>
 C: 
 C: Test only.
 C: .
@@ -77,7 +77,7 @@ C: QUIT
 S: 221 Bye
 starttls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
 S: 220 localhost ESMTP ready
-C: EHLO d186efe2caeb
+C: EHLO ba62bace8788
 S: 250-localhost
 S: 250-AUTH PLAIN
 S: 250 OK
@@ -91,14 +91,14 @@ C: DATA
 S: 354 End data with <CR><LF>.<CR><LF>
 C: Received: from root (uid 0)
 C: 	(envelope-from sender@example.invalid)
-C: 	id 446f3
-C: 	by d186efe2caeb (DragonFly Mail Agent v0.14 on d186efe2caeb);
-C: 	Sun, 20 Dec 2026 09:13:53 +0000
+C: 	id 60623
+C: 	by ba62bace8788 (DragonFly Mail Agent v0.14 on ba62bace8788);
+C: 	Tue, 22 Dec 2026 23:19:25 +0000
 C: From: sender@example.invalid
 C: To: recipient@example.invalid
 C: Subject: local AUTH PLAIN regression
-C: Date: Sun, 20 Dec 2026 09:13:53 +0000
-C: Message-Id: <6b279c51.446f3.46861a9@d186efe2caeb>
+C: Date: Tue, 22 Dec 2026 23:19:25 +0000
+C: Message-Id: <6b2b057d.60623.6b436ba3@ba62bace8788>
 C: 
 C: Test only.
 C: .
@@ -107,56 +107,56 @@ C: QUIT
 S: 221 Bye
 implicit-tls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
 Updating and loading repositories:
-Last metadata expiration check: 1:09:31 ago on 2026-12-20 08:04:28.
+Last metadata expiration check: 3:02:18 ago on 2026-12-22 20:17:10.
 Repositories loaded.
 Failed to resolve the transaction:
-Problem 1: installed package dma-0.14-2.fc45.x86_64 conflicts with dma-git provided by dma-git-0.14^git499.gf4e1d913e6f3-2.fc45.x86_64 from @commandline
+Problem 1: installed package dma-0.14-3.fc45.x86_64 conflicts with dma-git provided by dma-git-0.14^git499.gf4e1d913e6f3-3.fc45.x86_64 from @commandline
   - conflicting requests
   - problem with installed package
-Problem 2: installed package dma-selinux-0.14-2.fc45.noarch conflicts with dma-git-selinux provided by dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.fc45.noarch from @commandline
+Problem 2: installed package dma-selinux-0.14-3.fc45.noarch conflicts with dma-git-selinux provided by dma-git-selinux-0.14^git499.gf4e1d913e6f3-3.fc45.noarch from @commandline
   - conflicting requests
   - problem with installed package
 You can try to add to command line:
   --skip-broken to skip uninstallable packages
 Updating and loading repositories:
-Last metadata expiration check: 1:09:32 ago on 2026-12-20 08:04:28.
+Last metadata expiration check: 3:02:19 ago on 2026-12-22 20:17:10.
 Repositories loaded.
 Package          Arch   Version                            Repository        Size
 Removing dependent packages:
- dma             x86_64 0:0.14-2.fc45                      @commandline 101.8 KiB
- dma-selinux     noarch 0:0.14-2.fc45                      @commandline  80.2 KiB
+ dma             x86_64 0:0.14-3.fc45                      @commandline  97.0 KiB
+ dma-selinux     noarch 0:0.14-3.fc45                      @commandline  80.2 KiB
 Installing:
- dma-git         x86_64 0:0.14^git499.gf4e1d913e6f3-2.fc45 @commandline 102.0 KiB
- dma-git-selinux noarch 0:0.14^git499.gf4e1d913e6f3-2.fc45 @commandline  80.2 KiB
+ dma-git         x86_64 0:0.14^git499.gf4e1d913e6f3-3.fc45 @commandline  97.2 KiB
+ dma-git-selinux noarch 0:0.14^git499.gf4e1d913e6f3-3.fc45 @commandline  80.2 KiB
 
 Transaction Summary:
  Installing:         2 packages
  Removing:           2 packages
 
-Total size of inbound packages is 73 KiB. Need to download 0 B.
-After this operation, 254 B extra will be used (install 182 KiB, remove 182 KiB).
+Total size of inbound packages is 72 KiB. Need to download 0 B.
+After this operation, 203 B extra will be used (install 177 KiB, remove 177 KiB).
 Running transaction
-[1/6] Verify package files              100% | 166.0   B/s |   2.0   B |  00m00s
-[2/6] Prepare transaction               100% |  70.0   B/s |   4.0   B |  00m00s
-[3/6] Installing dma-git-0:0.14^git499. 100% |   1.5 MiB/s | 105.3 KiB |  00m00s
+[1/6] Verify package files              100% | 222.0   B/s |   2.0   B |  00m00s
+[2/6] Prepare transaction               100% | 100.0   B/s |   4.0   B |  00m00s
+[3/6] Installing dma-git-0:0.14^git499. 100% |   1.9 MiB/s | 100.5 KiB |  00m00s
 >>> [RPM] /etc/dma/auth.conf created as /etc/dma/auth.conf.rpmnew
-[4/6] Installing dma-git-selinux-0:0.14 100% |   3.2 KiB/s |  80.5 KiB |  00m25s
->>> Running %post scriptlet: dma-git-selinux-0:0.14^git499.gf4e1d913e6f3-2.fc45.noarch
->>> Finished %post scriptlet: dma-git-selinux-0:0.14^git499.gf4e1d913e6f3-2.fc45.noarch
+[4/6] Installing dma-git-selinux-0:0.14 100% |   5.4 KiB/s |  80.4 KiB |  00m15s
+>>> Running %post scriptlet: dma-git-selinux-0:0.14^git499.gf4e1d913e6f3-3.fc45.noarch
+>>> Finished %post scriptlet: dma-git-selinux-0:0.14^git499.gf4e1d913e6f3-3.fc45.noarch
 >>> Scriptlet output:
 >>> libsemanage.semanage_direct_remove_key: Removing last dma module (no other dma module exists at another priority).
 >>> 
-[5/6] Removing dma-selinux-0:0.14-2.fc4 100% |  10.0   B/s |   1.0   B |  00m00s
-[6/6] Removing dma-0:0.14-2.fc45.x86_64 100% | 121.0   B/s |  23.0   B |  00m00s
+[5/6] Removing dma-selinux-0:0.14-3.fc4 100% |  18.0   B/s |   1.0   B |  00m00s
+[6/6] Removing dma-0:0.14-3.fc45.x86_64 100% | 252.0   B/s |  23.0   B |  00m00s
 Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
 Complete!
-dma-git-0.14^git499.gf4e1d913e6f3-2.fc45.x86_64
-dma-git-selinux-0.14^git499.gf4e1d913e6f3-2.fc45.noarch
+dma-git-0.14^git499.gf4e1d913e6f3-3.fc45.x86_64
+dma-git-selinux-0.14^git499.gf4e1d913e6f3-3.fc45.noarch
 package dma is not installed
 package dma-selinux is not installed
 /etc/dma/dma.conf: OK
 /etc/dma/auth.conf: OK
-/usr/bin/sendmail.dma-git - priority 20
+/usr/bin/sendmail.dma - priority 20
 dma_git
 /usr/bin/dma	system_u:object_r:sendmail_exec_t:s0
 /usr/libexec/dma/dma-mbox-create	system_u:object_r:sendmail_exec_t:s0
@@ -166,7 +166,7 @@ dma_git
 4754 root:mail /usr/libexec/dma/dma-mbox-create
 Mail queue is empty
 S: 220 localhost ESMTP ready
-C: EHLO d186efe2caeb
+C: EHLO ba62bace8788
 S: 250-localhost
 S: 250-AUTH PLAIN
 S: 250 OK
@@ -180,14 +180,14 @@ C: DATA
 S: 354 End data with <CR><LF>.<CR><LF>
 C: Received: from root (uid 0)
 C: 	(envelope-from sender@example.invalid)
-C: 	id 446d9
-C: 	by d186efe2caeb (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on d186efe2caeb);
-C: 	Sun, 20 Dec 2026 09:14:30 +0000
+C: 	id 60608
+C: 	by ba62bace8788 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on ba62bace8788);
+C: 	Tue, 22 Dec 2026 23:19:47 +0000
 C: From: sender@example.invalid
 C: To: recipient@example.invalid
 C: Subject: local AUTH PLAIN regression
-C: Date: Sun, 20 Dec 2026 09:14:30 +0000
-C: Message-Id: <6b279c76.446d9.3696440a@d186efe2caeb>
+C: Date: Tue, 22 Dec 2026 23:19:47 +0000
+C: Message-Id: <6b2b0593.60608.476658ca@ba62bace8788>
 C: 
 C: Test only.
 C: .
@@ -196,7 +196,7 @@ C: QUIT
 S: 221 Bye
 starttls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
 S: 220 localhost ESMTP ready
-C: EHLO d186efe2caeb
+C: EHLO ba62bace8788
 S: 250-localhost
 S: 250-AUTH PLAIN
 S: 250 OK
@@ -210,14 +210,14 @@ C: DATA
 S: 354 End data with <CR><LF>.<CR><LF>
 C: Received: from root (uid 0)
 C: 	(envelope-from sender@example.invalid)
-C: 	id 446f1
-C: 	by d186efe2caeb (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on d186efe2caeb);
-C: 	Sun, 20 Dec 2026 09:14:30 +0000
+C: 	id 60621
+C: 	by ba62bace8788 (DragonFly Mail Agent v0.14+git499.f4e1d913e6f3 on ba62bace8788);
+C: 	Tue, 22 Dec 2026 23:19:48 +0000
 C: From: sender@example.invalid
 C: To: recipient@example.invalid
 C: Subject: local AUTH PLAIN regression
-C: Date: Sun, 20 Dec 2026 09:14:30 +0000
-C: Message-Id: <6b279c76.446f1.17692343@d186efe2caeb>
+C: Date: Tue, 22 Dec 2026 23:19:48 +0000
+C: Message-Id: <6b2b0594.60621.63321d67@ba62bace8788>
 C: 
 C: Test only.
 C: .
@@ -226,39 +226,39 @@ C: QUIT
 S: 221 Bye
 implicit-tls: AUTH_PLAIN_TLS_OK; fake-smtp via stunnel; certificate verification enabled
 Updating and loading repositories:
-Last metadata expiration check: 1:10:10 ago on 2026-12-20 08:04:28.
+Last metadata expiration check: 3:02:41 ago on 2026-12-22 20:17:10.
 Repositories loaded.
 Package          Arch   Version                            Repository        Size
 Removing dependent packages:
- dma-git         x86_64 0:0.14^git499.gf4e1d913e6f3-2.fc45 @commandline 102.0 KiB
- dma-git-selinux noarch 0:0.14^git499.gf4e1d913e6f3-2.fc45 @commandline  80.2 KiB
+ dma-git         x86_64 0:0.14^git499.gf4e1d913e6f3-3.fc45 @commandline  97.2 KiB
+ dma-git-selinux noarch 0:0.14^git499.gf4e1d913e6f3-3.fc45 @commandline  80.2 KiB
 Installing:
- dma             x86_64 0:0.14-2.fc45                      @commandline 101.8 KiB
- dma-selinux     noarch 0:0.14-2.fc45                      @commandline  80.2 KiB
+ dma             x86_64 0:0.14-3.fc45                      @commandline  97.0 KiB
+ dma-selinux     noarch 0:0.14-3.fc45                      @commandline  80.2 KiB
 
 Transaction Summary:
  Installing:         2 packages
  Removing:           2 packages
 
 Total size of inbound packages is 71 KiB. Need to download 0 B.
-After this operation, 254 B will be freed (install 182 KiB, remove 182 KiB).
+After this operation, 203 B will be freed (install 177 KiB, remove 177 KiB).
 Running transaction
-[1/6] Verify package files              100% | 111.0   B/s |   2.0   B |  00m00s
-[2/6] Prepare transaction               100% |  62.0   B/s |   4.0   B |  00m00s
-[3/6] Installing dma-0:0.14-2.fc45.x86_ 100% |   1.3 MiB/s | 105.0 KiB |  00m00s
+[1/6] Verify package files              100% | 181.0   B/s |   2.0   B |  00m00s
+[2/6] Prepare transaction               100% |  71.0   B/s |   4.0   B |  00m00s
+[3/6] Installing dma-0:0.14-3.fc45.x86_ 100% |   1.2 MiB/s | 100.3 KiB |  00m00s
 >>> [RPM] /etc/dma/auth.conf created as /etc/dma/auth.conf.rpmnew
-[4/6] Installing dma-selinux-0:0.14-2.f 100% |   3.5 KiB/s |  80.4 KiB |  00m23s
->>> Running %post scriptlet: dma-selinux-0:0.14-2.fc45.noarch
->>> Finished %post scriptlet: dma-selinux-0:0.14-2.fc45.noarch
+[4/6] Installing dma-selinux-0:0.14-3.f 100% |   5.3 KiB/s |  80.4 KiB |  00m15s
+>>> Running %post scriptlet: dma-selinux-0:0.14-3.fc45.noarch
+>>> Finished %post scriptlet: dma-selinux-0:0.14-3.fc45.noarch
 >>> Scriptlet output:
 >>> libsemanage.semanage_direct_remove_key: Removing last dma_git module (no other dma_git module exists at another priority).
 >>> 
-[5/6] Removing dma-git-selinux-0:0.14^g 100% |  10.0   B/s |   1.0   B |  00m00s
-[6/6] Removing dma-git-0:0.14^git499.gf 100% | 141.0   B/s |  23.0   B |  00m00s
+[5/6] Removing dma-git-selinux-0:0.14^g 100% |  15.0   B/s |   1.0   B |  00m00s
+[6/6] Removing dma-git-0:0.14^git499.gf 100% | 212.0   B/s |  23.0   B |  00m00s
 Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
 Complete!
-dma-0.14-2.fc45.x86_64
-dma-selinux-0.14-2.fc45.noarch
+dma-0.14-3.fc45.x86_64
+dma-selinux-0.14-3.fc45.noarch
 package dma-git is not installed
 package dma-git-selinux is not installed
 /etc/dma/dma.conf: OK
@@ -272,5 +272,26 @@ dma
 2755 root:mail /usr/bin/dma
 4754 root:mail /usr/libexec/dma/dma-mbox-create
 Mail queue is empty
-SNAPSHOT_VERSION_ORDER_OK
+mta - status is manual.
+Package      Arch   Version       Repository        Size
+Removing:
+ dma         x86_64 0:0.14-3.fc45 @commandline  97.0 KiB
+ dma-selinux noarch 0:0.14-3.fc45 @commandline  80.2 KiB
+
+Transaction Summary:
+ Removing:           2 packages
+
+After this operation, 177 KiB will be freed (install 0 B, remove 177 KiB).
+Running transaction
+[1/3] Prepare transaction               100% |  38.0   B/s |   2.0   B |  00m00s
+[2/3] Removing dma-selinux-0:0.14-3.fc4 100% |   0.0   B/s |   1.0   B |  00m07s
+>>> Running %postun scriptlet: dma-selinux-0:0.14-3.fc45.noarch
+>>> Finished %postun scriptlet: dma-selinux-0:0.14-3.fc45.noarch
+>>> Scriptlet output:
+>>> libsemanage.semanage_direct_remove_key: Removing last dma module (no other dma module exists at another priority).
+>>> 
+[3/3] Removing dma-0:0.14-3.fc45.x86_64 100% | 261.0   B/s |  23.0   B |  00m00s
+>>> [RPM] /etc/dma/dma.conf saved as /etc/dma/dma.conf.rpmsave
+>>> [RPM] /etc/dma/auth.conf saved as /etc/dma/auth.conf.rpmsave
+Complete!
 TARGET_TESTS_OK

@@ -1,23 +1,14 @@
-warning: refs/tags/v0.14 a3f7bf9cf81fc410d535d63a1e749d899956a9eb is not a commit!
-Note: switching to 'cbe9988ba3631d6a6265272abd77c676dc9dd140'.
-
-You are in 'detached HEAD' state. You can look around, make experimental
-changes and commit them, and you can discard any commits you make in this
-state without impacting any branches by switching back to a branch.
-
-If you want to create a new branch to retain commits you create, you may
-do so (now or later) by using -c with the switch command. Example:
-
-  git switch -c <new-branch-name>
-
-Or undo this operation with:
-
-  git switch -
-
-Turn off this advice by setting config variable advice.detachedHead to false
-
-setting SOURCE_DATE_EPOCH=1796601600
-Wrote: /tmp/tmp.PhOrpuWZuY/SRPMS/dma-0.14-2.src.rpm
-setting SOURCE_DATE_EPOCH=1796601600
-Wrote: /tmp/tmp.tyfDUHkmMT/rpmbuild/SRPMS/dma-git-0.14^git499.gf4e1d913e6f3-2.src.rpm
-Built dma-git SRPM for commit f4e1d913e6f393a830a5eaddfcbf48d47a796b70
+/   0.0 B Elapsed Time: 0:00:00
+-  24.0 KiB Elapsed Time: 0:00:00
+|  36.7 KiB Elapsed Time: 0:00:00
+Downloading: https://github.com/corecode/dma/archive/refs/tags/v0.14.tar.gz#/dma-0.14.tar.gz
+Downloaded: dma-0.14.tar.gz
+setting SOURCE_DATE_EPOCH=1797897600
+Wrote: /tmp/tmp.gmnLBiCDnV/SRPMS/dma-0.14-3.src.rpm
+/   0.0 B Elapsed Time: 0:00:00
+-  24.0 KiB Elapsed Time: 0:00:00
+|  37.5 KiB Elapsed Time: 0:00:00
+Downloading: https://github.com/corecode/dma/archive/f4e1d913e6f393a830a5eaddfcbf48d47a796b70/dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70.tar.gz
+Downloaded: dma-f4e1d913e6f393a830a5eaddfcbf48d47a796b70.tar.gz
+setting SOURCE_DATE_EPOCH=1797897600
+Wrote: /tmp/tmp.9Hb5LsXHIN/SRPMS/dma-git-0.14^git499.gf4e1d913e6f3-3.src.rpm

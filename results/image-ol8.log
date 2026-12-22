@@ -1,22 +1,19 @@
 STEP 1/7: FROM docker.io/library/oraclelinux:8
 STEP 2/7: ARG EL_VERSION
---> Using cache e8802b493725f01d8493134c5336f0040d9b5e055647a892d4aeb8eb3e8d5a64
---> e8802b493725
+--> Using cache e34e5a7df63877e0c88b30c596883a663135e058e8c2751a6d2cb5eb540c2e2b
+--> e34e5a7df638
 STEP 3/7: ARG ENABLE_EPEL=0
---> Using cache 0025f8b447751097e6e24b54c9145055504374f94032c9ad92531a70812367c0
---> 0025f8b44775
-STEP 4/7: RUN dnf -y install dnf-plugins-core oraclelinux-release-el${EL_VERSION}     && dnf config-manager --set-enabled ol${EL_VERSION}_codeready_builder     && if [ "$ENABLE_EPEL" = 1 ]; then dnf -y install oracle-epel-release-el${EL_VERSION}; fi     && dnf -y install rpm-build redhat-rpm-config gcc gcc-c++ make        patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux git-core python3     && useradd --create-home builder     && dnf clean packages
---> Using cache 4d81d647f8aeb29fcb743db0638e1dc8cf519e5dcfda06a86139f005faac7bc7
---> 4d81d647f8ae
+--> Using cache 12551456289afe8a9f7254e96a1aa740e2f36a00e60ed0678b55c8cc1b50d975
+--> 12551456289a
+STEP 4/7: RUN dnf -y install dnf-plugins-core oraclelinux-release-el${EL_VERSION}     && dnf config-manager --set-enabled ol${EL_VERSION}_codeready_builder     && if [ "$ENABLE_EPEL" = 1 ]; then dnf -y install oracle-epel-release-el${EL_VERSION}; fi     && dnf -y install rpm-build rpmdevtools redhat-rpm-config gcc gcc-c++ make        patch diffutils findutils tar gzip bzip2 xz unzip shadow-utils util-linux python3     && useradd --create-home builder     && dnf clean packages
+--> Using cache 2415ed43a36fff8596b4519ba5a0e6e9fd02cdf596f28ae87d79420c6d1e02b5
+--> 2415ed43a36f
 STEP 5/7: COPY build-rpm.sh /usr/local/bin/build-rpm
---> Using cache 1bc515a1fd578d31db4f7251961e1d8b0450d7c354c78f16988c0d12415b3e5f
---> 1bc515a1fd57
+--> ab208e09f7a0
 STEP 6/7: RUN chmod 0755 /usr/local/bin/build-rpm
---> Using cache d73ba9efd05174501e52880a10d64e765f0da1c43463070e5b8153aae8357e1c
---> d73ba9efd051
+--> b661a8e47d40
 STEP 7/7: ENTRYPOINT ["/usr/local/bin/build-rpm"]
---> Using cache d0e553065dfe086c41ac225be085b60c8ad8b2deb656e6aa210b9670f4b34473
 COMMIT localhost/dma-epel-builder:ol8-amd64
---> d0e553065dfe
+--> 616e8cc6641b
 Successfully tagged localhost/dma-epel-builder:ol8-amd64
-d0e553065dfe086c41ac225be085b60c8ad8b2deb656e6aa210b9670f4b34473
+616e8cc6641b157512238f797b7ae95cc67449297c220c3ba91f6643f3e0524d

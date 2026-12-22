@@ -12,10 +12,10 @@ printf '\n# preserve local credential configuration\n' >> /etc/dma/auth.conf
 sha256sum /etc/dma/dma.conf /etc/dma/auth.conf > /tmp/config-before.sha256
 mkdir -p /tmp/dma-fixture-config
 check_series() {
-    series=$1
-    module=$2
+    module=$1
     sha256sum -c /tmp/config-before.sha256
-    alternatives --display mta | grep "$sbindir/sendmail.$series - priority"
+    alternatives --display mta | grep "$sbindir/sendmail.dma - priority"
+    [[ $(readlink -f "$sbindir/sendmail") == "$sbindir/dma" ]]
     semodule -l | grep -E "^$module([[:space:]]|$)"
     matchpathcon "$sbindir/dma" | grep ':sendmail_exec_t:'
     matchpathcon /usr/libexec/dma/dma-mbox-create | grep ':sendmail_exec_t:'
@@ -32,8 +32,9 @@ test_auth() {
     cp -p /tmp/dma-fixture-config/dma.conf /tmp/dma-fixture-config/auth.conf /etc/dma/
     return "$status"
 }
-check_series dma dma
+check_series dma
 test_auth dma
+alternatives --set mta "$sbindir/sendmail.dma"
 if dnf -y install "${dma_git[@]}" > /tmp/coinstall.log 2>&1; then
     echo 'FAIL: dma and dma-git must conflict'; exit 1
 fi
@@ -41,14 +42,19 @@ cat /tmp/coinstall.log
 dnf -y install --allowerasing "${dma_git[@]}"
 rpm -q dma-git dma-git-selinux
 if rpm -q dma dma-selinux; then exit 1; fi
-check_series dma-git dma_git
+check_series dma_git
 if grep -Eq '^dma([[:space:]]|$)' < <(semodule -l); then exit 1; fi
 test_auth dma-git
 dnf -y install --allowerasing "${dma[@]}"
 rpm -q dma dma-selinux
 if rpm -q dma-git dma-git-selinux; then exit 1; fi
-check_series dma dma
+check_series dma
 if semodule -l | grep '^dma_git'; then exit 1; fi
+alternatives --display mta | grep -F 'mta - status is manual.'
+dnf -y remove dma dma-selinux
+if alternatives --display mta 2>/dev/null | grep -F "$sbindir/sendmail.dma - priority"; then
+    echo 'FAIL: dma alternative remains after uninstall'; exit 1
+fi
 if grep -E 'scriptlet failed|Error in POSTIN|Problems processing filecon' /results/target-tests.log; then
     echo 'FAIL: package scriptlet error in transaction log'; exit 1
 fi

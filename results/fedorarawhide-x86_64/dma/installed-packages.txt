@@ -1,4 +1,3 @@
-7zip-26.06-1.fc46.x86_64
 R-srpm-macros-1.3.7-3.fc45.noarch
 add-determinism-0.7.3-3.fc45.x86_64
 alternatives-1.33-6.fc45.x86_64
@@ -42,8 +41,11 @@ elfutils-0.197-4.fc46.x86_64
 elfutils-debuginfod-client-0.197-4.fc46.x86_64
 elfutils-libelf-0.197-4.fc46.x86_64
 elfutils-libs-0.197-4.fc46.x86_64
+emacs-filesystem-31.2-1.fc46.x86_64
 erlang-srpm-macros-0.4.2-1.fc46.noarch
 expat-2.11.0-1.fc46.x86_64
+fakeroot-1.37.1-5.fc45.x86_64
+fakeroot-libs-1.37.1-5.fc45.x86_64
 fedora-gpg-keys-46-0.3.noarch
 fedora-release-common-46-0.1.noarch
 fedora-release-container-46-0.1.noarch
@@ -70,7 +72,6 @@ gdb-minimal-18.1-1.fc46.x86_64
 gdbm-1.26-1.fc46.x86_64
 gdbm-libs-1.26-1.fc46.x86_64
 ghc-srpm-macros-1.10-2.fc45.noarch
-git-core-2.56.1-1.fc46.x86_64
 glib2-2.91.0-1.fc46.x86_64
 glibc-2.44.9000-11.fc46.x86_64
 glibc-common-2.44.9000-11.fc46.x86_64
@@ -106,7 +107,6 @@ keyutils-libs-1.6.3-8.fc45.x86_64
 kmod-34.4-1.fc46.x86_64
 kmod-libs-34.4-1.fc46.x86_64
 krb5-libs-1.22.4-1.fc46.x86_64
-less-710-4.fc46.x86_64
 libacl-2.4.0-3.fc46.x86_64
 libarchive-3.8.9-2.fc46.x86_64
 libassuan-2.5.7-6.fc45.x86_64
@@ -123,7 +123,6 @@ libcurl-8.24.0-1.fc46.x86_64
 libdnf5-5.4.10.0-1.fc46.x86_64
 libdnf5-cli-5.4.10.0-1.fc46.x86_64
 libeconf-0.8.6-1.fc46.x86_64
-libedit-3.1-60.20260512cvs.fc45.x86_64
 libevent-2.1.13-1.fc46.x86_64
 libfdisk-2.42.4-2.fc46.x86_64
 libffi-3.8.0-1.fc46.x86_64
@@ -140,7 +139,7 @@ libmodulemd-2.15.4-1.fc46.x86_64
 libmount-2.42.4-2.fc46.x86_64
 libmpc-1.4.1-2.fc45.x86_64
 libnghttp2-1.71.0-1.fc46.x86_64
-libnghttp3-1.19.0-1.fc46.x86_64
+libnghttp3-1.20.0-1.fc46.x86_64
 libnsl2-2.0.1-6.fc45.x86_64
 libpfm-4.14.1-2.fc46.x86_64
 libpkgconf-2.5.1-2.fc45.x86_64
@@ -162,7 +161,7 @@ libtasn1-4.21.0-4.fc46.x86_64
 libtirpc-1.3.8-0.rc1.fc46.x86_64
 libtool-ltdl-2.6.2-2.fc46.x86_64
 libunistring-1.1-12.fc45.x86_64
-libusb1-1.0.30-3.fc46.x86_64
+libusb1-1.0.30-4.fc46.x86_64
 libuuid-2.42.4-2.fc46.x86_64
 libverto-0.3.2-13.fc45.x86_64
 libxcrypt-4.5.2-8.fc46.x86_64
@@ -189,8 +188,6 @@ npth-1.8-6.fc46.x86_64
 ocaml-srpm-macros-11-4.fc45.noarch
 openblas-srpm-macros-2-23.fc46.noarch
 openldap-2.6.16-1.fc46.x86_64
-openssh-10.6p2-1.fc46.x86_64
-openssh-clients-10.6p2-1.fc46.x86_64
 openssl-devel-4.0.4-1.fc46.x86_64
 openssl-libs-4.0.4-1.fc46.x86_64
 p11-kit-0.26.6-1.fc46.x86_64
@@ -215,16 +212,28 @@ python-pip-wheel-26.3-1.fc46.noarch
 python-srpm-macros-3.15-3.fc46.noarch
 python-unversioned-command-3.15.3-1.fc46.noarch
 python3-3.15.3-1.fc46.x86_64
+python3-argcomplete-3.9.3-1.fc46.noarch
 python3-audit-4.2.2-2.fc46.x86_64
+python3-charset-normalizer-3.5.2-2.fc46.noarch
 python3-distro-1.9.0-13.fc45.noarch
-python3-html2text-2025.4.15-8.fc45.noarch
+python3-idna-3.20-2.fc46.noarch
 python3-libdnf5-5.4.10.0-1.fc46.x86_64
 python3-libs-3.15.3-1.fc46.x86_64
 python3-libselinux-3.12.1-1.fc46.x86_64
 python3-libsemanage-3.12.1-1.fc46.x86_64
 python3-policycoreutils-3.12.1-1.fc46.noarch
+python3-progressbar2-4.7.1-1.fc46.noarch
+python3-pysocks-1.7.1-35.fc45.noarch
+python3-requests-2.34.2-2.fc45.noarch
 python3-rpm-6.1.1-1.fc46.x86_64
+python3-rpmautospec-0.8.5-2.fc46.noarch
+python3-rpmautospec-core-0.1.5-12.fc45.noarch
 python3-setools-4.7.1-1.fc46.x86_64
+python3-six-1.17.0-10.fc45.noarch
+python3-typing-extensions-4.16.0-4.fc46.noarch
+python3-urllib3+socks-2.8.1-1.fc46.noarch
+python3-urllib3-2.8.1-1.fc46.noarch
+python3-utils-4.2.2-1.fc46.noarch
 qt5-srpm-macros-5.15.18-3.fc45.noarch
 qt6-srpm-macros-6.12.1-1.fc46.noarch
 readline-8.3-7.fc46.x86_64
@@ -239,6 +248,7 @@ rpm-libs-6.1.1-1.fc46.x86_64
 rpm-plugin-selinux-6.1.1-1.fc46.x86_64
 rpm-sequoia-1.10.3-2.fc46.x86_64
 rpm-sign-libs-6.1.1-1.fc46.x86_64
+rpmdevtools-9.6-15.fc45.noarch
 rust-srpm-macros-28.5-2.fc45.noarch
 sdbus-cpp-2.4.0-1.fc46.x86_64
 sed-4.10-2.fc45.x86_64
